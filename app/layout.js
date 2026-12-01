@@ -9,6 +9,7 @@ import WhatsAppButton from "@/components/WhatsAppButton";
 import TripPlanner from "@/components/TripPlanner";
 import Analytics from "@/components/Analytics";
 import StructuredData from "@/components/StructuredData";
+import { Analytics as VercelAnalytics } from "@vercel/analytics/react";
 
 export const metadata = {
   metadataBase: new URL(site.url),
@@ -105,6 +106,7 @@ export default function RootLayout({ children }) {
             <Footer />
             <WhatsAppButton />
             <TripPlanner />
+            <VercelAnalytics />
           </SmoothScroll>
         </CurrencyProvider>
       </body>

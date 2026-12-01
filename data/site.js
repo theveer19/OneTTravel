@@ -1,0 +1,63 @@
+// Central site configuration — edit brand, contact and SEO details here.
+export const site = {
+  name: "One Trust Travel",
+  shortName: "One Trust",
+  tagline: "India, travelled the way it deserves",
+  description:
+    "One Trust Travel crafts private, expertly guided journeys across India — the Taj Mahal, the Golden Triangle, Rajasthan, Varanasi and wildlife trails. Private cars, licensed guides and honest, all-inclusive pricing.",
+  // Change these to the live domain once deployed.
+  url: "https://onetrusttravel.com",
+  locale: "en_IN",
+  // Contact details — update to the travel brand's own line/inbox when ready.
+  phoneDisplay: "+91 70004 18227",
+  phoneIntl: "917000418227",
+  whatsapp: "917000418227",
+  email: "info@onetrusttravel.com",
+  // Paste your Google Analytics 4 Measurement ID here (e.g. "G-XXXXXXXXXX")
+  // to see who visits, from where, and how they found you. Leave empty to disable.
+  gaId: "",
+  // Formspree form ID — create a free form at formspree.io, copy the ID from
+  // the endpoint https://formspree.io/f/XXXXXXXX and paste just the "XXXXXXXX"
+  // here. Enquiries from the contact form will then land in your Formspree
+  // inbox (and email). Leave empty to fall back to WhatsApp only.
+  formspreeId: "",
+  // Razorpay Payment Button ID — no-code option. In the Razorpay dashboard
+  // create a Payment Button, copy its ID ("pl_XXXXXXXXXXXX") and paste here.
+  // Used only when razorpayEnabled is false. Leave empty to hide.
+  razorpayButtonId: "",
+  // Full Razorpay Checkout (custom amounts, server-verified). Set this to true
+  // AFTER you add RAZORPAY_KEY_ID and RAZORPAY_KEY_SECRET to a .env.local file
+  // (see .env.example). This shows a secure "Pay a deposit" box on the Contact
+  // page. Requires a Node host (e.g. Vercel) — not static export.
+  razorpayEnabled: true,
+  // Max amount (₹) Razorpay will accept per transaction on your account.
+  // If a tour costs more, the checkout charges only this as a booking deposit
+  // and tells the traveller the balance is paid on arrival. Raise this once
+  // Razorpay increases your per-transaction limit.
+  razorpayMaxPerTxn: 40000,
+  address: {
+    line1: "Kailash Vihar, 225, City Centre",
+    city: "Gwalior",
+    state: "Madhya Pradesh",
+    pin: "474011",
+    country: "India",
+  },
+  social: {
+    instagram: "https://instagram.com/",
+    facebook: "https://facebook.com/",
+    youtube: "https://youtube.com/",
+  },
+  // Approx. conversion rates from INR. Update periodically or wire to a live API.
+  currencyRates: {
+    INR: { rate: 1, symbol: "₹", label: "Indian Rupee" },
+    USD: { rate: 0.012, symbol: "$", label: "US Dollar" },
+    EUR: { rate: 0.011, symbol: "€", label: "Euro" },
+    GBP: { rate: 0.0094, symbol: "£", label: "British Pound" },
+    AED: { rate: 0.044, symbol: "AED ", label: "UAE Dirham" },
+  },
+};
+
+export const whatsappLink = (text) =>
+  `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(
+    text || "Hello One Trust Travel, I'd like to know more about your India tours."
+  )}`;

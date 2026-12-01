@@ -1,5 +1,7 @@
 import Link from "next/link";
 import Hero from "@/components/home/Hero";
+import OfferBand from "@/components/OfferBand";
+import WelcomePromise from "@/components/WelcomePromise";
 import Reveal from "@/components/Reveal";
 import PackageCard from "@/components/PackageCard";
 import Parallax from "@/components/Parallax";
@@ -53,6 +55,9 @@ export default function HomePage() {
     <>
       <StructuredData data={itemList} />
       <Hero />
+
+      {/* FESTIVE OFFER BAND */}
+      <OfferBand />
 
       {/* FEATURED TOURS */}
       <section id="tours" className="relative py-24 md:py-32">
@@ -121,6 +126,9 @@ export default function HomePage() {
           </Reveal>
         </div>
       </section>
+
+      {/* THE ONE TRUST WELCOME (gift, festival, jamming) */}
+      <WelcomePromise />
 
       {/* FOUNDER NOTE */}
       <section className="py-20">

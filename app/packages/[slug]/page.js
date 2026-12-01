@@ -8,6 +8,7 @@ import FaqList from "@/components/FaqList";
 import RazorpayCheckout from "@/components/RazorpayCheckout";
 import StructuredData from "@/components/StructuredData";
 import { packages, getPackage } from "@/data/packages";
+import { getItinerary } from "@/data/itineraries";
 import { destinations as destPages } from "@/data/destinations";
 import { site, whatsappLink } from "@/data/site";
 
@@ -49,7 +50,13 @@ export default function PackageDetail({ params }) {
     .slice(0, 3);
   const relatedFinal = related.length ? related : packages.filter((p) => p.id !== pkg.id).slice(0, 3);
 
-  const bookText = `Hi One Trust Travel, I'm interested in the "${pkg.title}" (${pkg.durationLabel}). Please share details.`;
+  const itinerary = getItinerary(pkg.slug);
+
+  const offer = site.offer;
+  const bookText =
+    `Hi One Trust Travel, I'm interested in the "${pkg.title}" (${pkg.durationLabel}). Please share details.` +
+    (offer && offer.enabled ? ` I'd also like the ${offer.percent}% festive offer (code ${offer.code}).` : "");
+  const customizeText = `Hi One Trust Travel, I'd like to customise the "${pkg.title}" (${pkg.durationLabel}). I'm thinking of these changes: [your dates / number of travellers / cities to add or drop / hotel level]. Can you tailor the itinerary for me?`;
 
   const trip = {
     "@context": "https://schema.org",
@@ -58,11 +65,21 @@ export default function PackageDetail({ params }) {
     description: pkg.summary,
     image: site.url + pkg.cover,
     touristType: "Leisure",
-    itinerary: pkg.destinations.map((d, i) => ({
-      "@type": "City",
-      name: d,
-      position: i + 1,
-    })),
+    itinerary: itinerary.length
+      ? {
+          "@type": "ItemList",
+          numberOfItems: itinerary.length,
+          itemListElement: itinerary.map((it, i) => ({
+            "@type": "ListItem",
+            position: i + 1,
+            name: `${it.day}: ${it.title}`,
+          })),
+        }
+      : pkg.destinations.map((d, i) => ({
+          "@type": "City",
+          name: d,
+          position: i + 1,
+        })),
     offers: {
       "@type": "Offer",
       price: pkg.priceINR,
@@ -173,6 +190,49 @@ export default function PackageDetail({ params }) {
               </div>
             </Reveal>
 
+            {/* Day-by-day itinerary */}
+            {itinerary.length > 0 && (
+              <Reveal className="mt-12">
+                <div className="flex flex-wrap items-center justify-between gap-4">
+                  <h3 className="font-display text-xl text-graphite">Day-by-day itinerary</h3>
+                  <a
+                    href={whatsappLink(customizeText)}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-2 rounded-full border border-gold/40 bg-gold/10 px-4 py-2 text-sm font-semibold text-gold-deep transition hover:bg-gold/20"
+                  >
+                    <svg viewBox="0 0 24 24" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="2">
+                      <path d="M12 20h9" />
+                      <path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z" />
+                    </svg>
+                    Customise this itinerary
+                  </a>
+                </div>
+                <p className="mt-2 max-w-2xl text-sm leading-relaxed text-slate">
+                  Every tour is fully private and flexible — add nights, change the pace, upgrade
+                  hotels, or swap a city. This is a starting point, not a fixed track. Tell us what
+                  you have in mind and we'll tailor it to you.
+                </p>
+                <ol className="mt-7">
+                  {itinerary.map((it, i) => (
+                    <li key={i} className="relative flex gap-5 pb-8 last:pb-0">
+                      {i < itinerary.length - 1 && (
+                        <span className="absolute left-[15px] top-9 h-[calc(100%-1rem)] w-px bg-gold/25" aria-hidden="true" />
+                      )}
+                      <span className="relative z-10 mt-1 flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-gold text-xs font-bold text-white shadow-soft">
+                        {i + 1}
+                      </span>
+                      <div className="min-w-0">
+                        <span className="text-xs font-semibold uppercase tracking-wider text-gold-deep">{it.day}</span>
+                        <h4 className="mt-0.5 font-display text-lg text-graphite">{it.title}</h4>
+                        <p className="mt-1 text-sm leading-relaxed text-slate">{it.detail}</p>
+                      </div>
+                    </li>
+                  ))}
+                </ol>
+              </Reveal>
+            )}
+
             {/* Gallery */}
             <Reveal className="mt-12">
               <h3 className="font-display text-xl text-graphite">Gallery</h3>
@@ -221,6 +281,17 @@ export default function PackageDetail({ params }) {
               </div>
               <p className="mt-1 text-xs text-slate/80">Taxes as applicable · prices on request for custom dates</p>
 
+              {offer && offer.enabled && (
+                <div className="mt-4 flex items-start gap-3 rounded-2xl border border-gold/30 bg-gold/10 p-3">
+                  <span className="text-xl leading-none">🎁</span>
+                  <p className="text-xs leading-relaxed text-graphite/90">
+                    <span className="font-bold text-gold-deep">{offer.percent}% off</span> this festive
+                    season — applied to your final quote with code{" "}
+                    <span className="font-semibold">{offer.code}</span>.
+                  </p>
+                </div>
+              )}
+
               <div className="my-6 h-px bg-black/5" />
 
               <ul className="space-y-3 text-sm text-slate">
@@ -243,6 +314,17 @@ export default function PackageDetail({ params }) {
 
               <p className="mt-5 text-center text-xs text-slate">
                 Or call <a href={`tel:+${site.phoneIntl}`} className="text-gold-deep">{site.phoneDisplay}</a>
+              </p>
+              <p className="mt-2 text-center text-xs text-slate">
+                Want changes?{" "}
+                <a
+                  href={whatsappLink(customizeText)}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="font-semibold text-gold-deep hover:underline"
+                >
+                  Customise this itinerary →
+                </a>
               </p>
             </div>
           </aside>

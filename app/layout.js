@@ -81,7 +81,21 @@ export default function RootLayout({ children }) {
       postalCode: site.address.pin,
       addressCountry: "IN",
     },
-    areaServed: "India",
+    areaServed: [
+      "Agra",
+      "Taj Mahal",
+      "Delhi",
+      "Jaipur",
+      "Rajasthan",
+      "Golden Triangle",
+      "Udaipur",
+      "Jodhpur",
+      "Jaisalmer",
+      "Varanasi",
+      "Ranthambore",
+      "Amritsar",
+      "India",
+    ].map((name) => ({ "@type": "Place", name })),
     sameAs: [site.social.instagram, site.social.facebook, site.social.youtube],
   };
 

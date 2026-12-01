@@ -3,6 +3,18 @@ export const site = {
   name: "One Trust Travel",
   shortName: "One Trust",
   tagline: "India, travelled the way it deserves",
+  // Festive / seasonal offer. Set enabled:false to hide it everywhere instantly.
+  // The discount is applied at quotation time (so secure deposit flow is unaffected);
+  // travellers mention the code when they enquire or book on WhatsApp.
+  offer: {
+    enabled: true,
+    badge: "Christmas & New Year Special",
+    percent: 25,
+    headline: "25% off every India tour this festive season",
+    sub: "Our gift to travellers this Christmas — the saving is applied to your final quote.",
+    code: "XMAS25",
+    until: "Book by 2 Jan 2026",
+  },
   description:
     "One Trust Travel crafts private, expertly guided journeys across India — the Taj Mahal, the Golden Triangle, Rajasthan, Varanasi and wildlife trails. Private cars, licensed guides and honest, all-inclusive pricing.",
   // Change these to the live domain once deployed.

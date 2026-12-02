@@ -131,18 +131,18 @@ export default function RazorpayCheckout({ tour = null }) {
   // Success — show a receipt with who paid
   if (status === "success" && paid) {
     return (
-      <div className="glass-card p-6 text-center">
-        <div className="mx-auto flex h-12 w-12 items-center justify-center rounded-full bg-gradient-to-br from-saffron to-saffron-deep text-white">
-          <svg viewBox="0 0 24 24" className="h-6 w-6" fill="none" stroke="currentColor" strokeWidth="3">
+      <div className="surface p-6 text-center">
+        <div className="mx-auto flex h-12 w-12 items-center justify-center rounded-full bg-[#16a34a]/10 text-[#15803d]">
+          <svg viewBox="0 0 24 24" aria-hidden className="h-6 w-6" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
             <path d="M5 12l5 5L20 7" />
           </svg>
         </div>
         <h3 className="mt-3 font-display text-xl text-graphite">Payment received</h3>
         <p className="mt-1 text-sm text-slate">
-          Thank you{paid.name ? `, ${paid.name}` : ""}! We'll be in touch to confirm your booking.
+          Thank you{paid.name ? `, ${paid.name}` : ""}. We'll be in touch to confirm your booking.
         </p>
-        <div className="mx-auto mt-4 max-w-xs space-y-1 rounded-2xl border border-black/5 bg-fog p-4 text-left text-sm">
-          <div className="flex justify-between"><span className="text-slate">Paid</span><span className="font-semibold text-graphite">{fmt(paid.amount)}</span></div>
+        <div className="mx-auto mt-4 max-w-xs space-y-1 rounded-xl border border-graphite/[0.08] bg-mist p-4 text-left text-sm tabular-nums">
+          <div className="flex justify-between"><span className="text-slate">Paid</span><span className="font-medium text-graphite">{fmt(paid.amount)}</span></div>
           {balance > 0 && (
             <div className="flex justify-between"><span className="text-slate">On arrival</span><span className="text-graphite">{fmt(balance)}</span></div>
           )}
@@ -153,61 +153,59 @@ export default function RazorpayCheckout({ tour = null }) {
   }
 
   const field =
-    "mt-1.5 w-full rounded-2xl border border-black/10 bg-fog px-4 py-3 text-sm text-graphite placeholder:text-slate/60 outline-none focus:border-saffron focus:bg-white";
+    "w-full rounded-lg border border-graphite/10 bg-paper px-3 h-11 text-[15px] text-graphite placeholder:text-muted outline-none transition-colors duration-150 hover:border-graphite/20 focus-visible:border-saffron-deep focus-visible:ring-2 focus-visible:ring-saffron-deep/30";
 
   return (
-    <div className="glass-card overflow-hidden p-6">
-      <div className="flex items-center gap-3">
-        <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-gradient-to-br from-saffron to-saffron-deep text-white">
-          <svg viewBox="0 0 24 24" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="2">
-            <rect x="3" y="5" width="18" height="14" rx="2" />
-            <path d="M3 10h18" />
-          </svg>
-        </span>
+    <div className="surface p-6">
+      <div className="flex items-start gap-3">
+        <svg viewBox="0 0 24 24" aria-hidden className="h-5 w-5 shrink-0 text-muted" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
+          <rect x="3" y="5" width="18" height="14" rx="2" />
+          <path d="M3 10h18" />
+        </svg>
         <div>
-          <div className="text-xs uppercase tracking-wider text-slate">Confirm your booking</div>
-          <div className="font-medium text-graphite">Pay a secure deposit</div>
+          <div className="font-display text-xl leading-7 text-graphite">Pay a secure deposit</div>
+          <div className="text-[13px] leading-5 text-muted">Confirm your booking</div>
         </div>
       </div>
-      <p className="mt-3 text-sm text-slate">
+      <p className="mt-4 text-sm leading-relaxed text-slate">
         Cards, UPI, netbanking and wallets accepted — secured by Razorpay.
       </p>
 
       <div className="mt-4 grid gap-3 sm:grid-cols-2">
         <div>
-          <label className="block text-xs uppercase tracking-wider text-slate">Your name</label>
+          <label className="mb-1.5 block text-sm leading-5 text-slate">Your name</label>
           <input className={field} value={name} onChange={(e) => setName(e.target.value)} placeholder="Full name" />
         </div>
         <div>
-          <label className="block text-xs uppercase tracking-wider text-slate">Phone</label>
+          <label className="mb-1.5 block text-sm leading-5 text-slate">Phone</label>
           <input className={field} value={phone} onChange={(e) => setPhone(e.target.value)} placeholder="+91 / +1 ..." />
         </div>
       </div>
       <div className="mt-3">
-        <label className="block text-xs uppercase tracking-wider text-slate">Email</label>
+        <label className="mb-1.5 block text-sm leading-5 text-slate">Email</label>
         <input type="email" className={field} value={email} onChange={(e) => setEmail(e.target.value)} placeholder="you@email.com" />
       </div>
       {isTour ? (
-        <div className="mt-3 rounded-2xl border border-black/5 bg-fog px-4 py-3">
-          <div className="text-xs uppercase tracking-wider text-slate">Tour</div>
+        <div className="mt-3 rounded-xl border border-graphite/[0.08] bg-mist px-4 py-3">
+          <div className="text-[13px] leading-5 text-muted">Tour</div>
           <div className="font-medium text-graphite">{tour.title}</div>
-          <div className="mt-1 text-sm text-slate">Total price {fmt(total)} — set by us, secure</div>
+          <div className="mt-1 text-sm tabular-nums text-slate">Total price {fmt(total)}, set by us</div>
         </div>
       ) : (
         <div className="mt-3">
-          <label className="block text-xs uppercase tracking-wider text-slate">Amount (₹)</label>
+          <label className="mb-1.5 block text-sm leading-5 text-slate">Amount (₹)</label>
           <input type="number" min="1" value={amount} onChange={(e) => setAmount(e.target.value)} className={field} />
         </div>
       )}
 
       {/* When the tour costs more than the limit, reassure the traveller */}
       {balance > 0 && (
-        <div className="mt-3 rounded-2xl border border-saffron/20 bg-saffron/5 p-4 text-sm">
-          <p className="font-semibold text-graphite">
+        <div className="mt-3 rounded-xl border border-graphite/[0.08] bg-mist p-4 text-sm">
+          <p className="font-medium tabular-nums text-graphite">
             Pay only {fmt(payNow)} now to confirm your booking.
           </p>
           <p className="mt-1 text-slate">
-            The balance of <span className="font-semibold text-graphite">{fmt(balance)}</span> is
+            The balance of <span className="font-medium tabular-nums text-graphite">{fmt(balance)}</span> is
             paid on arrival at your destination, before your tour begins — so you book with
             complete peace of mind.
           </p>
@@ -215,9 +213,9 @@ export default function RazorpayCheckout({ tour = null }) {
       )}
 
       {status === "error" && (
-        <div className="mt-3 rounded-xl bg-rose/10 px-4 py-2.5 text-sm text-rose-deep">
+        <div role="alert" className="mt-3 rounded-lg bg-[#dc2626]/[0.08] px-4 py-3 text-sm text-[#b91c1c]">
           {msg}{" "}
-          <a href={whatsappLink()} target="_blank" rel="noopener noreferrer" className="font-semibold underline">
+          <a href={whatsappLink()} target="_blank" rel="noopener noreferrer" className="font-medium underline">
             Message us
           </a>
         </div>
@@ -236,8 +234,8 @@ export default function RazorpayCheckout({ tour = null }) {
       </button>
 
       {balance > 0 && (
-        <p className="mt-2 text-center text-xs text-slate/70">
-          Total tour {fmt(amt)} · {fmt(payNow)} now · {fmt(balance)} on arrival
+        <p className="mt-2 text-center text-[13px] leading-5 tabular-nums text-muted">
+          Total tour {fmt(total)} · {fmt(payNow)} now · {fmt(balance)} on arrival
         </p>
       )}
     </div>

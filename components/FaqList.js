@@ -1,7 +1,6 @@
 "use client";
 
 import { useState } from "react";
-import { AnimatePresence, motion } from "framer-motion";
 
 // Visible FAQ accordion. (Google removed FAQ rich results in 2026, but visible
 // FAQs still help users and AI answer engines, and improve on-page relevance.)
@@ -12,39 +11,35 @@ export default function FaqList({ items = [], heading = "Frequently asked questi
   return (
     <div>
       {heading && (
-        <h2 className="font-display text-2xl text-graphite md:text-3xl">{heading}</h2>
+        <h2 className="font-display text-2xl leading-8 text-graphite md:text-3xl md:leading-10">{heading}</h2>
       )}
-      <div className="mt-5 divide-y divide-black/5 overflow-hidden rounded-3xl border border-black/5 bg-paper shadow-soft">
-        {items.map((it, i) => (
-          <div key={i}>
-            <button
-              onClick={() => setOpen(open === i ? -1 : i)}
-              className="flex w-full items-center justify-between gap-4 px-6 py-5 text-left"
-            >
-              <span className="font-medium text-graphite">{it.q}</span>
-              <span
-                className={`flex h-7 w-7 shrink-0 items-center justify-center rounded-full border border-saffron/40 text-saffron-deep transition-transform ${
-                  open === i ? "rotate-45" : ""
-                }`}
+      <div className="mt-6 divide-y divide-graphite/[0.08] overflow-hidden rounded-2xl border border-graphite/[0.08] bg-paper">
+        {items.map((it, i) => {
+          const isOpen = open === i;
+          return (
+            <div key={i}>
+              <button
+                onClick={() => setOpen(isOpen ? -1 : i)}
+                aria-expanded={isOpen}
+                className="flex w-full items-center justify-between gap-4 px-6 py-5 text-left transition-colors duration-150 hover:bg-mist focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-saffron-deep"
               >
-                +
-              </span>
-            </button>
-            <AnimatePresence initial={false}>
-              {open === i && (
-                <motion.div
-                  initial={{ height: 0, opacity: 0 }}
-                  animate={{ height: "auto", opacity: 1 }}
-                  exit={{ height: 0, opacity: 0 }}
-                  transition={{ duration: 0.3, ease: [0.22, 1, 0.36, 1] }}
-                  className="overflow-hidden"
+                <span className="font-medium text-graphite">{it.q}</span>
+                <svg
+                  viewBox="0 0 24 24"
+                  aria-hidden
+                  className={`h-4 w-4 shrink-0 text-muted transition-transform duration-150 ${isOpen ? "rotate-45" : ""}`}
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="1.5"
+                  strokeLinecap="round"
                 >
-                  <p className="px-6 pb-5 text-slate">{it.a}</p>
-                </motion.div>
-              )}
-            </AnimatePresence>
-          </div>
-        ))}
+                  <path d="M12 5v14M5 12h14" />
+                </svg>
+              </button>
+              {isOpen && <p className="px-6 pb-6 leading-relaxed text-slate">{it.a}</p>}
+            </div>
+          );
+        })}
       </div>
     </div>
   );

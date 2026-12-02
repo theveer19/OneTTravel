@@ -34,18 +34,17 @@ export default function Navbar() {
     setOpen(false);
   }, [pathname]);
 
-  // Transparent, light-on-dark styling only over the homepage hero.
-  const onHero = pathname === "/" && !scrolled;
+  // Every page opens on a dark photo header, so the bar starts transparent
+  // everywhere and turns into warm paper once you scroll.
+  const onHero = !scrolled;
 
   return (
     <header className="fixed inset-x-0 top-0 z-[80]">
       <div
-        className={`mx-auto mt-3 flex max-w-7xl items-center justify-between gap-4 rounded-2xl border px-4 py-2.5 transition-all duration-500 md:px-6 ${
+        className={`mx-auto mt-3 flex max-w-7xl items-center justify-between gap-4 rounded-2xl border px-4 py-2.5 transition-[background-color,border-color,box-shadow] duration-300 md:px-6 ${
           onHero
             ? "border-transparent bg-transparent"
-            : scrolled
-            ? "border-black/5 bg-white/80 shadow-soft backdrop-blur-xl"
-            : "border-black/5 bg-white/70 backdrop-blur-xl"
+            : "border-graphite/[0.08] bg-paper/95 shadow-card"
         }`}
         style={{ marginInline: "max(1rem, calc((100vw - 80rem)/2 + 1rem))" }}
       >
@@ -64,46 +63,46 @@ export default function Navbar() {
             <div key={item.href} className="group relative">
               <Link
                 href={item.href}
-                className={`relative rounded-full px-4 py-2 text-sm font-medium transition ${
-                  pathname === item.href
+                className={`relative inline-flex h-9 items-center rounded-lg px-3 text-sm font-medium transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-saffron ${
+                  (item.href === "/" ? pathname === "/" : pathname.startsWith(item.href))
                     ? onHero
-                      ? "text-gold-light"
-                      : "text-gold-deep"
+                      ? "text-saffron-light"
+                      : "text-saffron-deep"
                     : onHero
-                    ? "text-white/85 hover:text-white"
+                    ? "text-cream/80 hover:text-cream"
                     : "text-slate hover:text-graphite"
                 }`}
               >
                 {item.label}
                 {item.mega && (
-                  <span className="ml-1 inline-block text-[9px] opacity-60">▾</span>
+                  <svg viewBox="0 0 24 24" aria-hidden className="ml-1 inline-block h-3.5 w-3.5 align-[-2px] opacity-60" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"><path d="m6 9 6 6 6-6" /></svg>
                 )}
               </Link>
               {item.mega && (
-                <div className="invisible absolute left-1/2 top-full z-10 w-60 -translate-x-1/2 pt-3 opacity-0 transition-all duration-300 group-hover:visible group-hover:opacity-100">
-                  <div className="rounded-2xl border border-black/5 bg-white/95 p-2 shadow-card backdrop-blur-xl">
+                <div className="invisible absolute left-1/2 top-full z-10 w-60 -translate-x-1/2 pt-3 opacity-0 transition-[opacity,visibility] duration-200 group-hover:visible group-hover:opacity-100">
+                  <div className="rounded-xl border border-graphite/[0.08] bg-paper p-2 shadow-card">
                     <Link
                       href="/packages"
-                      className="block rounded-xl px-3 py-2 text-sm font-semibold text-gold-deep hover:bg-black/[0.04]"
+                      className="flex h-9 items-center rounded-lg px-3 text-sm font-medium text-graphite transition-colors duration-150 hover:bg-fog"
                     >
-                      All Tours →
+                      All tours
                     </Link>
-                    <div className="my-1 h-px bg-black/5" />
+                    <div className="my-1 h-px bg-graphite/[0.08]" />
                     {categories.map((c) => (
                       <Link
                         key={c.slug}
                         href={`/packages?category=${c.slug}`}
-                        className="block rounded-xl px-3 py-2 text-sm text-slate transition hover:bg-black/[0.04] hover:text-graphite"
+                        className="flex h-9 items-center rounded-lg px-3 text-sm text-slate transition-colors duration-150 hover:bg-fog hover:text-graphite"
                       >
                         {c.label}
                       </Link>
                     ))}
-                    <div className="my-1 h-px bg-black/5" />
+                    <div className="my-1 h-px bg-graphite/[0.08]" />
                     <Link
                       href="/destinations"
-                      className="block rounded-xl px-3 py-2 text-sm font-semibold text-gold-deep hover:bg-black/[0.04]"
+                      className="flex h-9 items-center rounded-lg px-3 text-sm font-medium text-graphite transition-colors duration-150 hover:bg-fog"
                     >
-                      Destinations →
+                      Destinations
                     </Link>
                     {[
                       ["Agra & Taj Mahal", "/destinations/agra-tours"],
@@ -115,7 +114,7 @@ export default function Navbar() {
                       <Link
                         key={href}
                         href={href}
-                        className="block rounded-xl px-3 py-2 text-sm text-slate transition hover:bg-black/[0.04] hover:text-graphite"
+                        className="flex h-9 items-center rounded-lg px-3 text-sm text-slate transition-colors duration-150 hover:bg-fog hover:text-graphite"
                       >
                         {label}
                       </Link>
@@ -137,7 +136,7 @@ export default function Navbar() {
             href={whatsappLink()}
             target="_blank"
             rel="noopener noreferrer"
-            className="hidden rounded-full bg-gradient-to-r from-gold-light to-gold-deep px-5 py-2.5 text-sm font-semibold text-ink shadow-gold transition hover:brightness-105 sm:inline-block"
+            className="hidden h-9 items-center rounded-lg bg-saffron px-4 text-sm font-medium text-graphite transition-colors duration-150 hover:bg-saffron-light focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-saffron focus-visible:ring-offset-2 sm:inline-flex"
           >
             Book Now
           </a>
@@ -146,8 +145,9 @@ export default function Navbar() {
           <button
             onClick={() => setOpen((v) => !v)}
             aria-label="Toggle menu"
-            className={`flex h-10 w-10 items-center justify-center rounded-xl border lg:hidden ${
-              onHero ? "border-white/30 bg-white/10 text-white" : "border-black/10 bg-white text-graphite"
+            aria-expanded={open}
+            className={`flex h-10 w-10 items-center justify-center rounded-lg border transition-colors duration-150 lg:hidden ${
+              onHero ? "border-cream/25 text-cream hover:bg-cream/10" : "border-graphite/10 bg-paper text-graphite hover:bg-fog"
             }`}
           >
             <div className="space-y-1.5">
@@ -161,26 +161,26 @@ export default function Navbar() {
 
       {/* Mobile panel */}
       <div
-        className={`overflow-hidden px-4 transition-all duration-500 lg:hidden ${
-          open ? "max-h-[90vh] opacity-100" : "max-h-0 opacity-0"
+        className={`px-4 transition-[opacity,transform] duration-200 lg:hidden ${
+          open ? "translate-y-0 opacity-100" : "pointer-events-none invisible -translate-y-1 opacity-0"
         }`}
         style={{ marginInline: "max(1rem, calc((100vw - 80rem)/2 + 1rem))" }}
       >
-        <div className="mt-2 rounded-2xl border border-black/5 bg-white/95 p-4 shadow-card backdrop-blur-xl">
+        <div className="mt-2 max-h-[80vh] overflow-y-auto rounded-xl border border-graphite/[0.08] bg-paper p-3 shadow-card">
           <nav className="flex flex-col">
             {nav.map((item) => (
               <Link
                 key={item.href}
                 href={item.href}
-                className={`rounded-xl px-3 py-3 text-base font-medium ${
-                  pathname === item.href ? "text-gold-deep" : "text-graphite"
+                className={`flex h-11 items-center rounded-lg px-3 text-base transition-colors duration-150 hover:bg-fog ${
+                  pathname === item.href ? "font-medium text-saffron-deep" : "text-graphite"
                 }`}
               >
                 {item.label}
               </Link>
             ))}
           </nav>
-          <div className="mt-3 flex flex-wrap items-center gap-2 border-t border-black/5 pt-3">
+          <div className="mt-3 flex flex-wrap items-center gap-2 border-t border-graphite/[0.08] pt-3">
             <CurrencyConverter />
             <LanguageTranslator />
           </div>
@@ -188,7 +188,7 @@ export default function Navbar() {
             href={whatsappLink()}
             target="_blank"
             rel="noopener noreferrer"
-            className="mt-3 block rounded-full bg-gradient-to-r from-gold-light to-gold-deep px-5 py-3 text-center text-sm font-semibold text-ink"
+            className="btn-gold mt-3 w-full"
           >
             Book on WhatsApp
           </a>

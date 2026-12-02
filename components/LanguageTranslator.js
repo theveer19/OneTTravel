@@ -28,8 +28,8 @@ export default function LanguageTranslator({ onDark = false }) {
   const [lang, setLang] = useState("en");
   const loaded = useRef(false);
   const box = onDark
-    ? "border-white/30 bg-white/10 text-white"
-    : "border-black/10 bg-black/[0.03] text-graphite";
+    ? "border-cream/25 bg-transparent text-cream hover:border-cream/45"
+    : "border-graphite/10 bg-paper text-graphite hover:border-graphite/20";
 
   useEffect(() => {
     // Read current language from the Google Translate cookie, if any.
@@ -71,11 +71,11 @@ export default function LanguageTranslator({ onDark = false }) {
       <label className="group relative flex items-center">
         <span className="sr-only">Select language</span>
         <svg
-          className={`pointer-events-none absolute left-2.5 h-3.5 w-3.5 ${onDark ? "text-gold-light" : "text-gold-deep"}`}
+          className={`pointer-events-none absolute left-2.5 h-4 w-4 ${onDark ? "text-cream/60" : "text-muted"}`}
           viewBox="0 0 24 24"
           fill="none"
           stroke="currentColor"
-          strokeWidth="2"
+          strokeWidth="1.5"
         >
           <circle cx="12" cy="12" r="9" />
           <path d="M3 12h18M12 3c2.5 2.6 3.8 5.7 3.8 9S14.5 18.4 12 21c-2.5-2.6-3.8-5.7-3.8-9S9.5 5.6 12 3Z" />
@@ -84,7 +84,7 @@ export default function LanguageTranslator({ onDark = false }) {
           aria-label="Language"
           value={lang}
           onChange={onChange}
-          className={`notranslate cursor-pointer appearance-none rounded-full border py-1.5 pl-7 pr-7 text-xs font-semibold tracking-wide outline-none backdrop-blur transition hover:border-gold focus:border-gold ${box}`}
+          className={`notranslate h-9 cursor-pointer appearance-none rounded-lg border pl-8 pr-7 text-[13px] font-medium outline-none transition-colors duration-150 focus-visible:ring-2 focus-visible:ring-saffron ${box}`}
         >
           {LANGS.map((l) => (
             <option key={l.code} value={l.code} className="bg-white text-graphite">

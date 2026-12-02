@@ -12,16 +12,9 @@ html {
 }
 
 body {
-  /* Soft, shining Apple-white */
-  background-color: #f4f4f7;
-  background-image: radial-gradient(
-      1200px 620px at 50% -8%,
-      #ffffff 0%,
-      rgba(255, 255, 255, 0) 60%
-    ),
-    radial-gradient(900px 500px at 100% 0%, #ffffff 0%, rgba(255, 255, 255, 0) 55%);
-  background-attachment: fixed;
-  color: #1d1d1f;
+  /* Warm paper, one flat tone */
+  background-color: #f7f4ee;
+  color: #1f1b16;
   font-family: var(--font-body);
   -webkit-font-smoothing: antialiased;
   overflow-x: hidden;
@@ -32,15 +25,15 @@ body {
   width: 10px;
 }
 ::-webkit-scrollbar-track {
-  background: #f4f4f7;
+  background: #f7f4ee;
 }
 ::-webkit-scrollbar-thumb {
-  background: #c9c9cd;
+  background: #cfc6b8;
   border-radius: 999px;
-  border: 2px solid #f4f4f7;
+  border: 2px solid #f7f4ee;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: #e0701a;
+  background: #a89e8f;
 }
 
 ::selection {
@@ -52,79 +45,44 @@ body {
   .container-x {
     @apply mx-auto w-full max-w-7xl px-5 md:px-8;
   }
+  /* Small sentence-case label above a heading */
   .eyebrow {
-    @apply inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-[0.3em] text-gold-deep;
+    @apply inline-flex items-center gap-2 text-sm font-medium text-saffron-deep;
   }
+  /* Primary: solid saffron, dark text (9:1) */
   .btn-gold {
-    @apply relative inline-flex items-center justify-center gap-2 overflow-hidden rounded-full bg-gradient-to-r from-gold-light to-gold-deep px-7 py-3.5 text-sm font-semibold text-ink shadow-gold transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[0_16px_40px_-10px_rgba(201,161,90,0.7)];
+    @apply inline-flex h-12 items-center justify-center gap-2 rounded-[10px] bg-saffron px-5 text-[15px] font-medium text-graphite transition-[background-color,transform] duration-150 hover:bg-saffron-light focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-graphite focus-visible:ring-offset-2 active:scale-[0.98];
   }
+  /* Secondary: paper with a hairline */
   .btn-ghost {
-    @apply relative inline-flex items-center justify-center gap-2 overflow-hidden rounded-full border border-black/10 bg-white px-7 py-3.5 text-sm font-semibold text-graphite shadow-soft transition-all duration-300 hover:-translate-y-0.5 hover:border-gold/60 hover:text-gold-deep;
+    @apply inline-flex h-12 items-center justify-center gap-2 rounded-[10px] border border-graphite/10 bg-paper px-5 text-[15px] font-medium text-graphite transition-[background-color,border-color,transform] duration-150 hover:border-graphite/20 hover:bg-fog focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-saffron-deep focus-visible:ring-offset-2 active:scale-[0.98];
   }
-  /* Light "frosted" card — Apple-style */
+  /* Secondary on photos and dark panels */
+  .btn-ghost-dark {
+    @apply inline-flex h-12 items-center justify-center gap-2 rounded-[10px] border border-cream/40 px-5 text-[15px] font-medium text-cream transition-[background-color,border-color,transform] duration-150 hover:border-cream/60 hover:bg-cream/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cream active:scale-[0.98];
+  }
   .glass-card {
-    @apply rounded-3xl border border-black/5 bg-white/80 shadow-soft backdrop-blur-xl;
+    @apply rounded-2xl border border-graphite/[0.08] bg-paper shadow-soft;
   }
   .surface {
-    @apply rounded-3xl border border-black/5 bg-paper shadow-soft;
+    @apply rounded-2xl border border-graphite/[0.08] bg-paper;
+  }
+  .keycap {
+    @apply inline-flex h-6 items-center rounded-[5px] px-1.5 font-mono text-[13px] leading-none tracking-normal;
+    border: 1px solid color-mix(in srgb, currentColor 30%, transparent);
+    box-shadow: inset 0 -1px 0 color-mix(in srgb, currentColor 20%, transparent);
   }
 }
 
-/* --- Shine sweep on gold & ghost buttons --- */
-.btn-gold::before,
-.btn-ghost::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(
-    120deg,
-    transparent 30%,
-    rgba(255, 255, 255, 0.55) 50%,
-    transparent 70%
-  );
-  transform: translateX(-130%);
-  pointer-events: none;
-}
-.btn-gold:hover::before,
-.btn-ghost:hover::before {
-  animation: sweep 0.85s ease;
-}
-@keyframes sweep {
-  to {
-    transform: translateX(130%);
-  }
-}
-
-/* --- Saffron accent text (steady, not animated — reads calmer/editorial) --- */
-.text-gradient-gold {
-  color: #d9661a;
-}
-
+/* Accent words in headings now read as plain heading text */
+.text-gradient-gold,
 .text-gradient-vibrant {
-  color: #c44;
-}
-@keyframes shine {
-  to {
-    background-position: 220% center;
-  }
+  color: inherit;
 }
 
-/* --- Reusable hover shine band (for cards / media) --- */
+/* Retired hover shine; kept as a no-op so old markup stays harmless */
 .shine-band {
-  position: absolute;
-  inset: 0;
-  pointer-events: none;
-  transform: translateX(-120%) skewX(-12deg);
-  background: linear-gradient(
-    90deg,
-    transparent,
-    rgba(255, 255, 255, 0.35),
-    transparent
-  );
-  transition: transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
-}
-.group:hover .shine-band {
-  transform: translateX(120%) skewX(-12deg);
+  display: none;
 }
 
 /* --- Custom cursor (trionn-style) --- */

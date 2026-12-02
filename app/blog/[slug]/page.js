@@ -4,6 +4,7 @@ import Reveal from "@/components/Reveal";
 import FaqList from "@/components/FaqList";
 import PackageCard from "@/components/PackageCard";
 import StructuredData from "@/components/StructuredData";
+import PageHeader from "@/components/PageHeader";
 import { posts, getPost } from "@/data/blog";
 import { getPackage } from "@/data/packages";
 import { site, whatsappLink } from "@/data/site";
@@ -69,48 +70,34 @@ export default function BlogPost({ params }) {
       <StructuredData data={articleLd} />
       <StructuredData data={breadcrumbLd} />
 
-      {/* Header */}
-      <section className="relative overflow-hidden pt-36 pb-10">
-        <div className="pointer-events-none absolute inset-0">
-          <img src={post.cover} alt="" className="h-full w-full object-cover opacity-20" />
-          <div className="absolute inset-0 bg-gradient-to-b from-mist via-mist/90 to-mist" />
-        </div>
-        <div className="container-x relative max-w-3xl">
-          <nav className="mb-5 flex items-center gap-2 text-sm text-slate">
-            <Link href="/" className="hover:text-saffron-deep">Home</Link>
-            <span>/</span>
-            <Link href="/blog" className="hover:text-saffron-deep">Guides</Link>
-          </nav>
-          <h1 className="font-display text-4xl font-semibold leading-tight text-graphite md:text-5xl">
-            {post.title}
-          </h1>
-          <div className="mt-5 flex flex-wrap items-center gap-x-4 gap-y-1 text-sm text-slate">
+      <PageHeader
+        image={post.cover}
+        alt={post.title}
+        crumbs={[["Home", "/"], ["Guides", "/blog"]]}
+        title={post.title}
+        meta={
+          <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
             <span>By Brajesh Gurjar</span>
-            <span>·</span>
+            <span aria-hidden className="text-cream/40">·</span>
             <span>{post.readTime}</span>
-            <span>·</span>
-            <span>Updated {new Date(post.updated).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" })}</span>
+            <span aria-hidden className="text-cream/40">·</span>
+            <span>
+              Updated {new Date(post.updated).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" })}
+            </span>
           </div>
-        </div>
-      </section>
-
-      {/* Cover */}
-      <div className="container-x">
-        <div className="mx-auto max-w-4xl overflow-hidden rounded-3xl shadow-card">
-          <img src={post.cover} alt={post.title} className="aspect-[16/9] w-full object-cover" />
-        </div>
-      </div>
+        }
+      />
 
       {/* Body */}
-      <article className="container-x py-14">
+      <article className="container-x py-16 md:py-24">
         <div className="mx-auto max-w-3xl">
-          <p className="mb-10 border-l-4 border-saffron pl-5 text-lg leading-relaxed text-graphite/90">
+          <p className="mb-12 font-display text-2xl leading-[36px] text-graphite">
             {post.excerpt}
           </p>
 
           {post.body.map((section, i) => (
-            <section key={i} className="mb-9">
-              <h2 className="font-display text-2xl text-graphite md:text-3xl">{section.h2}</h2>
+            <section key={i} className="mb-10">
+              <h2 className="font-display text-2xl leading-8 text-graphite md:text-3xl md:leading-10">{section.h2}</h2>
               {section.paras?.map((p, j) => (
                 <p key={j} className="mt-4 leading-relaxed text-slate">{p}</p>
               ))}
@@ -118,7 +105,7 @@ export default function BlogPost({ params }) {
                 <ul className="mt-4 space-y-2">
                   {section.list.map((li, k) => (
                     <li key={k} className="flex items-start gap-3 text-slate">
-                      <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-saffron" />
+                      <span aria-hidden className="mt-[11px] h-1 w-1 shrink-0 rounded-full bg-graphite/40" />
                       {li}
                     </li>
                   ))}
@@ -127,10 +114,12 @@ export default function BlogPost({ params }) {
 
               {/* Inline CTA after the first section */}
               {i === 0 && (
-                <div className="mt-8 rounded-3xl border border-saffron/20 bg-saffron/5 p-6 text-center">
-                  <p className="font-display text-xl text-graphite">Want this planned for you?</p>
-                  <p className="mt-1 text-sm text-slate">Tell us your dates — itinerary within 24 hours on WhatsApp.</p>
-                  <a href={whatsappLink()} target="_blank" rel="noopener noreferrer" className="btn-gold mt-4">
+                <div className="mt-10 flex flex-col gap-4 rounded-2xl border border-graphite/[0.08] bg-paper p-6 sm:flex-row sm:items-center sm:justify-between">
+                  <div>
+                    <p className="font-display text-xl leading-7 text-graphite">Want this planned for you?</p>
+                    <p className="mt-1 text-sm leading-5 text-slate">Tell us your dates. Itinerary within 24 hours on WhatsApp.</p>
+                  </div>
+                  <a href={whatsappLink()} target="_blank" rel="noopener noreferrer" className="btn-gold shrink-0">
                     Plan on WhatsApp
                   </a>
                 </div>
@@ -140,7 +129,7 @@ export default function BlogPost({ params }) {
 
           {/* FAQ */}
           {post.faqs?.length > 0 && (
-            <div className="mt-14">
+            <div className="mt-16">
               <FaqList items={post.faqs} />
             </div>
           )}
@@ -149,12 +138,12 @@ export default function BlogPost({ params }) {
 
       {/* Related tours */}
       {related.length > 0 && (
-        <section className="border-t border-black/5 bg-fog py-16">
+        <section className="border-t border-graphite/[0.06] bg-fog py-24">
           <div className="container-x">
             <Reveal>
-              <h2 className="font-display text-3xl text-graphite">Tours mentioned in this guide</h2>
+              <h2 className="font-display text-4xl font-normal leading-tight tracking-[-0.02em] text-graphite">Tours mentioned in this guide</h2>
             </Reveal>
-            <div className="mt-8 grid gap-7 sm:grid-cols-2 lg:grid-cols-3">
+            <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
               {related.map((p, i) => (
                 <PackageCard key={p.id} pkg={p} index={i} />
               ))}
@@ -166,7 +155,7 @@ export default function BlogPost({ params }) {
       {/* More guides */}
       <section className="py-16">
         <div className="container-x">
-          <h2 className="font-display text-2xl text-graphite">More guides</h2>
+          <h2 className="font-display text-2xl leading-8 text-graphite">More guides</h2>
           <div className="mt-6 flex flex-wrap gap-3">
             {posts
               .filter((p) => p.slug !== post.slug)
@@ -174,7 +163,7 @@ export default function BlogPost({ params }) {
                 <Link
                   key={p.slug}
                   href={`/blog/${p.slug}`}
-                  className="rounded-full border border-black/10 bg-white px-4 py-2 text-sm text-graphite transition hover:border-saffron hover:text-saffron-deep"
+                  className="inline-flex h-9 items-center rounded-lg border border-graphite/10 bg-paper px-3 text-sm text-graphite transition-colors duration-150 hover:border-graphite/20 hover:bg-fog focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-saffron-deep"
                 >
                   {p.title}
                 </Link>

@@ -1,16 +1,18 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import { motion, AnimatePresence } from "framer-motion";
 import PackageCard from "./PackageCard";
 import { packages, categories } from "@/data/packages";
 
 const sorts = [
-  { key: "featured", label: "Featured" },
-  { key: "price-asc", label: "Price ↑" },
-  { key: "price-desc", label: "Price ↓" },
-  { key: "duration", label: "Duration" },
+  { key: "featured", label: "Featured first" },
+  { key: "price-asc", label: "Price, low to high" },
+  { key: "price-desc", label: "Price, high to low" },
+  { key: "duration", label: "Shortest first" },
 ];
+
+const control =
+  "h-10 rounded-lg border border-graphite/10 bg-paper text-sm text-graphite outline-none transition-colors duration-150 hover:border-graphite/20 focus-visible:ring-2 focus-visible:ring-saffron-deep";
 
 export default function PackagesExplorer({ initialCategory = "all" }) {
   const [active, setActive] = useState(initialCategory);
@@ -34,79 +36,71 @@ export default function PackagesExplorer({ initialCategory = "all" }) {
     return out;
   }, [active, sort, query]);
 
-  const pills = [{ slug: "all", label: "All Tours" }, ...categories];
+  const pills = [{ slug: "all", label: "All tours" }, ...categories];
 
   return (
     <div>
       {/* Controls */}
-      <div className="flex flex-col gap-5 lg:flex-row lg:items-center lg:justify-between">
-        <div className="flex flex-wrap gap-2">
-          {pills.map((c) => (
-            <button
-              key={c.slug}
-              onClick={() => setActive(c.slug)}
-              className={`rounded-full border px-4 py-2 text-sm font-medium transition ${
-                active === c.slug
-                  ? "border-gold-deep bg-gold-deep text-white"
-                  : "border-black/10 bg-white text-slate hover:border-gold hover:text-graphite"
-              }`}
-            >
-              {c.label}
-            </button>
-          ))}
+      <div className="flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between">
+        <div className="flex flex-wrap gap-2" role="group" aria-label="Filter by type">
+          {pills.map((c) => {
+            const on = active === c.slug;
+            return (
+              <button
+                key={c.slug}
+                onClick={() => setActive(c.slug)}
+                aria-pressed={on}
+                className={`h-9 rounded-lg border px-3 text-sm transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-saffron-deep ${
+                  on
+                    ? "border-graphite bg-graphite text-cream"
+                    : "border-graphite/10 bg-paper text-slate hover:border-graphite/20 hover:bg-fog hover:text-graphite"
+                }`}
+              >
+                {c.label}
+              </button>
+            );
+          })}
         </div>
 
-        <div className="flex flex-wrap items-center gap-3">
-          <div className="relative">
-            <svg className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-slate/60" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
+        <div className="flex flex-wrap items-center gap-2">
+          <label className="relative">
+            <span className="sr-only">Search tours or cities</span>
+            <svg className="pointer-events-none absolute left-3 top-1/2 h-4 w-4 -translate-y-1/2 text-muted" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round">
               <circle cx="11" cy="11" r="7" /><path d="m20 20-3-3" />
             </svg>
             <input
               value={query}
               onChange={(e) => setQuery(e.target.value)}
               placeholder="Search tours or cities"
-              className="w-56 rounded-full border border-black/10 bg-white py-2 pl-9 pr-4 text-sm text-graphite placeholder:text-slate/60 outline-none focus:border-gold"
+              className={`${control} w-60 pl-9 pr-3 placeholder:text-muted`}
             />
-          </div>
-          <select
-            value={sort}
-            onChange={(e) => setSort(e.target.value)}
-            className="cursor-pointer rounded-full border border-black/10 bg-white px-4 py-2 text-sm text-graphite outline-none focus:border-gold"
-          >
-            {sorts.map((s) => (
-              <option key={s.key} value={s.key} className="bg-white">
-                {s.label}
-              </option>
-            ))}
-          </select>
+          </label>
+          <label>
+            <span className="sr-only">Sort tours</span>
+            <select value={sort} onChange={(e) => setSort(e.target.value)} className={`${control} cursor-pointer px-3`}>
+              {sorts.map((s) => (
+                <option key={s.key} value={s.key}>
+                  {s.label}
+                </option>
+              ))}
+            </select>
+          </label>
         </div>
       </div>
 
-      <p className="mt-6 text-sm text-slate">
-        Showing <span className="text-gold-deep">{list.length}</span> tour
-        {list.length === 1 ? "" : "s"}
+      <p className="mt-6 text-sm tabular-nums text-muted" aria-live="polite">
+        {list.length} {list.length === 1 ? "tour" : "tours"}
       </p>
 
       {/* Grid */}
-      <motion.div layout className="mt-8 grid gap-7 sm:grid-cols-2 lg:grid-cols-3">
-        <AnimatePresence mode="popLayout">
-          {list.map((p, i) => (
-            <motion.div
-              key={p.id}
-              layout
-              initial={{ opacity: 0, scale: 0.95 }}
-              animate={{ opacity: 1, scale: 1 }}
-              exit={{ opacity: 0, scale: 0.95 }}
-              transition={{ duration: 0.4 }}
-            >
-              <PackageCard pkg={p} index={i} />
-            </motion.div>
-          ))}
-        </AnimatePresence>
-      </motion.div>
+      <div className="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        {list.map((p, i) => (
+          <PackageCard key={p.id} pkg={p} index={i} />
+        ))}
+      </div>
 
       {list.length === 0 && (
-        <div className="mt-16 text-center text-slate">
+        <div className="mt-6 rounded-2xl border border-dashed border-graphite/15 px-6 py-16 text-center text-slate">
           No tours match that search. Try another city or clear the filters.
         </div>
       )}

@@ -25,9 +25,7 @@ const promises = [
     title: "Celebrate a festival with us",
     detail:
       "Time your trip with Holi's colours, Diwali's lamps or a village fair, and we'll weave the celebration into your route — the India most tours drive straight past.",
-    icon: (
-      <path d="M12 2v4M12 6l5 14H7l5-14ZM5 20h14M9 11h6M8 15h8" />
-    ),
+    icon: <path d="M12 2v4M12 6l5 14H7l5-14ZM5 20h14M9 11h6M8 15h8" />,
   },
   {
     title: "Late-night chai & jamming",
@@ -41,31 +39,27 @@ const promises = [
 
 export default function WelcomePromise() {
   return (
-    <section className="bg-paper py-20 md:py-28">
+    <section className="bg-paper py-24 md:py-32">
       <div className="container-x">
-        <Reveal>
-          <span className="text-sm font-semibold uppercase tracking-wider text-gold-deep">
-            The One Trust welcome
-          </span>
-          <h2 className="mt-3 max-w-2xl font-display text-3xl font-semibold text-graphite md:text-4xl">
+        <Reveal className="max-w-2xl">
+          <span className="eyebrow">The One Trust welcome</span>
+          <h2 className="mt-3 font-display text-4xl font-normal leading-tight tracking-[-0.02em] text-graphite md:text-5xl">
             Little things that cost us thought, and mean a lot to you
           </h2>
-          <p className="mt-4 max-w-2xl text-lg leading-relaxed text-slate">
+          <p className="mt-5 text-lg leading-relaxed text-slate">
             We don't just move you from monument to monument. These come with every
-            journey — because being looked after is half of what makes a trip unforgettable.
+            journey, because being looked after is half of what makes a trip.
           </p>
         </Reveal>
 
-        <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {promises.map((p, i) => (
-            <Reveal key={p.title} delay={(i % 4) * 0.08}>
-              <div className="h-full rounded-3xl border border-black/5 bg-white p-7 shadow-soft transition hover:-translate-y-1 hover:shadow-card">
-                <span className="flex h-12 w-12 items-center justify-center rounded-2xl bg-gold/12 text-gold-deep">
-                  <svg viewBox="0 0 24 24" className="h-6 w-6" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
-                    {p.icon}
-                  </svg>
-                </span>
-                <h3 className="mt-5 font-display text-lg text-graphite">{p.title}</h3>
+            <Reveal key={p.title} delay={(i % 4) * 0.05}>
+              <div className="h-full rounded-2xl border border-graphite/[0.08] bg-mist p-6">
+                <svg viewBox="0 0 24 24" aria-hidden className="h-5 w-5 text-muted" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
+                  {p.icon}
+                </svg>
+                <h3 className="mt-5 font-display text-xl leading-7 text-graphite">{p.title}</h3>
                 <p className="mt-2 text-sm leading-relaxed text-slate">{p.detail}</p>
               </div>
             </Reveal>

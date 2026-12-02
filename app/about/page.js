@@ -1,5 +1,7 @@
 import Link from "next/link";
 import Reveal from "@/components/Reveal";
+import PageHeader from "@/components/PageHeader";
+import CtaPanel from "@/components/CtaPanel";
 import { site, whatsappLink } from "@/data/site";
 
 export const metadata = {
@@ -12,31 +14,25 @@ export const metadata = {
 export default function AboutPage() {
   return (
     <>
-      <section className="relative overflow-hidden pt-36 pb-12">
-        <div className="pointer-events-none absolute inset-0">
-          <img src="/img/photos/udaipur-lake-1600.webp" alt="" className="h-full w-full object-cover opacity-20" />
-          <div className="absolute inset-0 bg-gradient-to-b from-mist via-mist/90 to-mist" />
-        </div>
-        <div className="container-x relative max-w-3xl">
-          <span className="eyebrow">About us</span>
-          <h1 className="mt-4 font-display text-4xl font-semibold leading-tight text-graphite md:text-6xl">
-            A small team that plans India by hand
-          </h1>
-        </div>
-      </section>
+      <PageHeader
+        image="/img/photos/haveli-1600.webp"
+        alt="A carved sandstone haveli courtyard in Rajasthan"
+        eyebrow="About us"
+        title="A small team that plans India by hand"
+      />
 
       {/* Founder letter */}
-      <section className="pb-6 pt-6">
+      <section className="py-16 md:py-24">
         <div className="container-x grid gap-10 lg:grid-cols-[320px_1fr] lg:gap-16">
           <Reveal>
-            <div className="overflow-hidden rounded-3xl shadow-card lg:sticky lg:top-28">
+            <div className="overflow-hidden rounded-2xl bg-fog lg:sticky lg:top-28">
               <img src="/img/founder.webp" alt="Brajesh Gurjar, founder of One Trust Travel" className="aspect-[4/5] w-full object-cover" />
             </div>
           </Reveal>
 
-          <Reveal delay={0.1}>
+          <Reveal delay={0.05}>
             <div className="max-w-2xl">
-              <p className="text-lg leading-relaxed text-graphite/90">
+              <p className="font-display text-2xl leading-[36px] text-graphite">
                 Hello — I'm Brajesh, and I run One Trust Travel out of a small
                 office in Gwalior. We're not a big agency with a call centre.
                 We're a handful of people who plan India trips the way we'd want
@@ -67,12 +63,12 @@ export default function AboutPage() {
                 send me a message. I'd be glad to help.
               </p>
 
-              <div className="mt-8 border-t border-black/10 pt-5">
+              <div className="mt-8 border-t border-graphite/10 pt-6">
                 <div className="font-display text-2xl text-graphite">Brajesh Gurjar</div>
-                <div className="text-sm text-slate">Founder · One Trust Travel · {site.address.city}, {site.address.state}</div>
+                <div className="mt-1 text-sm text-muted">Founder · One Trust Travel · {site.address.city}, {site.address.state}</div>
               </div>
 
-              <div className="mt-8 flex flex-wrap gap-4">
+              <div className="mt-8 flex flex-wrap gap-3">
                 <a href={whatsappLink("Hi Brajesh, I read your note and I'd like to plan a trip.")} target="_blank" rel="noopener noreferrer" className="btn-gold">
                   Message me on WhatsApp
                 </a>
@@ -84,48 +80,36 @@ export default function AboutPage() {
       </section>
 
       {/* How we work */}
-      <section className="mt-16 border-y border-black/5 bg-fog py-20">
+      <section className="border-y border-graphite/[0.06] bg-fog py-24">
         <div className="container-x">
           <Reveal className="max-w-2xl">
             <span className="eyebrow">How we work</span>
-            <h2 className="mt-3 font-display text-3xl text-graphite md:text-4xl">
+            <h2 className="mt-3 font-display text-4xl font-normal leading-tight tracking-[-0.02em] text-graphite md:text-5xl">
               Three promises we don't bend on
             </h2>
           </Reveal>
-          <div className="mt-10 grid gap-6 md:grid-cols-3">
+          <ol className="mt-12 grid gap-x-10 md:grid-cols-3">
             {[
               ["Private, every time", "Your own car, driver and guide. You never share a coach or run on someone else's clock."],
               ["Honest money", "One written price. No hidden extras, and no forced shopping stops where guides earn a commission."],
               ["Someone who answers", "One WhatsApp number for the whole trip, and a real person — often me — on the other end."],
             ].map(([t, d], i) => (
-              <Reveal key={t} delay={i * 0.08}>
-                <div className="h-full rounded-3xl border border-black/5 bg-paper p-7 shadow-soft">
-                  <div className="font-display text-4xl text-saffron/40">0{i + 1}</div>
-                  <h3 className="mt-3 font-display text-xl text-graphite">{t}</h3>
-                  <p className="mt-2 text-sm leading-relaxed text-slate">{d}</p>
-                </div>
+              <Reveal as="li" key={t} delay={i * 0.05} className="border-t border-graphite/10 py-6">
+                <span className="font-mono text-[13px] leading-5 text-muted">0{i + 1}</span>
+                <h3 className="mt-3 font-display text-xl leading-7 text-graphite">{t}</h3>
+                <p className="mt-2 text-sm leading-relaxed text-slate">{d}</p>
               </Reveal>
             ))}
-          </div>
+          </ol>
         </div>
       </section>
 
-      {/* Contact strip */}
-      <section className="py-20">
-        <div className="container-x max-w-3xl text-center">
-          <h2 className="font-display text-3xl font-semibold text-graphite md:text-4xl">
-            Come and see India with us
-          </h2>
-          <p className="mx-auto mt-4 max-w-lg text-slate">
-            Tell us your dates and what you're hoping for. We'll reply with a
-            plan and an honest price — usually within a few hours.
-          </p>
-          <div className="mt-8 flex flex-wrap justify-center gap-4">
-            <a href={whatsappLink()} target="_blank" rel="noopener noreferrer" className="btn-gold">WhatsApp us</a>
-            <Link href="/contact" className="btn-ghost">Contact</Link>
-          </div>
-        </div>
-      </section>
+      <CtaPanel
+        title="Come and see India with us"
+        text="Tell us your dates and what you're hoping for. We'll reply with a plan and an honest price, usually within a few hours."
+        primary={{ label: "WhatsApp us" }}
+        secondary={{ label: "Contact", href: "/contact" }}
+      />
     </>
   );
 }

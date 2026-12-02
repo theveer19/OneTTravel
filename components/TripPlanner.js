@@ -91,7 +91,7 @@ export default function TripPlanner() {
   }. Please suggest options.`;
 
   const chip =
-    "rounded-xl border border-black/10 bg-fog px-3 py-2.5 text-sm font-medium text-graphite transition hover:border-saffron hover:bg-saffron/10 hover:text-saffron-deep";
+    "h-10 rounded-lg border border-graphite/10 bg-mist px-3 text-sm text-graphite transition-colors duration-150 hover:border-graphite/20 hover:bg-fog focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-saffron-deep";
 
   return (
     <>
@@ -99,13 +99,15 @@ export default function TripPlanner() {
       <AnimatePresence>
         {!open && (
           <motion.button
-            initial={{ opacity: 0, y: 20, scale: 0.9 }}
-            animate={{ opacity: 1, y: 0, scale: 1 }}
-            exit={{ opacity: 0, y: 20, scale: 0.9 }}
+            initial={{ opacity: 0, y: 8 }}
+            animate={{ opacity: 1, y: 0 }}
+            exit={{ opacity: 0, y: 8 }}
+            transition={{ duration: 0.2, ease: [0.22, 1, 0.36, 1] }}
             onClick={() => setOpen(true)}
-            className="fixed bottom-5 left-5 z-[65] flex items-center gap-2 rounded-full bg-gradient-to-r from-saffron to-saffron-deep px-5 py-3 text-sm font-semibold text-ink shadow-gold transition hover:-translate-y-0.5"
+            className="fixed bottom-5 left-5 z-[65] flex h-11 items-center gap-2 rounded-full bg-graphite px-4 text-sm font-medium text-cream shadow-card transition-colors duration-150 hover:bg-[#2c2620] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-saffron focus-visible:ring-offset-2"
           >
-            <span className="text-base">✦</span> Plan my trip
+            <svg viewBox="0 0 24 24" aria-hidden className="h-4 w-4 text-cream/70" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"><circle cx="6" cy="18" r="2" /><circle cx="18" cy="6" r="2" /><path d="M8 18h5a3 3 0 0 0 0-6h-2a3 3 0 0 1 0-6h5" strokeDasharray="2 2.5" /></svg>
+            Plan my trip
           </motion.button>
         )}
       </AnimatePresence>
@@ -114,25 +116,25 @@ export default function TripPlanner() {
       <AnimatePresence>
         {open && (
           <motion.aside
-            initial={{ opacity: 0, y: 40, scale: 0.96 }}
-            animate={{ opacity: 1, y: 0, scale: 1 }}
-            exit={{ opacity: 0, y: 40, scale: 0.96 }}
-            transition={{ duration: 0.45, ease: [0.22, 1, 0.36, 1] }}
-            className="fixed bottom-5 left-4 right-4 z-[66] overflow-hidden rounded-3xl border border-black/5 bg-white/95 shadow-card backdrop-blur-xl sm:left-5 sm:right-auto sm:w-[370px]"
+            initial={{ opacity: 0, y: 12 }}
+            animate={{ opacity: 1, y: 0 }}
+            exit={{ opacity: 0, y: 12 }}
+            transition={{ duration: 0.3, ease: [0.22, 1, 0.36, 1] }}
+            className="fixed bottom-5 left-4 right-4 z-[66] overflow-hidden rounded-2xl border border-graphite/[0.08] bg-paper shadow-card sm:left-5 sm:right-auto sm:w-[370px]"
           >
             {/* Header */}
-            <div className="relative bg-gradient-to-r from-saffron via-saffron-deep to-rose px-5 py-4">
+            <div className="relative bg-[#1a1612] px-5 py-4">
               <button
                 onClick={() => setOpen(false)}
                 aria-label="Close"
-                className="absolute right-3 top-3 flex h-7 w-7 items-center justify-center rounded-full bg-black/15 text-white transition hover:bg-black/30"
+                className="absolute right-3 top-3 flex h-8 w-8 items-center justify-center rounded-lg text-cream/70 transition-colors duration-150 hover:bg-cream/10 hover:text-cream"
               >
-                ✕
+                <svg viewBox="0 0 24 24" aria-hidden className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round"><path d="M6 6l12 12M18 6 6 18" /></svg>
               </button>
-              <p className="text-xs font-semibold uppercase tracking-widest text-white/85">
+              <p className="text-[13px] leading-5 text-cream/60">
                 Step {step} of 3
               </p>
-              <h3 className="mt-0.5 font-display text-xl text-white">
+              <h3 className="mt-1 font-display text-xl leading-7 text-cream">
                 Let's find your perfect trip
               </h3>
             </div>
@@ -205,20 +207,20 @@ export default function TripPlanner() {
                         key={m.id}
                         href={`/packages/${m.slug}`}
                         onClick={() => setOpen(false)}
-                        className="flex items-center gap-3 rounded-2xl border border-black/5 bg-fog p-2 transition hover:border-saffron/50"
+                        className="flex items-center gap-3 rounded-xl border border-graphite/[0.08] bg-mist p-2 transition-colors duration-150 hover:border-graphite/20 hover:bg-fog"
                       >
                         <img
                           src={m.cover}
                           alt=""
-                          className="h-14 w-16 shrink-0 rounded-xl object-cover"
+                          className="h-14 w-16 shrink-0 rounded-lg object-cover"
                         />
                         <div className="min-w-0">
-                          <p className="truncate text-sm font-semibold text-graphite">
+                          <p className="truncate text-sm font-medium text-graphite">
                             {m.title}
                           </p>
                           <p className="text-xs text-slate">
                             {m.durationLabel} ·{" "}
-                            <Price amountINR={m.priceINR} className="font-semibold text-saffron-deep" />
+                            <Price amountINR={m.priceINR} className="font-medium tabular-nums text-graphite" />
                           </p>
                         </div>
                       </Link>
@@ -229,16 +231,16 @@ export default function TripPlanner() {
                     <Link
                       href={`/packages${catParam}`}
                       onClick={() => setOpen(false)}
-                      className="rounded-full bg-gradient-to-r from-saffron to-saffron-deep px-4 py-2.5 text-center text-sm font-semibold text-ink"
+                      className="btn-gold h-11 text-sm"
                     >
-                      See matching tours →
+                      See matching tours
                     </Link>
                     <a
                       href={whatsappLink(waText)}
                       target="_blank"
                       rel="noopener noreferrer"
                       onClick={() => setOpen(false)}
-                      className="rounded-full border border-black/10 bg-white px-4 py-2.5 text-center text-sm font-semibold text-graphite transition hover:border-saffron"
+                      className="btn-ghost h-11 text-sm"
                     >
                       Get a custom plan on WhatsApp
                     </a>

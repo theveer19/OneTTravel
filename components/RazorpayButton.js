@@ -22,20 +22,18 @@ export default function RazorpayButton() {
   if (!site.razorpayButtonId) return null;
 
   return (
-    <div className="glass-card overflow-hidden p-6">
-      <div className="flex items-center gap-3">
-        <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-gradient-to-br from-saffron to-saffron-deep text-white">
-          <svg viewBox="0 0 24 24" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="2">
-            <rect x="3" y="5" width="18" height="14" rx="2" />
-            <path d="M3 10h18" />
-          </svg>
-        </span>
+    <div className="surface p-6">
+      <div className="flex items-start gap-3">
+        <svg viewBox="0 0 24 24" aria-hidden className="h-5 w-5 shrink-0 text-muted" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round">
+          <rect x="3" y="5" width="18" height="14" rx="2" />
+          <path d="M3 10h18" />
+        </svg>
         <div>
-          <div className="text-xs uppercase tracking-wider text-slate">Confirm your booking</div>
-          <div className="font-medium text-graphite">Pay a secure deposit</div>
+          <div className="font-display text-xl leading-7 text-graphite">Pay a secure deposit</div>
+          <div className="text-[13px] leading-5 text-muted">Confirm your booking</div>
         </div>
       </div>
-      <p className="mt-3 text-sm text-slate">
+      <p className="mt-4 text-sm leading-relaxed text-slate">
         Ready to lock in your dates? Pay a deposit securely via Razorpay — cards,
         UPI, netbanking and wallets accepted.
       </p>

@@ -2,6 +2,9 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import Reveal from "@/components/Reveal";
 import StructuredData from "@/components/StructuredData";
+import PageHeader from "@/components/PageHeader";
+import StoryCard from "@/components/StoryCard";
+import Route from "@/components/Route";
 import { trips, getTrip } from "@/data/trips";
 import { getPackage } from "@/data/packages";
 import { site, whatsappLink } from "@/data/site";
@@ -58,39 +61,31 @@ export default function TripDetail({ params }) {
     ],
   };
 
-  const waText = `Hi One Trust Travel! I read "${trip.title}" and would like a similar trip. Please help me plan.`;
+  const waText = `Hi One Trust Travel, I read "${trip.title}" and would like a similar trip. Please help me plan.`;
 
   return (
     <>
       <StructuredData data={articleLd} />
       <StructuredData data={breadcrumbLd} />
 
-      {/* Hero */}
-      <section className="relative min-h-[60vh] overflow-hidden pt-32">
-        <img src={trip.cover} alt={trip.title} className="absolute inset-0 h-full w-full object-cover" />
-        <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/45 to-black/30" />
-        <div className="container-x relative flex min-h-[48vh] flex-col justify-end pb-12">
-          <nav className="mb-4 flex items-center gap-2 text-sm text-white/70">
-            <Link href="/" className="hover:text-saffron-light">Home</Link>
-            <span>/</span>
-            <Link href="/trips" className="hover:text-saffron-light">Real trips</Link>
-          </nav>
-          <h1 className="max-w-3xl font-display text-4xl font-semibold leading-tight text-white md:text-5xl">
-            {trip.title}
-          </h1>
-        </div>
-      </section>
+      <PageHeader
+        image={trip.cover}
+        alt={trip.title}
+        crumbs={[["Home", "/"], ["Real trips", "/trips"], [trip.snapshot.from]]}
+        title={trip.title}
+        meta={<Route stops={trip.snapshot.route} tone="dark" />}
+      />
 
       {/* Body + snapshot */}
-      <section className="py-14 md:py-20">
-        <div className="container-x grid gap-12 lg:grid-cols-[1fr_320px]">
+      <section className="py-16 md:py-24">
+        <div className="container-x grid gap-12 lg:grid-cols-[minmax(0,1fr)_320px] lg:gap-16">
           <article className="max-w-3xl">
-            <p className="mb-8 border-l-4 border-saffron pl-5 text-lg leading-relaxed text-graphite/90">
+            <p className="mb-12 font-display text-2xl leading-[36px] text-graphite">
               {trip.excerpt}
             </p>
             {trip.body.map((s, i) => (
-              <section key={i} className="mb-8">
-                <h2 className="font-display text-2xl text-graphite">{s.h2}</h2>
+              <section key={i} className="mb-10">
+                <h2 className="font-display text-2xl leading-8 text-graphite">{s.h2}</h2>
                 {s.paras?.map((p, j) => (
                   <p key={j} className="mt-4 leading-relaxed text-slate">{p}</p>
                 ))}
@@ -98,7 +93,7 @@ export default function TripDetail({ params }) {
                   <ul className="mt-4 space-y-2">
                     {s.list.map((li, k) => (
                       <li key={k} className="flex items-start gap-3 text-slate">
-                        <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-saffron" />
+                        <span aria-hidden className="mt-[11px] h-1 w-1 shrink-0 rounded-full bg-graphite/40" />
                         {li}
                       </li>
                     ))}
@@ -109,13 +104,10 @@ export default function TripDetail({ params }) {
 
             {/* Review */}
             {trip.review && (
-              <figure className="mt-10 rounded-3xl bg-gradient-to-br from-saffron via-saffron-deep to-rose p-8 text-white">
-                <div className="text-white/80">★★★★★</div>
-                <blockquote className="mt-3 font-display text-xl leading-relaxed">
-                  “{trip.review.quote}”
-                </blockquote>
-                <figcaption className="mt-4 text-sm text-white/85">
-                  — {trip.review.name}, {trip.review.from}
+              <figure className="mt-12 rounded-2xl bg-[#1a1612] p-8 text-cream md:p-10">
+                <blockquote className="font-display text-2xl leading-[36px]">“{trip.review.quote}”</blockquote>
+                <figcaption className="mt-6 text-sm leading-5 text-cream/65">
+                  {trip.review.name}, {trip.review.from}
                 </figcaption>
               </figure>
             )}
@@ -124,20 +116,23 @@ export default function TripDetail({ params }) {
           {/* Snapshot sidebar */}
           <aside className="lg:sticky lg:top-28 lg:h-fit">
             <div className="surface p-6">
-              <h2 className="font-display text-lg text-graphite">Trip snapshot</h2>
-              <dl className="mt-4 space-y-3 text-sm">
+              <h2 className="font-display text-xl leading-7 text-graphite">Trip snapshot</h2>
+              <dl className="mt-5 space-y-4 text-sm">
                 {[
                   ["Travellers", trip.snapshot.who],
                   ["From", trip.snapshot.from],
                   ["When", trip.snapshot.when],
                   ["Length", trip.snapshot.days],
-                  ["Route", trip.snapshot.route],
                 ].map(([k, v]) => (
                   <div key={k}>
-                    <dt className="text-xs uppercase tracking-wider text-slate/70">{k}</dt>
-                    <dd className="text-graphite">{v}</dd>
+                    <dt className="text-[13px] leading-5 text-muted">{k}</dt>
+                    <dd className="mt-0.5 text-graphite">{v}</dd>
                   </div>
                 ))}
+                <div>
+                  <dt className="text-[13px] leading-5 text-muted">Route</dt>
+                  <dd className="mt-0.5 text-graphite"><Route stops={trip.snapshot.route} /></dd>
+                </div>
               </dl>
 
               <a href={whatsappLink(waText)} target="_blank" rel="noopener noreferrer" className="btn-gold mt-6 w-full">
@@ -154,21 +149,22 @@ export default function TripDetail({ params }) {
       </section>
 
       {/* More trips */}
-      <section className="border-t border-black/5 bg-fog py-14">
+      <section className="border-t border-graphite/[0.06] bg-fog py-24">
         <div className="container-x">
-          <h2 className="font-display text-2xl text-graphite">More real trips</h2>
-          <div className="mt-6 grid gap-6 md:grid-cols-3">
+          <h2 className="font-display text-4xl font-normal leading-tight tracking-[-0.02em] text-graphite">More real trips</h2>
+          <div className="mt-10 grid gap-6 md:grid-cols-3">
             {trips
               .filter((t) => t.slug !== trip.slug)
               .map((t) => (
-                <Link
+                <StoryCard
                   key={t.slug}
                   href={`/trips/${t.slug}`}
-                  className="group overflow-hidden rounded-3xl border border-black/5 bg-paper shadow-soft transition hover:shadow-card"
-                >
-                  <img src={t.cover} alt={t.title} loading="lazy" className="aspect-[16/10] w-full object-cover transition-transform duration-700 group-hover:scale-105" />
-                  <p className="p-5 font-display text-lg text-graphite group-hover:text-saffron-deep">{t.title}</p>
-                </Link>
+                  image={t.cover}
+                  title={t.title}
+                  meta={t.snapshot.from}
+                  aside={t.snapshot.days}
+                  cta="Read the trip"
+                />
               ))}
           </div>
         </div>

@@ -1,6 +1,8 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import Reveal from "@/components/Reveal";
+import PageHeader from "@/components/PageHeader";
+import Route from "@/components/Route";
 import PackageCard from "@/components/PackageCard";
 import Price from "@/components/Price";
 import Icon from "@/components/Icon";
@@ -124,108 +126,89 @@ export default function PackageDetail({ params }) {
       <StructuredData data={trip} />
       <StructuredData data={breadcrumbLd} />
 
-      {/* HERO (dark photo banner) */}
-      <section className="relative min-h-[70vh] overflow-hidden pt-32">
-        <img src={pkg.cover} alt={pkg.title} className="absolute inset-0 h-full w-full object-cover" />
-        <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/45 to-black/30" />
-        <div className="container-x relative flex min-h-[55vh] flex-col justify-end pb-14">
-          <Reveal>
-            <nav className="mb-5 flex items-center gap-2 text-sm text-white/70">
-              <Link href="/" className="hover:text-gold-light">Home</Link>
-              <span>/</span>
-              <Link href="/packages" className="hover:text-gold-light">Tours</Link>
-              <span>/</span>
-              <span className="text-white/90">{pkg.title}</span>
-            </nav>
-            <div className="flex flex-wrap items-center gap-3">
-              <span className="rounded-full border border-gold/50 bg-gold/15 px-4 py-1.5 text-sm font-semibold text-gold-light backdrop-blur">
-                {pkg.durationLabel}
-              </span>
-              {pkg.destinations.map((d) => {
+      <PageHeader
+        image={pkg.cover}
+        alt={pkg.title}
+        crumbs={[["Home", "/"], ["Tours", "/packages"], [pkg.title]]}
+        title={pkg.title}
+        meta={
+          <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
+            <span>{pkg.durationLabel}</span>
+            <span aria-hidden className="text-cream/40">·</span>
+            <Route
+              stops={pkg.destinations}
+              tone="dark"
+              renderStop={(d) => {
                 const slug = `${d.toLowerCase()}-tours`;
-                const cls =
-                  "rounded-full bg-white/15 px-3 py-1.5 text-sm text-white backdrop-blur transition hover:bg-white/25";
                 return destSlugs.has(slug) ? (
-                  <Link key={d} href={`/destinations/${slug}`} className={cls}>
+                  <Link href={`/destinations/${slug}`} className="underline decoration-cream/30 underline-offset-4 transition-colors duration-150 hover:text-cream hover:decoration-cream">
                     {d}
                   </Link>
                 ) : (
-                  <span key={d} className={cls}>
-                    {d}
-                  </span>
+                  <span>{d}</span>
                 );
-              })}
-            </div>
-            <h1 className="mt-5 max-w-3xl font-display text-4xl font-semibold leading-tight text-white md:text-6xl">
-              {pkg.title}
-            </h1>
-          </Reveal>
-        </div>
-      </section>
+              }}
+            />
+          </div>
+        }
+      />
 
       {/* BODY (light) */}
       <section className="py-16 md:py-24">
-        <div className="container-x grid gap-12 lg:grid-cols-[1fr_380px]">
+        <div className="container-x grid gap-12 lg:grid-cols-[minmax(0,1fr)_360px] lg:gap-16">
           {/* Main */}
           <div>
             <Reveal>
-              <h2 className="font-display text-2xl text-graphite">Tour overview</h2>
+              <h2 className="font-display text-2xl leading-8 text-graphite">Tour overview</h2>
               <p className="mt-4 text-lg leading-relaxed text-slate">{pkg.description}</p>
             </Reveal>
 
             {/* Highlights */}
-            <Reveal className="mt-12">
-              <h3 className="font-display text-xl text-graphite">Trip highlights</h3>
-              <div className="mt-5 grid gap-3 sm:grid-cols-2">
+            <Reveal className="mt-16">
+              <h3 className="font-display text-2xl leading-8 text-graphite">Trip highlights</h3>
+              <ul className="mt-5 grid gap-x-8 gap-y-3 sm:grid-cols-2">
                 {pkg.highlights.map((h) => (
-                  <div key={h} className="flex items-start gap-3 rounded-2xl border border-black/5 bg-paper p-4 shadow-soft">
-                    <span className="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-gold/15 text-gold-deep">
-                      <svg viewBox="0 0 24 24" className="h-3.5 w-3.5" fill="none" stroke="currentColor" strokeWidth="3">
-                        <path d="M5 12l5 5L20 7" />
-                      </svg>
-                    </span>
-                    <span className="text-sm text-graphite/90">{h}</span>
-                  </div>
+                  <li key={h} className="flex items-start gap-3 text-[15px] leading-6 text-graphite">
+                    <svg viewBox="0 0 24 24" aria-hidden className="mt-0.5 h-4 w-4 shrink-0 text-muted" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"><path d="M5 12l5 5L20 7" /></svg>
+                    {h}
+                  </li>
                 ))}
-              </div>
+              </ul>
             </Reveal>
 
-            {/* Day-by-day itinerary */}
+            {/* Day-by-day itinerary: drawn as the dotted route */}
             {itinerary.length > 0 && (
-              <Reveal className="mt-12">
+              <Reveal className="mt-16">
                 <div className="flex flex-wrap items-center justify-between gap-4">
-                  <h3 className="font-display text-xl text-graphite">Day-by-day itinerary</h3>
+                  <h3 className="font-display text-2xl leading-8 text-graphite">Day-by-day itinerary</h3>
                   <a
                     href={whatsappLink(customizeText)}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2 rounded-full border border-gold/40 bg-gold/10 px-4 py-2 text-sm font-semibold text-gold-deep transition hover:bg-gold/20"
+                    className="btn-ghost h-10 text-sm"
                   >
-                    <svg viewBox="0 0 24 24" className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="2">
-                      <path d="M12 20h9" />
-                      <path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z" />
-                    </svg>
                     Customise this itinerary
                   </a>
                 </div>
-                <p className="mt-2 max-w-2xl text-sm leading-relaxed text-slate">
-                  Every tour is fully private and flexible — add nights, change the pace, upgrade
+                <p className="mt-3 max-w-2xl text-sm leading-relaxed text-slate">
+                  Every tour is fully private and flexible. Add nights, change the pace, upgrade
                   hotels, or swap a city. This is a starting point, not a fixed track. Tell us what
                   you have in mind and we'll tailor it to you.
                 </p>
-                <ol className="mt-7">
+                <ol className="relative mt-8">
+                  <span aria-hidden className="absolute bottom-4 left-[5px] top-2 border-l border-dashed border-graphite/25" />
                   {itinerary.map((it, i) => (
                     <li key={i} className="relative flex gap-5 pb-8 last:pb-0">
-                      {i < itinerary.length - 1 && (
-                        <span className="absolute left-[15px] top-9 h-[calc(100%-1rem)] w-px bg-gold/25" aria-hidden="true" />
-                      )}
-                      <span className="relative z-10 mt-1 flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-gold text-xs font-bold text-white shadow-soft">
-                        {i + 1}
-                      </span>
+                      <span
+                        aria-hidden
+                        className={`relative mt-1.5 h-[11px] w-[11px] shrink-0 rounded-full border-2 ${
+                          i === 0 ? "border-saffron bg-saffron" : "border-graphite/40 bg-mist"
+                        }`}
+                      />
                       <div className="min-w-0">
-                        <span className="text-xs font-semibold uppercase tracking-wider text-gold-deep">{it.day}</span>
-                        <h4 className="mt-0.5 font-display text-lg text-graphite">{it.title}</h4>
-                        <p className="mt-1 text-sm leading-relaxed text-slate">{it.detail}</p>
+                        <span className="text-[13px] leading-5 text-muted">{it.day}</span>
+                        <h4 className="mt-1 font-display text-xl leading-7 text-graphite">{it.title}</h4>
+                        <p className="mt-2 text-sm leading-relaxed text-slate">{it.detail}</p>
                       </div>
                     </li>
                   ))}
@@ -234,77 +217,66 @@ export default function PackageDetail({ params }) {
             )}
 
             {/* Gallery */}
-            <Reveal className="mt-12">
-              <h3 className="font-display text-xl text-graphite">Gallery</h3>
+            <Reveal className="mt-16">
+              <h3 className="font-display text-2xl leading-8 text-graphite">Gallery</h3>
               <div className="mt-5 grid grid-cols-2 gap-3 md:grid-cols-3">
                 {pkg.gallery.map((g, i) => (
                   <div
                     key={i}
-                    className={`relative overflow-hidden rounded-2xl shadow-soft ${i === 0 ? "col-span-2 row-span-2 md:col-span-2" : ""}`}
+                    className={`overflow-hidden rounded-2xl bg-fog ${i === 0 ? "col-span-2 row-span-2 md:col-span-2" : ""}`}
                   >
-                    <img src={g} alt={`${pkg.title} ${i + 1}`} loading="lazy" className="h-full w-full object-cover transition duration-700 hover:scale-105" />
+                    <img src={g} alt={`${pkg.title}, photo ${i + 1}`} loading="lazy" className="h-full w-full object-cover" />
                   </div>
                 ))}
               </div>
             </Reveal>
 
             {/* Inclusions */}
-            <Reveal className="mt-12">
-              <h3 className="font-display text-xl text-graphite">What's included</h3>
-              <div className="mt-5 flex flex-wrap gap-3">
+            <Reveal className="mt-16">
+              <h3 className="font-display text-2xl leading-8 text-graphite">What's included</h3>
+              <ul className="mt-5 grid gap-x-8 gap-y-3 sm:grid-cols-2">
                 {pkg.inclusions.map((inc) => (
-                  <span key={inc} className="rounded-full border border-black/10 bg-white px-4 py-2 text-sm text-slate shadow-soft">
-                    ✓ {inc}
-                  </span>
+                  <li key={inc} className="flex items-start gap-3 text-[15px] leading-6 text-graphite">
+                    <svg viewBox="0 0 24 24" aria-hidden className="mt-0.5 h-4 w-4 shrink-0 text-muted" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"><path d="M5 12l5 5L20 7" /></svg>
+                    {inc}
+                  </li>
                 ))}
-              </div>
+              </ul>
             </Reveal>
 
             {/* FAQ */}
-            <Reveal className="mt-12">
+            <Reveal className="mt-16">
               <FaqList items={faqs} />
             </Reveal>
           </div>
 
           {/* Booking sidebar */}
-          <aside className="lg:sticky lg:top-28 lg:h-fit">
-            {/* 1) Pay now — secure deposit, price fixed server-side (shows only when Razorpay is on) */}
-            <RazorpayCheckout
-              tour={{ slug: pkg.slug, title: pkg.title, priceINR: pkg.priceINR }}
-            />
-
-            {/* 2) Price & details, then WhatsApp, then Request */}
-            <div className="surface mt-4 overflow-hidden p-7">
-              <span className="text-xs uppercase tracking-wider text-slate">From / person</span>
-              <div className="mt-1 flex items-end gap-2">
-                <Price amountINR={pkg.priceINR} className="font-display text-4xl font-semibold text-gold-deep" />
-              </div>
-              <p className="mt-1 text-xs text-slate/80">Taxes as applicable · prices on request for custom dates</p>
+          <aside className="lg:self-start">
+            {/* 1) Price & details, then WhatsApp, then Request */}
+            <div className="surface p-6">
+              <span className="text-[13px] leading-5 text-muted">From, per person</span>
+              <Price amountINR={pkg.priceINR} className="mt-1 block text-[32px] font-medium leading-10 tabular-nums text-graphite" />
+              <p className="mt-1 text-[13px] leading-5 text-muted">Taxes as applicable · prices on request for custom dates</p>
 
               {offer && offer.enabled && (
-                <div className="mt-4 flex items-start gap-3 rounded-2xl border border-gold/30 bg-gold/10 p-3">
-                  <span className="text-xl leading-none">🎁</span>
-                  <p className="text-xs leading-relaxed text-graphite/90">
-                    <span className="font-bold text-gold-deep">{offer.percent}% off</span> this festive
-                    season — applied to your final quote with code{" "}
-                    <span className="font-semibold">{offer.code}</span>.
-                  </p>
-                </div>
+                <p className="mt-4 rounded-xl bg-mist p-4 text-sm leading-6 text-slate">
+                  <span className="font-medium text-graphite">{offer.percent}% off</span> this festive
+                  season, applied to your final quote with code{" "}
+                  <span className="keycap text-graphite">{offer.code}</span>
+                </p>
               )}
 
-              <div className="my-6 h-px bg-black/5" />
-
-              <ul className="space-y-3 text-sm text-slate">
-                <li className="flex items-center gap-3"><Icon name="clock" className="h-4 w-4 text-gold-deep" /> {pkg.durationLabel}</li>
-                <li className="flex items-center gap-3"><Icon name="pin" className="h-4 w-4 text-gold-deep" /> {pkg.destinations.join(" · ")}</li>
-                <li className="flex items-center gap-3"><Icon name="car" className="h-4 w-4 text-gold-deep" /> Private car &amp; licensed guide</li>
+              <ul className="mt-6 space-y-3 border-t border-graphite/[0.08] pt-6 text-sm text-slate">
+                <li className="flex items-center gap-3"><Icon name="clock" className="h-4 w-4 shrink-0 text-muted" /> {pkg.durationLabel}</li>
+                <li className="flex items-start gap-3"><Icon name="pin" className="mt-0.5 h-4 w-4 shrink-0 text-muted" /> <Route stops={pkg.destinations} /></li>
+                <li className="flex items-center gap-3"><Icon name="car" className="h-4 w-4 shrink-0 text-muted" /> Private car &amp; licensed guide</li>
               </ul>
 
               <a
                 href={whatsappLink(bookText)}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="btn-gold mt-7 w-full"
+                className="btn-gold mt-6 w-full"
               >
                 Book on WhatsApp
               </a>
@@ -312,32 +284,42 @@ export default function PackageDetail({ params }) {
                 Request a quote
               </Link>
 
-              <p className="mt-5 text-center text-xs text-slate">
-                Or call <a href={`tel:+${site.phoneIntl}`} className="text-gold-deep">{site.phoneDisplay}</a>
+              <p className="mt-5 text-center text-[13px] leading-5 text-muted">
+                Or call{" "}
+                <a href={`tel:+${site.phoneIntl}`} className="text-saffron-deep tabular-nums hover:underline">
+                  {site.phoneDisplay}
+                </a>
               </p>
-              <p className="mt-2 text-center text-xs text-slate">
+              <p className="mt-2 text-center text-[13px] leading-5 text-muted">
                 Want changes?{" "}
                 <a
                   href={whatsappLink(customizeText)}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="font-semibold text-gold-deep hover:underline"
+                  className="font-medium text-saffron-deep hover:underline"
                 >
-                  Customise this itinerary →
+                  Customise this itinerary
                 </a>
               </p>
             </div>
+            {/* 2) Pay now — secure deposit, price fixed server-side (shows only when Razorpay is on) */}
+            <div className="mt-4">
+              <RazorpayCheckout
+              tour={{ slug: pkg.slug, title: pkg.title, priceINR: pkg.priceINR }}
+            />
+            </div>
+
           </aside>
         </div>
       </section>
 
       {/* RELATED */}
-      <section className="border-t border-black/5 bg-fog py-20">
+      <section className="border-t border-graphite/[0.06] bg-fog py-24">
         <div className="container-x">
           <Reveal>
-            <h2 className="font-display text-3xl text-graphite">You may also like</h2>
+            <h2 className="font-display text-4xl font-normal leading-tight tracking-[-0.02em] text-graphite">You may also like</h2>
           </Reveal>
-          <div className="mt-10 grid gap-7 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {relatedFinal.map((p, i) => (
               <PackageCard key={p.id} pkg={p} index={i} />
             ))}

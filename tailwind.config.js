@@ -8,12 +8,13 @@ module.exports = {
   theme: {
     extend: {
       colors: {
-        // Apple-style light surfaces
-        paper: "#ffffff",
-        mist: "#f5f5f7",
-        fog: "#fbfbfd",
-        graphite: "#1d1d1f",
-        slate: "#6e6e73",
+        // Warm paper ramp (sandstone & marble). Text: graphite > slate > muted.
+        paper: "#fdfbf7",
+        mist: "#f7f4ee",
+        fog: "#f1ece3",
+        graphite: "#1f1b16",
+        slate: "#5e554a",
+        muted: "#7b7266",
         // Dark tokens kept for image heroes / overlays
         ink: {
           DEFAULT: "#0d0b08",
@@ -28,12 +29,12 @@ module.exports = {
         gold: {
           DEFAULT: "#ff9933",
           light: "#ffc069",
-          deep: "#e0701a",
+          deep: "#b4520f",
         },
         saffron: {
           DEFAULT: "#ff9933",
           light: "#ffc069",
-          deep: "#e0701a",
+          deep: "#b4520f",
         },
         // Vibrant secondary accents for maximalist pops
         rose: {
@@ -54,10 +55,11 @@ module.exports = {
         body: ["var(--font-body)", "system-ui", "sans-serif"],
       },
       boxShadow: {
-        glass: "0 8px 30px rgba(0,0,0,0.08)",
-        card: "0 18px 50px -24px rgba(0,0,0,0.22)",
-        soft: "0 2px 14px rgba(0,0,0,0.06)",
-        gold: "0 10px 30px -10px rgba(201,161,90,0.5)",
+        // Neutral, small shadows only. "gold" kept as a name so old uses stop glowing.
+        glass: "0 8px 24px rgba(31,27,22,0.06)",
+        card: "0 8px 24px rgba(31,27,22,0.08)",
+        soft: "0 1px 2px rgba(31,27,22,0.05)",
+        gold: "0 1px 2px rgba(31,27,22,0.08)",
       },
       backdropBlur: {
         xs: "2px",

@@ -1,8 +1,10 @@
-import Link from "next/link";
 import Reveal from "@/components/Reveal";
 import Icon from "@/components/Icon";
+import PageHeader from "@/components/PageHeader";
+import CtaPanel from "@/components/CtaPanel";
+import { packages } from "@/data/packages";
 import { whyChooseUs } from "@/data/content";
-import { site, whatsappLink } from "@/data/site";
+import { site } from "@/data/site";
 
 export const metadata = {
   title: "Why Choose Us — Private, Trusted India Tours",
@@ -11,81 +13,63 @@ export const metadata = {
   alternates: { canonical: site.url + "/why-choose-us" },
 };
 
-const stats = [
-  ["17+", "Signature tours"],
-  ["6", "States covered"],
-  ["100%", "Private trips"],
-  ["24/7", "WhatsApp support"],
-];
-
 export default function WhyPage() {
+  const stats = [
+    [String(packages.length), "Signature tours"],
+    ["6", "States covered"],
+    ["100%", "Private trips"],
+    ["24/7", "WhatsApp support"],
+  ];
+
   return (
     <>
-      <section className="relative overflow-hidden pt-36 pb-16">
-        <div className="pointer-events-none absolute inset-0">
-          <img src="/img/photos/haveli-1600.webp" alt="" className="h-full w-full object-cover opacity-25" />
-          <div className="absolute inset-0 bg-gradient-to-b from-mist via-mist/90 to-mist" />
-        </div>
-        <div className="container-x relative text-center">
-          <span className="eyebrow justify-center">Why One Trust</span>
-          <h1 className="mt-4 font-display text-5xl font-semibold leading-tight text-graphite md:text-6xl">
-            Built on <span className="text-gradient-gold">trust</span>, run by experts
-          </h1>
-          <p className="mx-auto mt-5 max-w-2xl text-slate">
-            We keep our tours private, our guides licensed and our pricing
-            honest — so you can relax and simply enjoy India.
-          </p>
-        </div>
-      </section>
+      <PageHeader
+        image="/img/photos/haveli-1600.webp"
+        alt="A carved sandstone haveli courtyard in Rajasthan"
+        title="Why travellers choose One Trust"
+        intro="We keep our tours private, our guides licensed and our pricing honest, so you can relax and simply enjoy India."
+      />
 
       {/* Stats */}
-      <section className="border-y border-black/5 bg-fog py-10">
-        <div className="container-x grid grid-cols-2 gap-8 md:grid-cols-4">
-          {stats.map(([n, l]) => (
-            <Reveal key={l} className="text-center">
-              <div className="font-display text-4xl font-semibold text-gold-deep">{n}</div>
-              <div className="mt-1 text-xs uppercase tracking-wider text-slate">{l}</div>
-            </Reveal>
+      <section className="border-b border-graphite/[0.06] bg-paper">
+        <dl className="container-x grid grid-cols-2 md:grid-cols-4">
+          {stats.map(([n, l], i) => (
+            <div key={l} className={`py-8 md:py-10 ${i > 0 ? "md:border-l md:border-graphite/[0.08] md:pl-8" : ""}`}>
+              <dt className="text-sm leading-5 text-muted">{l}</dt>
+              <dd className="mt-2 text-4xl font-medium leading-none tracking-[-0.02em] tabular-nums text-graphite">{n}</dd>
+            </div>
           ))}
-        </div>
+        </dl>
       </section>
 
       {/* Detailed reasons */}
       <section className="py-24">
-        <div className="container-x space-y-5">
+        <ol className="container-x">
           {whyChooseUs.map((w, i) => (
-            <Reveal key={w.title} delay={(i % 2) * 0.05}>
-              <div className="glass-card flex flex-col gap-5 p-7 sm:flex-row sm:items-center md:p-9">
-                <div className="flex h-16 w-16 shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br from-gold-light/20 to-gold-deep/10 text-gold ring-1 ring-gold/30">
-                  <Icon name={w.icon} className="h-7 w-7" />
-                </div>
-                <div>
-                  <h2 className="font-display text-2xl text-graphite">
-                    <span className="mr-3 text-gold/60">0{i + 1}</span>
-                    {w.title}
-                  </h2>
-                  <p className="mt-2 max-w-3xl text-slate">{w.text}</p>
-                </div>
+            <Reveal
+              as="li"
+              key={w.title}
+              className="grid gap-4 border-t border-graphite/10 py-8 last:border-b md:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] md:gap-10"
+            >
+              <div className="flex items-start gap-4">
+                <span className="mt-2 w-6 shrink-0 font-mono text-[13px] leading-5 text-muted">0{i + 1}</span>
+                <h2 className="font-display text-2xl leading-8 text-graphite">{w.title}</h2>
+              </div>
+              <div className="flex items-start gap-4 md:pt-1">
+                <Icon name={w.icon} className="mt-0.5 hidden h-5 w-5 shrink-0 text-muted md:block" />
+                <p className="max-w-2xl leading-relaxed text-slate">{w.text}</p>
               </div>
             </Reveal>
           ))}
-        </div>
+        </ol>
       </section>
 
-      {/* CTA */}
-      <section className="pb-28">
-        <div className="container-x">
-          <Reveal className="glass-card mx-auto max-w-4xl p-10 text-center md:p-14">
-            <h2 className="font-display text-3xl font-semibold text-graphite md:text-4xl">
-              Let's plan something you'll <span className="text-gradient-gold">remember</span>
-            </h2>
-            <div className="mt-8 flex flex-wrap justify-center gap-4">
-              <Link href="/packages" className="btn-gold">Browse tours</Link>
-              <a href={whatsappLink()} target="_blank" rel="noopener noreferrer" className="btn-ghost">Chat with us</a>
-            </div>
-          </Reveal>
-        </div>
-      </section>
+      <CtaPanel
+        title="Let's plan your India trip"
+        text="Tell us your dates and how you like to travel. You'll get a private itinerary and one written price."
+        primary={{ label: "Chat with us" }}
+        secondary={{ label: "Browse tours", href: "/packages" }}
+      />
     </>
   );
 }

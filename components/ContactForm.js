@@ -43,21 +43,24 @@ export default function ContactForm() {
   };
 
   const field =
-    "w-full rounded-2xl border border-black/10 bg-fog px-4 py-3 text-sm text-graphite placeholder:text-slate/60 outline-none transition focus:border-saffron focus:bg-white";
+    "w-full rounded-lg border border-graphite/10 bg-paper px-3 h-11 text-[15px] text-graphite placeholder:text-muted outline-none transition-colors duration-150 hover:border-graphite/20 focus-visible:border-saffron-deep focus-visible:ring-2 focus-visible:ring-saffron-deep/30";
 
   return (
-    <form onSubmit={onWhatsApp} className="glass-card p-7 md:p-8">
+    <form onSubmit={onWhatsApp} className="surface p-6 md:p-8">
+      <h2 className="font-display text-2xl leading-8 text-graphite">Send an enquiry</h2>
+      <p className="mt-1 text-sm leading-5 text-slate">It opens WhatsApp with your details filled in.</p>
+      <div className="mt-6" />
       <div className="grid gap-4 sm:grid-cols-2">
         <div>
-          <label className="mb-1.5 block text-xs uppercase tracking-wider text-slate">Full name</label>
+          <label className="mb-1.5 block text-sm leading-5 text-slate">Full name</label>
           <input className={field} value={form.name} onChange={set("name")} placeholder="Your name" required />
         </div>
         <div>
-          <label className="mb-1.5 block text-xs uppercase tracking-wider text-slate">Phone / WhatsApp</label>
-          <input className={field} value={form.phone} onChange={set("phone")} placeholder="+91 ..." />
+          <label className="mb-1.5 block text-sm leading-5 text-slate">Phone / WhatsApp</label>
+          <input className={field} value={form.phone} onChange={set("phone")} placeholder="+44 7700 900123" />
         </div>
         <div>
-          <label className="mb-1.5 block text-xs uppercase tracking-wider text-slate">Tour of interest</label>
+          <label className="mb-1.5 block text-sm leading-5 text-slate">Tour of interest</label>
           <select className={field} value={form.tour} onChange={set("tour")}>
             <option value="" className="bg-white">Not sure yet</option>
             {packages.map((p) => (
@@ -67,18 +70,18 @@ export default function ContactForm() {
         </div>
         <div className="grid grid-cols-2 gap-4">
           <div>
-            <label className="mb-1.5 block text-xs uppercase tracking-wider text-slate">Date</label>
+            <label className="mb-1.5 block text-sm leading-5 text-slate">Date</label>
             <input type="date" className={field} value={form.date} onChange={set("date")} />
           </div>
           <div>
-            <label className="mb-1.5 block text-xs uppercase tracking-wider text-slate">Guests</label>
+            <label className="mb-1.5 block text-sm leading-5 text-slate">Guests</label>
             <input type="number" min="1" className={field} value={form.guests} onChange={set("guests")} />
           </div>
         </div>
       </div>
       <div className="mt-4">
-        <label className="mb-1.5 block text-xs uppercase tracking-wider text-slate">Message</label>
-        <textarea className={`${field} min-h-[120px] resize-none`} value={form.message} onChange={set("message")} placeholder="Tell us how you like to travel..." />
+        <label className="mb-1.5 block text-sm leading-5 text-slate">Message</label>
+        <textarea className={`${field} h-auto min-h-[128px] resize-y py-3`} value={form.message} onChange={set("message")} placeholder="Tell us how you like to travel" />
       </div>
 
       <div className="mt-6 flex flex-col gap-3 sm:flex-row">
@@ -89,7 +92,7 @@ export default function ContactForm() {
           Send by email
         </button>
       </div>
-      <p className="mt-4 text-center text-xs text-slate/70">
+      <p className="mt-4 text-center text-[13px] leading-5 text-muted">
         We usually reply within a few hours, 7 days a week.
       </p>
     </form>

@@ -1035,6 +1035,297 @@ export const posts = [
       { q: "Which is safer, a private or group tour in India?", a: "A private tour reduces risk the most: a vetted driver, a guide who handles touts and timing, and one point of contact throughout your trip." },
     ],
   },
+
+  {
+    slug: "best-time-to-visit-india",
+    title: "The Best Time to Visit India: A Month-by-Month Guide",
+    metaTitle: "Best Time to Visit India — Month-by-Month Weather Guide",
+    metaDescription:
+      "When is the best time to visit India? October to March is ideal for the Golden Triangle and Rajasthan. A month-by-month guide to weather, crowds and festivals. Plan on WhatsApp.",
+    keyword: "best time to visit india",
+    cover: "/img/photos/taj-garden-800.webp",
+    excerpt:
+      "October to March is the sweet spot for North India — cool, dry and clear. Here's what to expect each month, and when to avoid the heat and the monsoon.",
+    date: "2026-12-02",
+    updated: "2026-12-02",
+    readTime: "9 min read",
+    relatedTours: [
+      "5-days-golden-triangle-discovery-tour",
+      "7-days-golden-triangle-tour",
+      "13-days-classic-rajasthan-cultural-tour",
+    ],
+    body: [
+      {
+        h2: "The short answer",
+        paras: [
+          "For the Golden Triangle, Rajasthan and most of North India, the best time to visit is October to March. The days are warm and clear, the nights are cool, and the Taj Mahal is at its most photogenic under blue skies.",
+          "April to June is very hot across the plains, and July to September is the monsoon. Neither rules India out, but they change what you should plan — more on that below.",
+        ],
+      },
+      {
+        h2: "October to March: the main season",
+        paras: [
+          "This is when most international travellers come, and for good reason. Daytime temperatures sit in a comfortable 20–28°C range for sightseeing, humidity is low, and the skies are clear for photography.",
+          "December and January are peak season — festive, beautiful, and slightly busier at the headline monuments. One local quirk: Delhi and Agra can get early-morning winter fog in late December and January, which occasionally delays a sunrise Taj view until it lifts. We plan around it.",
+        ],
+        list: [
+          "Best for: the Golden Triangle, Rajasthan, Varanasi, first-time visits",
+          "Pack a light jacket for cool evenings, especially December–January",
+        ],
+      },
+      {
+        h2: "April to June: the hot season",
+        paras: [
+          "The plains get genuinely hot — often 38–45°C by May. The upside is far fewer crowds and lower hotel prices, and with early starts and air-conditioned cars it's still very doable, especially if you're drawn to a quieter Taj Mahal.",
+          "It's also the best window for the Himalayan foothills and hill stations, which stay pleasant while the plains bake.",
+        ],
+      },
+      {
+        h2: "July to September: the monsoon",
+        paras: [
+          "The monsoon brings rain and humidity, but rarely all-day downpours in the north — showers tend to come in bursts, and the landscape turns lush and green. Prices are at their lowest.",
+          "Some regions actively shine now: Ladakh in the high Himalayas is at its best, and Kerala's backwaters are atmospheric in the rain. The Golden Triangle is still visitable between showers with a flexible plan.",
+        ],
+      },
+      {
+        h2: "Time your trip with a festival",
+        paras: [
+          "If you can, align your dates with one of India's great festivals — it turns a good trip into an unforgettable one. Diwali, the festival of lights, falls in October or November. Holi, the festival of colour, lands in March. The famous Pushkar Camel Fair is in November.",
+          "Tell us if you'd like to build a festival into your route and we'll weave it in — it's the side of India most tours drive straight past.",
+        ],
+      },
+      {
+        h2: "So when should you go?",
+        paras: [
+          "Choose October to March if you want the easiest weather and the classic experience. Choose April to June if you want fewer crowds, lower prices and don't mind the heat. Choose the monsoon months if you're after Ladakh, Kerala or the lowest prices.",
+          "Tell us your rough dates and what you'd like to see, and we'll tell you honestly whether it's a good window — and send a day-by-day plan within 24 hours.",
+        ],
+      },
+    ],
+    faqs: [
+      { q: "What is the best month to visit the Taj Mahal?", a: "November, February and March are ideal — clear skies, comfortable temperatures and good light for sunrise. December and January are also lovely but can have early-morning winter fog in Agra." },
+      { q: "Is it OK to visit India in summer?", a: "Yes, with planning. April to June is hot on the plains, but early starts, air-conditioned cars and quieter monuments make it workable — and it's the best season for the Himalayan hill stations." },
+      { q: "Does it rain everywhere during the monsoon?", a: "No. The monsoon (July–September) brings bursts of rain rather than constant downpours in the north, and regions like Ladakh are actually at their best. A flexible plan handles the showers easily." },
+    ],
+  },
+
+  {
+    slug: "golden-triangle-itinerary",
+    title: "The Perfect Golden Triangle Itinerary (Day-by-Day)",
+    metaTitle: "Golden Triangle Itinerary: Day-by-Day Delhi, Agra, Jaipur",
+    metaDescription:
+      "A day-by-day Golden Triangle itinerary — Delhi, Agra and Jaipur — with a sunrise Taj Mahal, what to see each day, and the right pace for first-timers. Get a custom plan on WhatsApp.",
+    keyword: "golden triangle itinerary",
+    cover: "/img/photos/amber-fort-800.webp",
+    excerpt:
+      "Delhi, Agra, Jaipur — a proven day-by-day Golden Triangle plan, from a sunrise Taj Mahal to Jaipur's forts, paced the way first-timers actually enjoy.",
+    date: "2026-12-02",
+    updated: "2026-12-02",
+    readTime: "10 min read",
+    relatedTours: [
+      "3-days-golden-triangle-private-tour",
+      "5-days-golden-triangle-discovery-tour",
+      "7-days-golden-triangle-tour",
+    ],
+    body: [
+      {
+        h2: "What the Golden Triangle is",
+        paras: [
+          "The Golden Triangle links three cities in North India — Delhi, Agra and Jaipur — in a neat loop that packs in the country's most famous sights: the Taj Mahal, Mughal forts, and the palaces and bazaars of Rajasthan's capital. It's the classic first trip to India, and for most people it's the perfect introduction.",
+          "Below is the itinerary we recommend most often. Five days is the comfortable version; you can compress it to three or stretch it to seven.",
+        ],
+      },
+      {
+        h2: "Day 1 — Delhi",
+        paras: [
+          "Arrive and settle in, then explore Old and New Delhi: the lanes and spice market around Jama Masjid, the towering Qutub Minar, the elegant Humayun's Tomb, and a drive past India Gate and the government buildings. It's a big, layered city — your guide makes sense of it.",
+        ],
+      },
+      {
+        h2: "Day 2 — Agra and the Taj Mahal",
+        paras: [
+          "Drive to Agra and see the mighty Agra Fort. The highlight comes the next morning: the Taj Mahal at sunrise, when the marble shifts from soft pink to glowing gold and the crowds are thinnest. It's worth the early alarm — it's the quietest, most magical hour to stand before it.",
+        ],
+        list: [
+          "Pro tip: a sunrise visit beats a midday one for both light and crowds",
+          "The ghost-city of Fatehpur Sikri sits on the Agra–Jaipur road — a perfect stop",
+        ],
+      },
+      {
+        h2: "Day 3 — Jaipur, the Pink City",
+        paras: [
+          "Travel to Jaipur, stopping at Fatehpur Sikri on the way. In Jaipur, the hilltop Amber Fort is the star — reached by jeep up to the gates — followed by the City Palace, the astronomical Jantar Mantar, and a photo stop at the honeycomb Hawa Mahal. The bazaars are some of India's best for textiles, jewellery and crafts.",
+        ],
+      },
+      {
+        h2: "How many days do you need?",
+        paras: [
+          "Three days covers the icons but moves fast, with long drives. Five days is the sweet spot — a full, unhurried day in each city. Seven days lets you slow down further or add a side trip: Ranthambore for tiger safaris, or Varanasi for the Ganges.",
+          "However long you take, we recommend doing the whole route by private car with a driver — it's flexible, comfortable, and lets you stop wherever you like along the way.",
+        ],
+      },
+      {
+        h2: "Make it yours",
+        paras: [
+          "This is a starting point, not a fixed track. Add a night, upgrade your hotels, swap in a cooking class or a village visit, or extend into Rajasthan. Tell us your dates and how you like to travel, and we'll send a personalised day-by-day plan within 24 hours — no obligation.",
+        ],
+      },
+    ],
+    faqs: [
+      { q: "How many days do you need for the Golden Triangle?", a: "Three days is the minimum, five days is the comfortable sweet spot for first-timers, and seven days lets you slow down or add Ranthambore or Varanasi." },
+      { q: "What's the best order — Delhi, Agra or Jaipur first?", a: "Most trips start in Delhi (the main international gateway), then Agra, then Jaipur, before returning to Delhi. It keeps the driving efficient and ends near your departure airport." },
+      { q: "Can the itinerary be customised?", a: "Completely. Every One Trust Travel tour is private, so you can change the pace, add nights or cities, upgrade hotels, or add experiences. Just tell us what you have in mind." },
+    ],
+  },
+
+  {
+    slug: "how-to-plan-a-trip-to-india",
+    title: "How to Plan a Trip to India: A First-Timer's Guide",
+    metaTitle: "How to Plan a Trip to India — A First-Timer's Guide",
+    metaDescription:
+      "Planning your first trip to India? How to choose when to go, how long to stay, what it costs, the e-visa, and how to travel safely and comfortably. Ask us anything on WhatsApp.",
+    keyword: "how to plan a trip to india",
+    cover: "/img/photos/india-gate-800.webp",
+    excerpt:
+      "Your first India trip, planned step by step — when to go, how long, the e-visa, budget, and how to travel safely without the stress.",
+    date: "2026-12-02",
+    updated: "2026-12-02",
+    readTime: "11 min read",
+    relatedTours: [
+      "5-days-golden-triangle-discovery-tour",
+      "7-days-golden-triangle-tour",
+      "8-days-golden-triangle-tour-with-udaipur",
+    ],
+    body: [
+      {
+        h2: "Start with when and how long",
+        paras: [
+          "Two decisions shape everything else: when you go and how long you have. For a first trip to North India, aim for October to March, when the weather is cool and clear. For length, a week covers the Golden Triangle comfortably; ten days adds Varanasi or a slice of Rajasthan; two weeks lets you go deep.",
+          "Don't try to see all of India in one trip. The country is vast — pick one region and enjoy it properly rather than spending your holiday on trains and planes.",
+        ],
+      },
+      {
+        h2: "Where to go on a first trip",
+        paras: [
+          "For most first-timers, the Golden Triangle — Delhi, Agra and Jaipur — is the ideal introduction: the Taj Mahal, Mughal forts, and Rajasthan's palaces, all in one easy loop. From there, the most popular add-ons are Varanasi for the Ganges, Udaipur and Jodhpur for Rajasthan's lakes and forts, or Ranthambore for tigers.",
+        ],
+      },
+      {
+        h2: "The e-visa",
+        paras: [
+          "Most travellers enter India on an e-Visa, applied for online before you travel — it's straightforward, but apply a couple of weeks ahead to be safe. You'll need a passport valid for at least six months and a recent photo.",
+          "Always apply through the official Indian government e-visa website, not a lookalike agency site that charges extra. If in doubt, we'll point you to the right page.",
+        ],
+      },
+      {
+        h2: "What a trip costs",
+        paras: [
+          "India works at every budget, but for a comfortable private trip — your own car, driver, licensed guides and good hotels — most travellers budget a mid-range daily rate plus flights. The big variables are your hotel level and how much you move around.",
+          "A private, all-inclusive quote removes the guesswork: you see one transparent price covering transport, guides and hotels, with no hidden extras or forced shopping stops.",
+        ],
+      },
+      {
+        h2: "Getting around safely and comfortably",
+        paras: [
+          "India's distances and traffic can be daunting for first-timers. The most comfortable way to travel the north is a private car with a driver — you set the pace, skip the crowded transfers, and have someone local handling the logistics. Fast trains like the Gatimaan Express are great for specific legs such as Delhi–Agra.",
+          "A good guide also quietly handles the touts, timings and queues, which is half of what makes a first trip relaxing rather than stressful.",
+        ],
+      },
+      {
+        h2: "A few practical basics",
+        paras: [
+          "Drink bottled or filtered water, eat freshly cooked food, carry a little cash for tips and small purchases, and dress modestly at temples. Pack light layers for cool winter evenings. None of it is complicated once you know — and we'll send you a simple pre-trip briefing.",
+        ],
+        list: [
+          "Passport valid 6+ months, e-visa approved before you fly",
+          "Light, modest clothing and a scarf for temples",
+          "A relaxed first day to adjust — don't over-pack the schedule",
+        ],
+      },
+      {
+        h2: "Let us do the planning",
+        paras: [
+          "If this feels like a lot, that's exactly what we're for. Tell us your dates, how long you have and what you'd love to see, and we'll send a personalised day-by-day plan with a clear, all-inclusive price within 24 hours — no obligation.",
+        ],
+      },
+    ],
+    faqs: [
+      { q: "Is India easy to travel for first-timers?", a: "With a private car, driver and guide, yes — the logistics, touts and timings are handled for you, so you can simply enjoy it. Independent travel is possible too but more demanding on a first trip." },
+      { q: "How much should I budget for a trip to India?", a: "It varies widely with hotel level and route. A comfortable private tour has a mid-range daily cost plus flights; an all-inclusive quote shows one transparent price for transport, guides and hotels with no hidden extras." },
+      { q: "Do I need a visa to visit India?", a: "Most travellers need an e-Visa, applied for online before travel through the official Indian government site. Apply a couple of weeks ahead and make sure your passport is valid for at least six months." },
+    ],
+  },
+
+  {
+    slug: "how-to-choose-india-tour-operator",
+    title: "How to Choose a Good India Tour Operator",
+    metaTitle: "How to Choose a Good India Tour Operator (Checklist)",
+    metaDescription:
+      "Not all India tour operators are equal. How to spot a trustworthy one — private vs group, hidden costs, driver commissions, and the questions to ask before you pay.",
+    keyword: "how to choose india tour operator",
+    cover: "/img/photos/haveli-800.webp",
+    excerpt:
+      "The honest checklist for picking an India tour operator you can trust — what to ask, the red flags, and how to avoid hidden costs and forced shopping.",
+    date: "2026-12-02",
+    updated: "2026-12-02",
+    readTime: "9 min read",
+    relatedTours: [
+      "3-days-golden-triangle-private-tour",
+      "5-days-golden-triangle-discovery-tour",
+      "7-days-golden-triangle-tour",
+    ],
+    body: [
+      {
+        h2: "Why the operator matters more than the itinerary",
+        paras: [
+          "Most India itineraries look similar on paper — the same forts, the same Taj Mahal. What actually decides whether your trip is wonderful or stressful is who runs it: the quality of your driver and guide, the honesty of the pricing, and whether someone picks up the phone when a plan changes.",
+          "Here's an honest checklist for choosing well, whoever you book with.",
+        ],
+      },
+      {
+        h2: "Private or group?",
+        paras: [
+          "A private tour gives you your own car, driver and guide, so you set the pace and skip the fixed timings and crowds of a coach. A group tour is cheaper but you move on the group's schedule. For most travellers — especially first-timers and families — private is worth it for the comfort and flexibility.",
+        ],
+      },
+      {
+        h2: "Watch for hidden costs and forced shopping",
+        paras: [
+          "This is the biggest red flag in Indian tours. Some cheap packages make their money by routing you to shops and 'emporiums' where the driver earns a commission on whatever you buy — eating hours of your trip. Others quote a low headline price, then add monument fees, guide charges and taxes later.",
+          "Ask directly: are there any shopping stops? Is the price all-inclusive? A good operator says no forced shopping, and gives you one transparent quote covering transport, guides, hotels and taxes.",
+        ],
+        list: [
+          "Red flag: suspiciously cheap prices (the shortfall comes from shopping commissions)",
+          "Red flag: vague quotes with 'extras payable locally'",
+          "Green flag: one clear all-inclusive price, in writing",
+        ],
+      },
+      {
+        h2: "Can you actually reach them?",
+        paras: [
+          "On the road, things change — a flight shifts, you want an extra hour at a fort. You want a real person who answers quickly, not a call-centre queue. Before you book, message them a question and see how fast and how human the reply is. That response is a preview of your whole trip.",
+        ],
+      },
+      {
+        h2: "Check the trust signals",
+        paras: [
+          "Look for genuine reviews, real photos of real travellers rather than stock images, a named person behind the business, and a clear address and contact details. Be wary of pages full of generic claims and no real faces. Trust is built on specifics.",
+        ],
+      },
+      {
+        h2: "A fair deposit, not the full amount",
+        paras: [
+          "A reasonable operator takes a deposit to confirm your booking, with the balance due later — not the entire cost upfront to a stranger. Secure, traceable payment and a clear cancellation policy matter. If someone pushes for full payment immediately by an untraceable method, walk away.",
+          "That's how we work at One Trust Travel: fully private tours, one transparent all-inclusive price, no forced shopping, a real founder who answers the phone, and a deposit to book with the balance on arrival. Ask us anything before you commit.",
+        ],
+      },
+    ],
+    faqs: [
+      { q: "How do I know an India tour operator is genuine?", a: "Look for real reviews and real traveller photos, a named person and clear contact details, a transparent all-inclusive price, and a quick, human reply when you message them. Vague pricing and stock photos are warning signs." },
+      { q: "What are forced shopping stops?", a: "Some cheap tours route you to shops where the driver earns commission, eating into your sightseeing time. A good operator states clearly that there are no forced shopping stops." },
+      { q: "Should I pay the full amount upfront?", a: "No. A fair operator takes a deposit to confirm, with the balance due later, using secure and traceable payment. Being pushed to pay everything upfront by an untraceable method is a red flag." },
+    ],
+  },
 ];
 
 export const getPost = (slug) => posts.find((p) => p.slug === slug);

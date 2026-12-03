@@ -69,7 +69,6 @@ export default function RootLayout({ children }) {
     "@type": "TravelAgency",
     "@id": `${site.url}/#organization`,
     name: site.name,
-    alternateName: "Onet Trust Travel",
     description: site.description,
     url: `${site.url}/`,
     logo: `${site.url}/img/logo.png`,

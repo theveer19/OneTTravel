@@ -63,16 +63,20 @@ export const viewport = {
 };
 
 export default function RootLayout({ children }) {
+  const sameAs = Object.values(site.social).filter(Boolean);
   const org = {
     "@context": "https://schema.org",
     "@type": "TravelAgency",
+    "@id": `${site.url}/#organization`,
     name: site.name,
     alternateName: "Onet Trust Travel",
     description: site.description,
-    url: site.url,
+    url: `${site.url}/`,
+    logo: `${site.url}/img/logo.png`,
     telephone: "+" + site.phoneIntl,
     email: site.email,
     image: site.url + "/img/og.jpg",
+    founder: { "@type": "Person", name: "Brajesh Gurjar", url: `${site.url}/about` },
     address: {
       "@type": "PostalAddress",
       streetAddress: site.address.line1,
@@ -96,7 +100,7 @@ export default function RootLayout({ children }) {
       "Amritsar",
       "India",
     ].map((name) => ({ "@type": "Place", name })),
-    sameAs: [site.social.instagram, site.social.facebook, site.social.youtube],
+    ...(sameAs.length ? { sameAs } : {}),
   };
 
   return (

@@ -24,7 +24,7 @@ export function generateMetadata({ params }) {
   const pkg = getPackage(params.slug);
   if (!pkg) return { title: "Tour not found" };
   return {
-    title: `${pkg.title} — ${pkg.durationLabel}`,
+    title: pkg.title,
     description: pkg.summary + " " + pkg.description.slice(0, 110),
     keywords: [
       pkg.title,

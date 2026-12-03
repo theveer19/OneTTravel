@@ -7,7 +7,7 @@ export const site = {
   // The discount is applied at quotation time (so secure deposit flow is unaffected);
   // travellers mention the code when they enquire or book on WhatsApp.
   offer: {
-    enabled: true,
+    enabled: false,
     badge: "Christmas & New Year Special",
     percent: 25,
     headline: "25% off every India tour this festive season",
@@ -17,8 +17,9 @@ export const site = {
   },
   description:
     "One Trust Travel crafts private, expertly guided journeys across India — the Taj Mahal, the Golden Triangle, Rajasthan, Varanasi and wildlife trails. Private cars, licensed guides and honest, all-inclusive pricing.",
-  // Change these to the live domain once deployed.
-  url: "https://onetrusttravel.com",
+  // Must match the primary domain in Vercel (the apex 308-redirects to www).
+  // Used for canonicals, sitemap, robots.txt, Open Graph and JSON-LD.
+  url: "https://www.onetrusttravel.com",
   locale: "en_IN",
   // Contact details — update to the travel brand's own line/inbox when ready.
   phoneDisplay: "+91 70004 18227",
@@ -54,10 +55,12 @@ export const site = {
     pin: "474011",
     country: "India",
   },
+  // Paste full profile URLs (e.g. "https://instagram.com/yourhandle").
+  // Empty values are left out of the TravelAgency schema's sameAs.
   social: {
-    instagram: "https://instagram.com/",
-    facebook: "https://facebook.com/",
-    youtube: "https://youtube.com/",
+    instagram: "",
+    facebook: "",
+    youtube: "",
   },
   // Approx. conversion rates from INR. Update periodically or wire to a live API.
   currencyRates: {

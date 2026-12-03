@@ -28,3 +28,6 @@ yarn-error.log*
 
 # typescript
 *.tsbuildinfo
+
+# SEO audit output (local only)
+/www.onetrusttravel.com-audit/

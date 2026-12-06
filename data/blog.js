@@ -4,6 +4,761 @@
 
 export const posts = [
   {
+    "slug": "two-weeks-in-india-itinerary",
+    "title": "Two Weeks in India: The Perfect 14-Day Itinerary",
+    "metaTitle": "Two Weeks in India: The Perfect 14-Day Itinerary (2027)",
+    "metaDescription": "A realistic 14-day India itinerary covering Delhi, the Golden Triangle, Rajasthan and the Ganges, with pace, costs and what to skip. Get a plan on WhatsApp.",
+    "keyword": "two weeks in india itinerary",
+    "cover": "/img/photos/amber-fort-800.webp",
+    "excerpt": "Fourteen days is enough to see North India properly without rushing. Here is the route we recommend, day by day, and what to add or cut.",
+    "date": "2026-12-06",
+    "updated": "2026-12-06",
+    "readTime": "9 min read",
+    "relatedTours": [
+      "7-days-golden-triangle-tour",
+      "8-days-golden-triangle-tour-with-udaipur",
+      "13-days-classic-rajasthan-cultural-tour"
+    ],
+    "body": [
+      {
+        "h2": "The short answer",
+        "paras": [
+          "Two weeks is the sweet spot for a first trip to North India. You can see the Golden Triangle (Delhi, Agra, Jaipur) at a relaxed pace and still add Rajasthan or the Ganges without living out of a suitcase.",
+          "Our recommended shape: 3 days settling in and seeing Delhi and Agra, 3 days in Jaipur and the Rajasthan road, 4 days deeper into Rajasthan, and a few days for a contrast such as Varanasi before flying home."
+        ]
+      },
+      {
+        "h2": "Days 1-4: Delhi and Agra",
+        "paras": [
+          "Arrive in Delhi, recover from the flight, and spend a day on Old and New Delhi. Then drive or take the fast train to Agra for the Taj Mahal at sunrise and Agra Fort."
+        ],
+        "list": [
+          "Day 1: arrive Delhi, easy evening",
+          "Day 2: Old and New Delhi sightseeing",
+          "Day 3: travel to Agra, Taj Mahal and Agra Fort",
+          "Day 4: Fatehpur Sikri on the road to Jaipur"
+        ]
+      },
+      {
+        "h2": "Days 5-8: Jaipur and into Rajasthan",
+        "paras": [
+          "Two nights in Jaipur cover Amber Fort, the City Palace, Hawa Mahal and the bazaars. From there, head to Pushkar or Jodhpur to feel the shift into desert Rajasthan."
+        ]
+      },
+      {
+        "h2": "Days 9-12: deeper Rajasthan",
+        "paras": [
+          "Udaipur's lakes and palaces are the romantic high point of most trips. With more time, Jaisalmer's golden fort and a night in the Thar desert are unforgettable."
+        ]
+      },
+      {
+        "h2": "Days 13-14: a contrast, then home",
+        "paras": [
+          "Fly to Varanasi for the Ganga aarti and a sunrise boat ride, or simply return to Delhi for last-minute shopping before your flight. Either way, end gently rather than cramming a final city.",
+          "Tell us your dates and travel style and we will send a day-by-day version of this within 24 hours, with hotels and a private car and driver throughout."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "best-places-to-visit-in-india-first-time",
+    "title": "Best Places to Visit in India for First-Timers",
+    "metaTitle": "Best Places to Visit in India for First-Timers (2027)",
+    "metaDescription": "The best places to visit in India on a first trip - Delhi, Agra, Jaipur, Udaipur, Varanasi and Kerala - with how long to spend and how to combine them.",
+    "keyword": "best places to visit in india for first time",
+    "cover": "/img/photos/hawa-mahal-800.webp",
+    "excerpt": "You cannot see all of India in one trip. These are the places that reward a first visit most, and how to string them together.",
+    "date": "2026-12-05",
+    "updated": "2026-12-05",
+    "readTime": "8 min read",
+    "relatedTours": [
+      "7-days-golden-triangle-tour",
+      "8-days-golden-triangle-tour-with-udaipur",
+      "8-days-golden-triangle-tour-with-varanasi"
+    ],
+    "body": [
+      {
+        "h2": "Start with the Golden Triangle",
+        "paras": [
+          "For a first trip, the Golden Triangle - Delhi, Agra and Jaipur - is the obvious and correct choice. It packs the Taj Mahal, Mughal forts, royal palaces and India's best-known markets into a compact, well-connected route."
+        ]
+      },
+      {
+        "h2": "Then pick your flavour of India",
+        "paras": [
+          "After the triangle, add one region that matches what you came for, rather than trying to see everything."
+        ],
+        "list": [
+          "Udaipur and Rajasthan for palaces, lakes and desert forts",
+          "Varanasi for the Ganges, temples and India's spiritual side",
+          "Kerala for backwaters, tea hills and a slower, greener pace",
+          "Ranthambore for a tiger safari, easy to add to the triangle"
+        ]
+      },
+      {
+        "h2": "How long you need",
+        "paras": [
+          "The Golden Triangle alone needs 5 days to be comfortable. Add 3-4 days for Rajasthan or Varanasi, or a week for Kerala in the south. A first trip of 10-14 days usually combines the triangle with one of these."
+        ]
+      },
+      {
+        "h2": "What to skip on a first trip",
+        "paras": [
+          "Resist adding a fourth and fifth city to a short trip. India rewards a slower pace, and the travel time between regions is longer than the map suggests. One region, done well, beats three rushed.",
+          "Not sure which fits you? Send us your interests and we will suggest a route and send a plan within 24 hours."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "india-trip-cost",
+    "title": "How Much Does a Trip to India Cost? (Per Person, 2027)",
+    "metaTitle": "How Much Does a Trip to India Cost? Per Person 2027",
+    "metaDescription": "What a private India tour really costs per person in 2027 - budget, mid-range and luxury - and what should be included in a fair quote.",
+    "keyword": "how much does a trip to india cost",
+    "cover": "/img/photos/haveli-800.webp",
+    "excerpt": "A clear breakdown of what a guided India trip costs per person in 2027, from budget to luxury, and where the money actually goes.",
+    "date": "2026-12-05",
+    "updated": "2026-12-05",
+    "readTime": "7 min read",
+    "relatedTours": [
+      "7-days-golden-triangle-tour",
+      "5-days-golden-triangle-discovery-tour",
+      "13-days-classic-rajasthan-cultural-tour"
+    ],
+    "body": [
+      {
+        "h2": "The short answer",
+        "paras": [
+          "For a private, guided trip to North India in 2027, budget roughly USD 90-150 per person per day at a comfortable mid-range level, less for budget hotels and more for luxury palaces. That covers hotels, a private car and driver, guides and monument tickets - but not international flights."
+        ]
+      },
+      {
+        "h2": "Budget, mid-range and luxury",
+        "paras": [
+          "The biggest cost lever is hotels. The touring itself - car, driver, guide - costs about the same whether you sleep in a guesthouse or a palace."
+        ],
+        "list": [
+          "Budget: clean 3-star hotels, from about USD 60-90 per person per day",
+          "Mid-range: good 4-star and heritage hotels, about USD 90-150",
+          "Luxury: 5-star and palace hotels, USD 200+ and up"
+        ]
+      },
+      {
+        "h2": "What a fair quote includes",
+        "paras": [
+          "Compare like with like. A cheap quote that leaves out tickets, guides, tolls or taxes is not cheaper by the end of the trip."
+        ],
+        "list": [
+          "Hotels on the stated star level, with breakfast",
+          "A private air-conditioned car and driver throughout",
+          "Licensed local guides at the main sights",
+          "All monument entry tickets and taxes"
+        ]
+      },
+      {
+        "h2": "How to bring the cost down",
+        "paras": [
+          "Travel as a pair or small group to share the car, choose mid-range over luxury hotels, and travel in the shoulder season. Tell us your budget and we will build a trip that fits it, with a fixed price before you pay."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "north-india-vs-south-india",
+    "title": "North India vs South India: Which to Visit First",
+    "metaTitle": "North India vs South India: Which to Visit First",
+    "metaDescription": "North India or South India for your first trip? How they differ in sights, pace, food and weather - and which suits you. Get a tailored plan on WhatsApp.",
+    "keyword": "north india vs south india",
+    "cover": "/img/photos/ganga-aarti-800.webp",
+    "excerpt": "North and South India feel like two different countries. Here is how they differ, and which one to see first.",
+    "date": "2026-12-04",
+    "updated": "2026-12-04",
+    "readTime": "7 min read",
+    "relatedTours": [
+      "7-days-golden-triangle-tour",
+      "8-days-golden-triangle-tour-with-varanasi",
+      "13-days-classic-rajasthan-cultural-tour"
+    ],
+    "body": [
+      {
+        "h2": "The quick answer",
+        "paras": [
+          "For most first-time visitors, North India wins - it has the Taj Mahal, the Golden Triangle, Rajasthan's forts and the Ganges, all on one well-connected route. Save South India for a second trip, or when you want a slower, greener holiday."
+        ]
+      },
+      {
+        "h2": "North India",
+        "paras": [
+          "Big-hitting monuments, Mughal and Rajput history, desert landscapes and lively cities. The pace is faster and the sights are iconic."
+        ],
+        "list": [
+          "Best for: first trips, history and architecture, classic India",
+          "Highlights: Taj Mahal, Jaipur, Udaipur, Varanasi",
+          "Season: October to March"
+        ]
+      },
+      {
+        "h2": "South India",
+        "paras": [
+          "Greener, calmer and more tropical: Kerala's backwaters and tea hills, Tamil Nadu's temple towns, and a gentler rhythm. The food, language and temples differ from the north."
+        ],
+        "list": [
+          "Best for: second trips, nature, relaxation, temples",
+          "Highlights: Kerala backwaters, Munnar, Madurai, Mysore",
+          "Season: roughly November to March"
+        ]
+      },
+      {
+        "h2": "Or combine both",
+        "paras": [
+          "With three weeks you can do the North India classics and finish with a few relaxed days in Kerala. Tell us your dates and what you enjoy, and we will suggest the right balance."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "india-with-kids",
+    "title": "India with Kids: A Family Trip-Planning Guide",
+    "metaTitle": "India with Kids: A Family Trip-Planning Guide (2027)",
+    "metaDescription": "Planning India with children? How to choose the route, keep days easy, handle food and health, and what families love most. Get a family plan on WhatsApp.",
+    "keyword": "india with kids",
+    "cover": "/img/photos/tiger-ranthambore-800.webp",
+    "excerpt": "India is a brilliant family destination if you plan the pace right. Here is how to make a trip with children smooth and fun.",
+    "date": "2026-12-04",
+    "updated": "2026-12-04",
+    "readTime": "7 min read",
+    "relatedTours": [
+      "5-days-golden-triangle-discovery-tour",
+      "7-days-golden-triangle-tour-with-ranthambore",
+      "7-days-golden-triangle-tour"
+    ],
+    "body": [
+      {
+        "h2": "Choose a gentle route",
+        "paras": [
+          "A relaxed Golden Triangle is the ideal family trip: short-ish drives, forts to explore, and a tiger safari at Ranthambore that children never forget. Keep it to 7-10 days and build in rest."
+        ]
+      },
+      {
+        "h2": "Keep each day easy",
+        "paras": [
+          "One main sight a day is plenty with children. Start early to beat the heat and crowds, break for a proper lunch, and keep afternoons flexible for a pool or downtime."
+        ],
+        "list": [
+          "A private car with space and a child seat, not public transport",
+          "Hotels with a pool for the afternoon",
+          "A guide who can tell the stories behind the forts"
+        ]
+      },
+      {
+        "h2": "Food and health",
+        "paras": [
+          "Stick to freshly cooked, hot food and bottled or filtered water. Most hotel and restaurant food is gentle and tasty. Carry basic medicines, hand sanitiser and sunscreen, and build in slower days."
+        ]
+      },
+      {
+        "h2": "What kids love most",
+        "paras": [
+          "Elephant and camel sightings, the tiger safari, flying kites, cycle-rickshaw rides in the old cities, and the colour of the bazaars. Tell us your children's ages and we will shape a trip around them."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "sim-card-india",
+    "title": "Getting a SIM Card & Staying Connected in India",
+    "metaTitle": "India SIM Card for Tourists: eSIM, Data & Setup 2027",
+    "metaDescription": "How to get a tourist SIM or eSIM in India in 2027 - where to buy, what you need, costs and whether an eSIM is easier. A simple guide for visitors.",
+    "keyword": "india sim card for tourists",
+    "cover": "/img/photos/india-gate-800.webp",
+    "excerpt": "Staying online in India is easy once you know the options. Here is how to get a SIM or eSIM, and what it costs.",
+    "date": "2026-12-03",
+    "updated": "2026-12-03",
+    "readTime": "5 min read",
+    "relatedTours": [
+      "7-days-golden-triangle-tour",
+      "5-days-golden-triangle-discovery-tour",
+      "taj-mahal-sunrise-tour-from-delhi"
+    ],
+    "body": [
+      {
+        "h2": "The easiest option: an eSIM",
+        "paras": [
+          "If your phone supports eSIM, buy an India travel eSIM online before you fly. It activates the moment you land, with no paperwork or queues at the airport. For most visitors this is the simplest choice."
+        ]
+      },
+      {
+        "h2": "A physical tourist SIM",
+        "paras": [
+          "You can also buy a prepaid tourist SIM from the official airport counters or a main operator store in the city. Carry your passport and a passport photo; activation can take a few hours."
+        ],
+        "list": [
+          "Bring your passport and visa details",
+          "Buy from official counters, not street vendors",
+          "Ask for a tourist plan with plenty of data"
+        ]
+      },
+      {
+        "h2": "What it costs and how much data",
+        "paras": [
+          "A tourist plan with generous data for a two to three week trip is inexpensive by Western standards. Get a data-heavy plan - you will use maps, ride apps and WhatsApp constantly."
+        ]
+      },
+      {
+        "h2": "You may not even need one",
+        "paras": [
+          "Hotels, cafes and many restaurants have Wi-Fi, and on our tours your driver and our team are reachable on WhatsApp throughout. If you are travelling with us, we help you get connected on arrival."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "what-to-wear-in-india",
+    "title": "What to Wear in India: A Dress Guide for Tourists",
+    "metaTitle": "What to Wear in India: A Dress Guide for Tourists",
+    "metaDescription": "What to wear in India as a tourist - temples, cities, climate and comfort - for men and women, season by season. Practical, respectful and simple.",
+    "keyword": "what to wear in india",
+    "cover": "/img/photos/crafts-shop-800.webp",
+    "excerpt": "India has no strict dress code for tourists, but a few respectful, practical choices make every day more comfortable.",
+    "date": "2026-12-03",
+    "updated": "2026-12-03",
+    "readTime": "5 min read",
+    "relatedTours": [
+      "7-days-golden-triangle-tour",
+      "best-time-to-visit-rajasthan",
+      "5-days-golden-triangle-discovery-tour"
+    ],
+    "body": [
+      {
+        "h2": "The general rule",
+        "paras": [
+          "Light, modest and comfortable. Covering shoulders and knees is respectful, keeps the sun off, and is required at many temples and religious sites. Natural fabrics like cotton and linen work best in the heat."
+        ]
+      },
+      {
+        "h2": "For temples and religious sites",
+        "paras": [
+          "Bring a scarf or shawl you can use to cover your head or shoulders when needed. You remove shoes at temples and some monuments, so slip-on shoes save a lot of fuss."
+        ]
+      },
+      {
+        "h2": "Season by season",
+        "paras": [
+          "What you pack depends on when you travel."
+        ],
+        "list": [
+          "Winter (Dec-Feb): warm layers for cold mornings, especially in the north",
+          "Summer (Apr-Jun): loose, breathable cotton, a hat and sunglasses",
+          "Monsoon (Jul-Sep): quick-dry clothes and a light rain layer"
+        ]
+      },
+      {
+        "h2": "A few comfort tips",
+        "paras": [
+          "Comfortable walking shoes matter more than anything - you will be on your feet at forts and in bazaars. Buy a kurta or two locally; they are cool, cheap and perfect for the climate."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "is-street-food-in-india-safe",
+    "title": "Is Street Food in India Safe? How to Eat Well",
+    "metaTitle": "Is Street Food in India Safe? How to Eat Well & Avoid Getting Sick",
+    "metaDescription": "Is street food in India safe? How to enjoy India's food without getting sick - what to eat, what to avoid, and the water rules that matter most.",
+    "keyword": "is street food in india safe",
+    "cover": "/img/photos/crafts-shop-800.webp",
+    "excerpt": "India's food is one of the best reasons to visit. Here is how to eat adventurously and still feel great.",
+    "date": "2026-12-02",
+    "updated": "2026-12-02",
+    "readTime": "6 min read",
+    "relatedTours": [
+      "7-days-golden-triangle-tour",
+      "common-tourist-scams-india",
+      "5-days-golden-triangle-discovery-tour"
+    ],
+    "body": [
+      {
+        "h2": "The honest answer",
+        "paras": [
+          "Yes, you can enjoy Indian street food safely - millions do every day - but a little judgement goes a long way. The golden rule: eat food that is freshly cooked and served hot, from a busy stall with high turnover."
+        ]
+      },
+      {
+        "h2": "What to eat with confidence",
+        "paras": [
+          "Anything cooked fresh in front of you and served steaming is a safe bet."
+        ],
+        "list": [
+          "Hot, freshly fried or griddled snacks",
+          "Dishes from stalls with long queues of locals",
+          "Freshly cooked thalis and tandoor items",
+          "Packaged, sealed drinks and snacks"
+        ]
+      },
+      {
+        "h2": "What to be careful with",
+        "paras": [
+          "Risk usually comes from water and things left standing, not spice."
+        ],
+        "list": [
+          "Tap water, ice and anything washed in tap water",
+          "Pre-cut fruit and salads left out",
+          "Food sitting lukewarm rather than hot"
+        ]
+      },
+      {
+        "h2": "The water rule",
+        "paras": [
+          "Drink only bottled or properly filtered water, and use it to brush your teeth too. Carry hand sanitiser, ease in gradually, and your stomach will usually adjust. On our tours we point you to the best, safest places to eat in each city."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "delhi-airport-guide",
+    "title": "Delhi Airport Guide: Arrival, Transfers & First Night",
+    "metaTitle": "Delhi Airport Guide: Arrival, Transfers & First Night",
+    "metaDescription": "Landing at Delhi airport (DEL)? What to expect at arrivals, how to reach your hotel safely, and how to handle your first night in India. A calm first-day guide.",
+    "keyword": "delhi airport to hotel",
+    "cover": "/img/photos/india-gate-800.webp",
+    "excerpt": "Most India trips begin at Delhi airport, often late at night. Here is how to make a smooth, stress-free arrival.",
+    "date": "2026-12-02",
+    "updated": "2026-12-02",
+    "readTime": "5 min read",
+    "relatedTours": [
+      "7-days-golden-triangle-tour",
+      "taj-mahal-sunrise-tour-from-delhi",
+      "5-days-golden-triangle-discovery-tour"
+    ],
+    "body": [
+      {
+        "h2": "At arrivals",
+        "paras": [
+          "Delhi's Indira Gandhi International (DEL) is modern and well signposted. After immigration and baggage, you can get local currency at an ATM and a SIM at the official counters before you step outside."
+        ]
+      },
+      {
+        "h2": "Getting to your hotel safely",
+        "paras": [
+          "Many flights land after midnight, so arrange your transfer in advance. The safest options, in order of ease:"
+        ],
+        "list": [
+          "A pre-booked private pickup with your name on a board",
+          "The official prepaid taxi counter inside the terminal",
+          "A metered app ride from the official pickup zone"
+        ]
+      },
+      {
+        "h2": "Avoid the arrival hustle",
+        "paras": [
+          "Ignore anyone outside offering taxis, hotels or help, and never let a driver take you to a different hotel claiming yours is closed or full - a known scam. Go only with your booked transfer or an official counter."
+        ]
+      },
+      {
+        "h2": "Your first night",
+        "paras": [
+          "Keep day one easy: sleep, a late start, and a gentle first meal at the hotel. If you book with us, a driver meets you at arrivals with a name board and takes you straight to your hotel, whatever the hour."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "luxury-vs-budget-india-tours",
+    "title": "Luxury vs Budget India Tours: What Your Money Gets",
+    "metaTitle": "Luxury vs Budget India Tours: What Your Money Gets",
+    "metaDescription": "Luxury or budget India tour? What actually changes with price - hotels, cars, guides and experiences - so you can choose the right level for your trip.",
+    "keyword": "luxury vs budget india tour",
+    "cover": "/img/photos/haveli-800.webp",
+    "excerpt": "The gap between a budget and a luxury India trip is mostly hotels. Here is exactly what changes as you spend more.",
+    "date": "2026-12-01",
+    "updated": "2026-12-01",
+    "readTime": "6 min read",
+    "relatedTours": [
+      "5-days-golden-triangle-discovery-tour",
+      "13-days-classic-rajasthan-cultural-tour",
+      "8-days-golden-triangle-tour-with-udaipur"
+    ],
+    "body": [
+      {
+        "h2": "The sights are the same",
+        "paras": [
+          "Everyone stands in front of the same Taj Mahal. The itinerary, the monuments and the guided experience are broadly the same at every price level - what changes is comfort, not access."
+        ]
+      },
+      {
+        "h2": "Where the money goes",
+        "paras": [
+          "Hotels are by far the biggest difference, followed by the car and small touches."
+        ],
+        "list": [
+          "Budget: clean 3-star hotels, a comfortable sedan",
+          "Mid-range: 4-star and heritage hotels, a roomier car",
+          "Luxury: palace and 5-star hotels, a premium car, special experiences"
+        ]
+      },
+      {
+        "h2": "Experiences that luxury adds",
+        "paras": [
+          "At the top end you get heritage palace stays, private dinners, vintage-car rides, hot-air balloons over Jaipur and the like. Lovely, but optional - the core trip is already excellent at mid-range."
+        ]
+      },
+      {
+        "h2": "Our honest recommendation",
+        "paras": [
+          "For most first-timers, mid-range with one or two splurge nights in a palace is the best value - you get real comfort without paying for every day at luxury rates. Tell us your budget and we will build the best trip it can buy."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "golden-triangle-rajasthan-add-ons",
+    "title": "Golden Triangle + Rajasthan: Udaipur, Jodhpur & Jaisalmer Add-Ons",
+    "metaTitle": "Golden Triangle + Rajasthan Add-Ons: Udaipur, Jodhpur, Jaisalmer",
+    "metaDescription": "Extend the Golden Triangle into Rajasthan - Udaipur's lakes, Jodhpur's blue city and Jaisalmer's desert fort. How to add each, and how many days you need.",
+    "keyword": "golden triangle with rajasthan",
+    "cover": "/img/photos/jaisalmer-800.webp",
+    "excerpt": "The Golden Triangle is the perfect base to add Rajasthan. Here are the best extensions and how long each takes.",
+    "date": "2026-12-01",
+    "updated": "2026-12-01",
+    "readTime": "7 min read",
+    "relatedTours": [
+      "8-days-golden-triangle-tour-with-udaipur",
+      "13-days-classic-rajasthan-cultural-tour",
+      "7-days-golden-triangle-tour"
+    ],
+    "body": [
+      {
+        "h2": "Why extend into Rajasthan",
+        "paras": [
+          "After Jaipur, you are already at the gateway to Rajasthan. Adding a city or two turns a classic first trip into a richer journey through palaces, forts and desert - without backtracking."
+        ]
+      },
+      {
+        "h2": "Udaipur - lakes and palaces",
+        "paras": [
+          "The most romantic city in India: lake palaces, sunset boat rides and a relaxed pace. Add 2-3 days. It is the most popular single add-on to the triangle."
+        ]
+      },
+      {
+        "h2": "Jodhpur - the blue city",
+        "paras": [
+          "Dominated by the mighty Mehrangarh Fort, with a tangle of indigo-painted houses below. Add 1-2 days, often on the road between Udaipur and Jaisalmer."
+        ]
+      },
+      {
+        "h2": "Jaisalmer - the golden desert fort",
+        "paras": [
+          "A living sandstone fort rising from the Thar desert, plus a night in a desert camp with camel rides and dunes. Add 2-3 days; it is the furthest, so it rewards a slightly longer trip."
+        ]
+      },
+      {
+        "h2": "Putting it together",
+        "paras": [
+          "Golden Triangle plus Udaipur fits in 8 days; add Jodhpur and Jaisalmer and you are looking at 12-14. Tell us how long you have and we will build the ideal Rajasthan loop with a private car throughout."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "how-far-ahead-to-book-india-tour",
+    "title": "How Far Ahead to Book an India Tour",
+    "metaTitle": "How Far Ahead Should You Book an India Tour?",
+    "metaDescription": "How far in advance to book an India tour - peak season, festivals and last-minute - so you get the best hotels and guides. Get a quote within 24 hours.",
+    "keyword": "how far ahead to book india tour",
+    "cover": "/img/photos/taj-garden-800.webp",
+    "excerpt": "When should you book an India trip? Here is how much lead time you really need across the year.",
+    "date": "2026-11-30",
+    "updated": "2026-11-30",
+    "readTime": "5 min read",
+    "relatedTours": [
+      "7-days-golden-triangle-tour",
+      "best-time-to-visit-rajasthan",
+      "5-days-golden-triangle-discovery-tour"
+    ],
+    "body": [
+      {
+        "h2": "Peak season: book early",
+        "paras": [
+          "The best months to visit North India are October to March, and this is when hotels and good guides fill up. For these dates, book 2-3 months ahead - earlier if your trip includes Christmas, New Year or a major festival."
+        ]
+      },
+      {
+        "h2": "Festivals and special dates",
+        "paras": [
+          "Diwali, Holi, the Pushkar Camel Fair and the Jaipur Literature Festival draw big crowds and sell out hotels months in advance. If your trip overlaps one, book as early as you can."
+        ]
+      },
+      {
+        "h2": "Shoulder and low season",
+        "paras": [
+          "From April onward there is far more flexibility, and a few weeks is often enough. Even then, booking ahead secures the better hotels and the best guides rather than whatever is left."
+        ]
+      },
+      {
+        "h2": "Can you book last minute?",
+        "paras": [
+          "Often yes, outside peak dates - we do arrange trips at short notice. But the earlier you book, the more choice you have over hotels, guides and dates. Send us your plans and we will hold the right options for you."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "red-fort-delhi-guide",
+    "title": "Red Fort, Delhi: Tickets, Timings & What to See",
+    "metaTitle": "Red Fort Delhi: Tickets, Timings & What to See (2027)",
+    "metaDescription": "A visitor's guide to the Red Fort in Delhi - tickets, timings, how to get there, what to see inside, and the evening light show. Plan it into your Delhi day.",
+    "keyword": "red fort india",
+    "cover": "/img/photos/agra-fort-palace-800.webp",
+    "excerpt": "The Red Fort is the symbol of Mughal Delhi and a highlight of any first day in the capital. Here is how to visit.",
+    "date": "2026-11-30",
+    "updated": "2026-11-30",
+    "readTime": "6 min read",
+    "relatedTours": [
+      "7-days-golden-triangle-tour",
+      "5-days-golden-triangle-discovery-tour",
+      "taj-mahal-day-tour-from-delhi-by-car"
+    ],
+    "body": [
+      {
+        "h2": "What the Red Fort is",
+        "paras": [
+          "The Red Fort (Lal Qila) is the vast red-sandstone fortress from which the Mughal emperors ruled Delhi, and where India's prime minister raises the flag each Independence Day. It is a UNESCO World Heritage Site and the anchor of Old Delhi sightseeing."
+        ]
+      },
+      {
+        "h2": "Tickets and timings",
+        "paras": [
+          "The fort is open from morning to evening and closed on Mondays. Foreign and Indian visitors pay different rates, children under 15 are usually free, and booking online saves time at the counter."
+        ],
+        "list": [
+          "Open roughly sunrise to sunset, closed Mondays",
+          "Separate ticket rates for Indians and foreigners",
+          "Book online to skip the ticket queue"
+        ]
+      },
+      {
+        "h2": "What to see inside",
+        "paras": [
+          "Allow about 90 minutes to two hours."
+        ],
+        "list": [
+          "Lahori Gate and the Chatta Chowk covered bazaar",
+          "The Diwan-i-Am, hall of public audience",
+          "The marble Diwan-i-Khas and royal palaces along the river side",
+          "The evening sound-and-light show (seasonal)"
+        ]
+      },
+      {
+        "h2": "Fitting it into your day",
+        "paras": [
+          "Pair the Red Fort with Jama Masjid, a cycle-rickshaw ride through Chandni Chowk and a food walk for a classic Old Delhi morning. On our tours a guide brings the Mughal history alive and handles the tickets for you."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "best-places-to-visit-in-kerala",
+    "title": "Best Places to Visit in Kerala (and When to Go)",
+    "metaTitle": "Best Places to Visit in Kerala (and When to Go) 2027",
+    "metaDescription": "The best places to visit in Kerala - backwaters, Munnar tea hills, Fort Kochi and the beaches - with how long to spend and the best time to travel.",
+    "keyword": "best places to travel in kerala",
+    "cover": "/img/photos/haveli-800.webp",
+    "excerpt": "Kerala is South India at its most relaxing: backwaters, tea hills and old port towns. Here are the places to build a trip around.",
+    "date": "2026-11-29",
+    "updated": "2026-11-29",
+    "readTime": "7 min read",
+    "relatedTours": [
+      "13-days-classic-rajasthan-cultural-tour",
+      "8-days-golden-triangle-tour-with-varanasi",
+      "7-days-golden-triangle-tour"
+    ],
+    "body": [
+      {
+        "h2": "Why Kerala",
+        "paras": [
+          "If North India is forts and deserts, Kerala is its green, watery opposite - a tropical strip of backwaters, spice hills and palm-fringed coast. It suits travellers who want to slow down, and pairs well as a restful end to a busier North India trip."
+        ]
+      },
+      {
+        "h2": "The places to build a trip around",
+        "paras": [
+          "A classic Kerala loop strings together four very different landscapes."
+        ],
+        "list": [
+          "Alleppey and the backwaters - a night on a houseboat",
+          "Munnar - rolling tea plantations and cool hill air",
+          "Fort Kochi - old port town with Chinese fishing nets and cafes",
+          "The beaches - Varkala's cliffs or quieter Marari for the end"
+        ]
+      },
+      {
+        "h2": "How long you need",
+        "paras": [
+          "A satisfying Kerala trip is 6-8 days: a couple of days in the hills, a houseboat night on the backwaters, and time in Kochi and on the coast. You can trim it to 4-5 days if it is an add-on to a northern itinerary."
+        ]
+      },
+      {
+        "h2": "When to go",
+        "paras": [
+          "The best months are roughly October to March, when the weather is dry and pleasant. The monsoon (June to September) is lush and green but wet - lovely for some, limiting for others. Tell us your dates and we will plan the right Kerala route for the season."
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "first-timers-two-weeks-india-case-study",
+    "title": "A First-Timer's Two Weeks in India: One Couple's Trip",
+    "metaTitle": "A First-Timer's Two Weeks in India: A Real Trip",
+    "metaDescription": "A real example of a 14-day first trip to India - the route, what worked, what we would change - to show how a private North India tour actually runs.",
+    "keyword": "two weeks in india trip example",
+    "cover": "/img/photos/mehtab-bagh-800.webp",
+    "excerpt": "To show how a two-week India trip really runs, here is a recent first-timer itinerary from arrival to departure - and what made it work.",
+    "date": "2026-12-06",
+    "updated": "2026-12-06",
+    "readTime": "7 min read",
+    "relatedTours": [
+      "7-days-golden-triangle-tour",
+      "8-days-golden-triangle-tour-with-udaipur",
+      "taj-mahal-sunrise-tour-from-delhi"
+    ],
+    "body": [
+      {
+        "h2": "The travellers and the brief",
+        "paras": [
+          "A couple from the UK, first time in India, two weeks in February. They wanted the famous sights without rushing, comfortable 4-star hotels, and someone to handle the logistics so they could relax."
+        ]
+      },
+      {
+        "h2": "The route we planned",
+        "paras": [
+          "We built a 14-day private trip with one car and driver throughout, guides in each city, and an easy pace."
+        ],
+        "list": [
+          "Days 1-2: arrive Delhi, Old and New Delhi including the Red Fort",
+          "Days 3-4: Agra - Taj Mahal at sunrise and Agra Fort",
+          "Days 5-7: Jaipur via Fatehpur Sikri",
+          "Days 8-10: Udaipur's lakes and palaces",
+          "Days 11-12: Jodhpur, the blue city",
+          "Days 13-14: back to Delhi, last shopping, fly home"
+        ]
+      },
+      {
+        "h2": "What worked",
+        "paras": [
+          "The sunrise Taj Mahal, a slow two nights in Udaipur, and having the same driver throughout so there was never a scramble at stations. Starting each day early meant quiet monuments and cool mornings."
+        ]
+      },
+      {
+        "h2": "What we would change",
+        "paras": [
+          "They said Delhi on day one, straight off a long flight, was a lot - so now we keep the first day lighter. Small lesson, big difference.",
+          "Want a trip shaped like this? Tell us your dates and style and we will send a day-by-day plan within 24 hours."
+        ]
+      }
+    ]
+  },
+  {
     slug: "how-many-days-for-the-golden-triangle",
     title: "How Many Days for the Golden Triangle? 3, 5 or 7 Days Compared",
     metaTitle: "How Many Days for the Golden Triangle? 3, 5 & 7-Day Plans",

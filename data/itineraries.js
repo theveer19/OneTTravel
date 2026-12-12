@@ -170,6 +170,81 @@ export const itineraries = {
     { day: "Day 12", title: "Udaipur sightseeing", detail: "City Palace, Jagdish Temple, Saheliyon-ki-Bari and a sunset boat ride on Lake Pichola." },
     { day: "Day 13", title: "Departure", detail: "Transfer to Udaipur airport for your onward journey, Rajasthan fully explored." },
   ],
+  // ---------- SOUTH INDIA ----------
+  "kerala-backwaters-and-munnar-tour": [
+    { day: "Day 1", title: "Arrive Kochi", detail: "Arrive in Kochi and transfer to Fort Kochi. Evening stroll past the Chinese fishing nets, the old churches and the harbour, with an optional Kathakali dance performance." },
+    { day: "Day 2", title: "Kochi → Munnar", detail: "Drive up into the hills to Munnar through spice plantations and waterfalls. Overnight amid the tea gardens." },
+    { day: "Day 3", title: "Munnar tea hills", detail: "A full day among the emerald tea estates — a tea-museum visit, Eravikulam National Park and the cool mountain viewpoints." },
+    { day: "Day 4", title: "Munnar → Alleppey", detail: "Descend to the backwaters at Alleppey and board your private houseboat in the afternoon." },
+    { day: "Day 5", title: "Backwater houseboat", detail: "A full cruise through the palm-lined canals and paddy fields, with all meals cooked fresh on board and a night moored on the water." },
+    { day: "Day 6", title: "Disembark & departure", detail: "Disembark after breakfast and transfer to Kochi airport for your onward journey." },
+  ],
+  "goa-beaches-and-old-goa-tour": [
+    { day: "Day 1", title: "Arrive Goa", detail: "Arrive and settle into your beachside hotel. An easy first evening on the sand to watch the sunset." },
+    { day: "Day 2", title: "North Goa", detail: "Explore North Goa — Fort Aguada, the beaches of Baga, Calangute and Anjuna, and a flea-market browse." },
+    { day: "Day 3", title: "Old Goa & Panjim", detail: "The UNESCO baroque churches of Old Goa, the Portuguese Latin Quarter of Panjim, and a sunset cruise on the Mandovi river." },
+    { day: "Day 4", title: "Beach & departure", detail: "A relaxed final morning on a quieter southern beach before your transfer to the airport." },
+  ],
+  "hampi-heritage-tour": [
+    { day: "Day 1", title: "Arrive Hampi", detail: "Arrive via Hospet and head to Hampi bazaar for the living Virupaksha temple, with sunset over the boulders from Hemakuta Hill." },
+    { day: "Day 2", title: "The sacred & royal centre", detail: "A full guided day — the Vittala temple and stone chariot, the royal enclosure, the stepped tank and elephant stables, ending with sunset from Matanga Hill." },
+    { day: "Day 3", title: "Across the river & departure", detail: "An optional morning across the Tungabhadra to the quieter temples, then transfer for your onward journey." },
+  ],
+  "pondicherry-and-auroville-tour": [
+    { day: "Day 1", title: "Arrive Pondicherry", detail: "Arrive and wander the French Quarter's mustard-yellow villas and cafes, with a sunset walk along the seafront promenade." },
+    { day: "Day 2", title: "Auroville & the Ashram", detail: "Visit the Sri Aurobindo Ashram and the experimental township of Auroville with its golden Matrimandir, then time for the boutiques and cafes." },
+    { day: "Day 3", title: "Beach & departure", detail: "A morning at Paradise or Serenity beach before your transfer onward, often toward Chennai or the temple trail." },
+  ],
+  "mysore-city-tour": [
+    { day: "Day 1", title: "Mysore city", detail: "Tour the magnificent Mysore Palace, climb Chamundi Hill for its temple and city views, and browse the colourful Devaraja flower and sandalwood market. Stay for the palace illumination if it is a Sunday or festival night." },
+    { day: "Day 2", title: "Srirangapatna & departure", detail: "Visit the island fort and summer palace of Tipu Sultan at Srirangapatna, then transfer onward to Bangalore or your next stop." },
+  ],
+  // ---------- HIMALAYA / YOGA ----------
+  "rishikesh-yoga-and-rafting-tour": [
+    { day: "Day 1", title: "Arrive Rishikesh", detail: "Arrive and settle by the Ganges. In the evening, join the moving Ganga aarti of lamps and chanting at the riverside." },
+    { day: "Day 2", title: "Yoga & the town", detail: "A sunrise yoga session, then cross the Laxman Jhula footbridge to the riverside temples, the Beatles Ashram and the cafes." },
+    { day: "Day 3", title: "Ganges rafting", detail: "A morning of white-water rafting through the foothills, with the afternoon free to relax by the river." },
+    { day: "Day 4", title: "Haridwar & departure", detail: "An optional stop at Haridwar's Har-ki-Pauri ghat on the way out, then transfer toward Delhi or Dehradun." },
+  ],
+  "leh-ladakh-tour": [
+    { day: "Day 1", title: "Arrive Leh", detail: "Fly in to Leh and rest for the day — essential to acclimatise to the 3,500 m altitude. An easy evening in the market." },
+    { day: "Day 2", title: "Leh monasteries", detail: "A gentle acclimatisation day visiting Shey, Thiksey and Hemis monasteries above the Indus valley." },
+    { day: "Day 3", title: "Leh → Nubra Valley", detail: "Cross the Khardung La, one of the highest motorable passes on earth, to the Nubra Valley. Diskit monastery and the sand dunes with a camel ride." },
+    { day: "Day 4", title: "Nubra → Pangong Lake", detail: "A spectacular drive to the vast, colour-shifting Pangong Lake on the Tibet border. Overnight beside the lake." },
+    { day: "Day 5", title: "Pangong → Leh", detail: "Sunrise at the lake, then the long, scenic return drive to Leh over the Chang La pass." },
+    { day: "Day 6", title: "Leh at leisure", detail: "A relaxed day for Leh Palace, Shanti Stupa and last-minute shopping, with a buffer for mountain weather." },
+    { day: "Day 7", title: "Departure", detail: "Transfer to Leh airport for your onward flight." },
+  ],
+  "dharamshala-mcleodganj-tour": [
+    { day: "Day 1", title: "Arrive McLeod Ganj", detail: "Arrive in the hill town above Dharamshala and settle in, with an easy first evening among the prayer wheels and cafes." },
+    { day: "Day 2", title: "Dalai Lama's temple", detail: "The Tsuglagkhang complex and the Dalai Lama's temple, the Namgyal Monastery and the Tibet Museum." },
+    { day: "Day 3", title: "Bhagsu & the forest", detail: "The Bhagsu waterfall and the laid-back village of Dharamkot, with an optional forest hike toward Triund for Himalayan views." },
+    { day: "Day 4", title: "Departure", detail: "Transfer to Gaggal (Kangra) airport or begin the onward drive toward Delhi." },
+  ],
+  "kashmir-srinagar-tour": [
+    { day: "Day 1", title: "Arrive Srinagar", detail: "Arrive and transfer to your houseboat on the Dal Lake, with a late-afternoon shikara ride across the water." },
+    { day: "Day 2", title: "Srinagar sights", detail: "The terraced Mughal gardens of Shalimar and Nishat Bagh, the Shankaracharya temple and the old city." },
+    { day: "Day 3", title: "Gulmarg", detail: "A day trip to the alpine meadows of Gulmarg, with a ride on the high Gondola cable car." },
+    { day: "Day 4", title: "Pahalgam", detail: "A day in the river valley of Pahalgam — pine forests, meadows and gentle walks." },
+    { day: "Day 5", title: "Departure", detail: "A final shikara morning if time allows, then transfer to Srinagar airport." },
+  ],
+  // ---------- BUDDHIST & OFFBEAT ----------
+  "buddhist-circuit-tour": [
+    { day: "Day 1", title: "Arrive Bodh Gaya", detail: "Arrive via Gaya and transfer to Bodh Gaya. Evening visit to the Mahabodhi Temple and the Bodhi tree where the Buddha found enlightenment." },
+    { day: "Day 2", title: "Bodh Gaya", detail: "The international monasteries, the Great Buddha statue and quiet time for meditation at the Mahabodhi complex." },
+    { day: "Day 3", title: "Rajgir & Nalanda", detail: "A day trip to the hills and hot springs of Rajgir and the vast ruins of the ancient Nalanda university." },
+    { day: "Day 4", title: "To Varanasi & Sarnath", detail: "Travel to Varanasi and visit nearby Sarnath, where the Buddha gave his first teaching, with its stupa and museum." },
+    { day: "Day 5", title: "Varanasi", detail: "A sunrise boat on the Ganges and the evening Ganga aarti — the spiritual heart of India." },
+    { day: "Day 6", title: "Departure", detail: "Transfer to Varanasi airport for your onward journey." },
+  ],
+  "khajuraho-temples-tour": [
+    { day: "Day 1", title: "Western Group & light show", detail: "A guided tour of the Western Group of temples, including the great Kandariya Mahadev, followed in the evening by the sound-and-light show that tells their story." },
+    { day: "Day 2", title: "Eastern group & departure", detail: "The quieter Jain and Hindu temples of the Eastern and Southern groups, with an optional add-on to medieval Orchha before your onward transfer." },
+  ],
+  "pushkar-tour": [
+    { day: "Day 1", title: "Arrive Pushkar", detail: "Arrive and walk the ghats of the sacred lake, visit the rare Brahma temple, browse the colourful bazaar and watch the sun set over the desert." },
+    { day: "Day 2", title: "Lake morning & departure", detail: "A peaceful morning by the lake, an optional stop at the Ajmer Sharif Dargah, then onward toward Jaipur or Jodhpur." },
+  ],
 };
 
 export function getItinerary(slug) {

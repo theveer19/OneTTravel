@@ -2081,6 +2081,272 @@ export const posts = [
       { q: "Should I pay the full amount upfront?", a: "No. A fair operator takes a deposit to confirm, with the balance due later, using secure and traceable payment. Being pushed to pay everything upfront by an untraceable method is a red flag." },
     ],
   },
+  {
+    "slug": "kerala-tour-package-itinerary",
+    "title": "Kerala Tour Package: Backwaters, Munnar & Kochi Itinerary",
+    "metaTitle": "Kerala Tour Package — Backwaters, Munnar & Kochi (2027)",
+    "metaDescription": "A practical Kerala itinerary for foreign travellers — the Alleppey backwaters and a houseboat, the Munnar tea hills and Fort Kochi, with days, costs and the best time to go.",
+    "keyword": "kerala tour package",
+    "cover": "/img/photos/kerala-houseboat-800.webp",
+    "excerpt": "Kerala is the easiest, greenest introduction to South India. Here is how to shape a week across the backwaters, the tea hills and old Kochi.",
+    "date": "2026-12-12",
+    "updated": "2026-12-12",
+    "readTime": "7 min read",
+    "relatedTours": ["kerala-backwaters-and-munnar-tour"],
+    "body": [
+      { "h2": "The short answer", "paras": ["Five to seven days is the sweet spot for Kerala. Give two days to the backwaters and a houseboat, two to the Munnar tea hills, and a day or two to Fort Kochi.", "Everything is close and the roads are scenic, so a private car and driver make it effortless — you simply watch the green roll by."] },
+      { "h2": "Days 1-2: Fort Kochi", "paras": ["Start in old Fort Kochi, the most atmospheric town in the state, with its Chinese fishing nets, spice warehouses, old churches and sunset seafront."], "list": ["Chinese fishing nets at sunset", "Fort Kochi and Jew Town spice market", "A Kathakali dance performance in the evening"] },
+      { "h2": "Days 3-4: Munnar tea hills", "paras": ["Climb into the cool, misty hills of Munnar, where tea gardens carpet the slopes. It is the green, restful heart of any Kerala trip, with easy walks and viewpoints."] },
+      { "h2": "Days 5-6: Alleppey backwaters", "paras": ["Finish on the water — a night on your own houseboat drifting through the palm-lined Alleppey backwaters, with all meals cooked fresh on board. It is the signature Kerala experience."] },
+      { "h2": "Best time and how to plan", "paras": ["September to March is warm and dry and ideal. Tell us your dates and travel style and we will send a day-by-day Kerala plan within 24 hours, with hotels, the houseboat and a private car and driver throughout."] }
+    ],
+    "faqs": [
+      { "q": "How many days are enough for Kerala?", "a": "Five to seven days covers the backwaters, Munnar and Kochi comfortably. Ten days lets you add Goa or the Tamil Nadu temples." },
+      { "q": "Is a houseboat night worth it?", "a": "Yes — an overnight on a private Alleppey houseboat is the highlight of most Kerala trips, with meals cooked on board and the backwaters all around you." },
+      { "q": "What is the best time to visit Kerala?", "a": "September to March for warm, dry days. The June to August monsoon is lush but wet, and popular for Ayurveda." }
+    ]
+  },
+  {
+    "slug": "goa-travel-guide",
+    "title": "Goa Travel Guide: Beaches, Old Goa & When to Go",
+    "metaTitle": "Goa Tour Package & Travel Guide — Beaches & Old Goa (2027)",
+    "metaDescription": "A simple Goa guide for first-time visitors — North vs South Goa beaches, the churches of Old Goa, the best time to go and a relaxed private Goa itinerary.",
+    "keyword": "goa tour package",
+    "cover": "/img/photos/kerala-houseboat-800.webp",
+    "excerpt": "Goa is where India slows down. Here is how to choose between North and South, what to see beyond the beach, and when to go.",
+    "date": "2026-12-12",
+    "updated": "2026-12-12",
+    "readTime": "6 min read",
+    "relatedTours": ["goa-beaches-and-old-goa-tour"],
+    "body": [
+      { "h2": "North Goa or South Goa?", "paras": ["North Goa is lively — busy beaches, shacks, markets and nightlife around Baga, Calangute and Anjuna. South Goa is calmer, with quieter, palm-backed sands at Palolem and Agonda. Many travellers split their stay between the two."] },
+      { "h2": "Beyond the beach", "paras": ["Goa has history too."], "list": ["Old Goa's UNESCO baroque churches, including Bom Jesus", "Panjim's colourful Portuguese Latin Quarter", "Spice plantations inland", "A sunset cruise on the Mandovi river"] },
+      { "h2": "Best time to visit Goa", "paras": ["November to February is peak season — warm, dry and perfect for the beach. March to May is hotter and quieter; the June to September monsoon is green but wet."] },
+      { "h2": "How to plan", "paras": ["Tell us your dates and whether you prefer lively or quiet beaches, and we will send a private Goa plan within 24 hours, with hotels and a car and driver for sightseeing."] }
+    ],
+    "faqs": [
+      { "q": "Is North or South Goa better?", "a": "North Goa is lively with nightlife and markets; South Goa is calm and palm-backed. Split your time if you can." },
+      { "q": "What is there to do in Goa besides beaches?", "a": "Old Goa's churches, Panjim's Portuguese quarter, spice farms, river cruises and fresh seafood." },
+      { "q": "When should I visit Goa?", "a": "November to February for the best beach weather; avoid the June to September monsoon if the beach is your focus." }
+    ]
+  },
+  {
+    "slug": "hampi-travel-guide",
+    "title": "Hampi Travel Guide: Ruins, Itinerary & How to Visit",
+    "metaTitle": "Hampi Tour & Travel Guide — Ruins, Itinerary, Best Time (2027)",
+    "metaDescription": "A practical Hampi guide — the Vijayanagara ruins, a two-day itinerary, how to get there, the best time to visit and why a guide is worth it.",
+    "keyword": "hampi tour package",
+    "cover": "/img/photos/amber-fort-800.webp",
+    "excerpt": "Hampi is one of India's most surreal landscapes — ruined temples among giant boulders. Here is how to see it well in two days.",
+    "date": "2026-12-12",
+    "updated": "2026-12-12",
+    "readTime": "6 min read",
+    "relatedTours": ["hampi-heritage-tour"],
+    "body": [
+      { "h2": "What is Hampi?", "paras": ["Hampi is the ruined capital of the Vijayanagara empire, once one of the richest cities on earth, set in a dreamlike landscape of giant granite boulders beside the Tungabhadra river. It is a UNESCO World Heritage Site."] },
+      { "h2": "A two-day itinerary", "paras": ["Two days is enough to see the highlights without rushing in the heat."], "list": ["Day 1: Hampi bazaar, Virupaksha temple, Vittala temple and the stone chariot", "Day 2: the royal enclosure, elephant stables, and sunset from Matanga or Hemakuta hill"] },
+      { "h2": "How to get there", "paras": ["Hampi is reached via Hospet, with trains and flights from Bangalore and Goa. It pairs naturally with a Goa beach break or a wider Karnataka trip."] },
+      { "h2": "Best time and planning", "paras": ["October to February is cool and comfortable for the open-air ruins. Tell us your dates and we will send a Hampi plan within 24 hours, with a licensed guide and a private car."] }
+    ],
+    "faqs": [
+      { "q": "How many days do you need in Hampi?", "a": "Two full days covers the sacred centre, the royal enclosure and a sunset viewpoint." },
+      { "q": "How do I get to Hampi?", "a": "Via Hospet, by train or flight from Bangalore or Goa. It is often combined with a Goa beach break." },
+      { "q": "Is a guide worth it in Hampi?", "a": "Yes — the ruins are spread out and a licensed guide brings the Vijayanagara history to life." }
+    ]
+  },
+  {
+    "slug": "pondicherry-travel-guide",
+    "title": "Pondicherry Travel Guide: French Quarter & Auroville",
+    "metaTitle": "Pondicherry Tour & Travel Guide — French Quarter, Auroville (2027)",
+    "metaDescription": "A short Pondicherry guide — the French Quarter, the seaside promenade, the Sri Aurobindo Ashram, Auroville, and how to add it to a Tamil Nadu trip.",
+    "keyword": "pondicherry tour package",
+    "cover": "/img/photos/haveli-800.webp",
+    "excerpt": "Pondicherry is India with a French accent — colonial villas, sea breeze and great cafes. Here is how to spend a day or two.",
+    "date": "2026-12-12",
+    "updated": "2026-12-12",
+    "readTime": "5 min read",
+    "relatedTours": ["pondicherry-and-auroville-tour"],
+    "body": [
+      { "h2": "Why visit Pondicherry", "paras": ["Pondicherry is a calm, charming seaside town with a French colonial heart — mustard-yellow villas, bougainvillea lanes, a breezy promenade and some of the best cafes in the south. It is a lovely contrast to the temple towns nearby."] },
+      { "h2": "What to see", "paras": ["The town is small and easy to explore."], "list": ["The French Quarter and its cafes", "Promenade Beach at sunrise", "The Sri Aurobindo Ashram", "Auroville and the golden Matrimandir"] },
+      { "h2": "How to add it to your trip", "paras": ["Pondicherry is about a 3-hour drive from Chennai and slots neatly into a Tamil Nadu temple trail. Tell us your dates and we will send a plan within 24 hours, with a private car and driver."] }
+    ],
+    "faqs": [
+      { "q": "Is Pondicherry worth visiting?", "a": "Yes — the French Quarter, the promenade and the cafe culture make it one of the most relaxed towns in South India." },
+      { "q": "How do I reach Pondicherry?", "a": "About a 3-hour drive from Chennai, easily added to a Tamil Nadu temple trail." },
+      { "q": "What is Auroville?", "a": "An experimental international township outside Pondicherry, built around the golden Matrimandir." }
+    ]
+  },
+  {
+    "slug": "mysore-travel-guide",
+    "title": "Mysore Travel Guide: Palace, Chamundi Hill & Itinerary",
+    "metaTitle": "Mysore Tour & Travel Guide — Palace, Chamundi Hill (2027)",
+    "metaDescription": "A short Mysore guide — the grand palace, Chamundi Hill, the Devaraja market, Srirangapatna, the best time to go and how to combine it with Bangalore or Hampi.",
+    "keyword": "mysore tour package",
+    "cover": "/img/photos/amber-fort-800.webp",
+    "excerpt": "Mysore is the royal, elegant heart of Karnataka. Here is how to see the palace, the hill temple and the markets in a day or two.",
+    "date": "2026-12-12",
+    "updated": "2026-12-12",
+    "readTime": "5 min read",
+    "relatedTours": ["mysore-city-tour"],
+    "body": [
+      { "h2": "Why visit Mysore", "paras": ["Mysore is an elegant old royal city built around one of India's grandest palaces, framed by sandalwood markets and a temple-topped hill. It is a calm, rewarding stop in the south."] },
+      { "h2": "What to see", "paras": ["The highlights are close together."], "list": ["Mysore Palace, dazzling when lit at night", "Chamundi Hill temple and city views", "The Devaraja flower and sandalwood market", "Srirangapatna, Tipu Sultan's island fort"] },
+      { "h2": "Best time and how to plan", "paras": ["October to March is pleasant; the Dasara festival in autumn is spectacular. Mysore is about 3 hours from Bangalore and pairs well with Hampi. Tell us your dates and we will send a plan within 24 hours."] }
+    ],
+    "faqs": [
+      { "q": "Is Mysore Palace worth visiting?", "a": "Yes — it is one of the grandest palaces in India, especially on Sunday and festival nights when it is lit by thousands of bulbs." },
+      { "q": "How far is Mysore from Bangalore?", "a": "About 150 km, roughly a 3-hour drive." },
+      { "q": "How many days do you need in Mysore?", "a": "One full day covers the palace, Chamundi Hill and the market; a second day adds Srirangapatna." }
+    ]
+  },
+  {
+    "slug": "rishikesh-tour-package-guide",
+    "title": "Rishikesh Tour Guide: Yoga, Ganga Aarti & Rafting",
+    "metaTitle": "Rishikesh Tour Package — Yoga, Ganga Aarti & Rafting (2027)",
+    "metaDescription": "A practical Rishikesh guide for foreign travellers — yoga, the evening Ganga aarti, rafting, how to get there from Delhi and the best time to visit.",
+    "keyword": "rishikesh tour package",
+    "cover": "/img/photos/varanasi-ghats-800.webp",
+    "excerpt": "Rishikesh is the yoga capital of the world, on the Ganges in the Himalayan foothills. Here is how to spend two or three days.",
+    "date": "2026-12-12", "updated": "2026-12-12", "readTime": "6 min read",
+    "relatedTours": ["rishikesh-yoga-and-rafting-tour"],
+    "body": [
+      { "h2": "Why visit Rishikesh", "paras": ["Rishikesh is where the Ganges leaves the mountains — ashrams, yoga schools, swaying footbridges and the nightly Ganga aarti, framed by green foothills. It is the spiritual and adventure heart of North India."] },
+      { "h2": "What to do", "paras": ["Mix the calm and the thrill."], "list": ["Sunrise yoga and a riverside ashram", "The evening Ganga aarti at Triveni or Parmarth", "Laxman Jhula and the Beatles Ashram", "White-water rafting on the Ganges"] },
+      { "h2": "Getting there and best time", "paras": ["Rishikesh is about a 5-6 hour drive from Delhi, or a short flight to Dehradun, and slots easily after the Golden Triangle. September to November and February to May are best. Tell us your dates and we will send a plan within 24 hours."] }
+    ],
+    "faqs": [
+      { "q": "What is Rishikesh famous for?", "a": "Yoga, the Ganges, the evening Ganga aarti, the Laxman Jhula bridge and white-water rafting." },
+      { "q": "How do I get to Rishikesh?", "a": "About 5-6 hours by road from Delhi, or a short flight to Dehradun. Easily added after the Golden Triangle." },
+      { "q": "Is Rishikesh good for beginners in yoga?", "a": "Yes — there are drop-in classes and short retreats for every level." }
+    ]
+  },
+  {
+    "slug": "ladakh-tour-package-guide",
+    "title": "Leh-Ladakh Tour Guide: Itinerary, Best Time & Altitude",
+    "metaTitle": "Ladakh Tour Package — Itinerary, Best Time & Tips (2027)",
+    "metaDescription": "A practical Leh-Ladakh guide — a 7-day itinerary with Nubra and Pangong, when to go, how to acclimatise to the altitude and how to get there.",
+    "keyword": "ladakh tour package",
+    "cover": "/img/photos/udaipur-lake-800.webp",
+    "excerpt": "Ladakh is India at the roof of the world. Here is how to see Leh, Nubra and Pangong safely, and when to go.",
+    "date": "2026-12-12", "updated": "2026-12-12", "readTime": "7 min read",
+    "relatedTours": ["leh-ladakh-tour"],
+    "body": [
+      { "h2": "What to expect", "paras": ["Ladakh is a high-altitude desert of ochre mountains, Buddhist monasteries, prayer-flag passes and blue lakes. It is the most spectacular region in India, and the most demanding — altitude is real and acclimatisation matters."] },
+      { "h2": "A 7-day itinerary", "paras": ["Paced to adjust to the altitude."], "list": ["Days 1-2: arrive Leh, rest and nearby monasteries", "Days 3-4: Nubra Valley over Khardung La", "Days 5-6: Pangong Lake and back", "Day 7: Leh and departure"] },
+      { "h2": "Best time and altitude", "paras": ["June to September, when the passes are open. Leh sits at about 3,500 m, so we build in rest days. Fly into Leh from Delhi for the easiest start. Send your dates and we will send a plan within 24 hours."] }
+    ],
+    "faqs": [
+      { "q": "When is the best time to visit Ladakh?", "a": "June to September, when the high passes are open and the weather is clear." },
+      { "q": "Do I need to acclimatise?", "a": "Yes — Leh is at around 3,500 m, so we build in rest days before going higher to Nubra or Pangong." },
+      { "q": "How do I reach Ladakh?", "a": "The easiest way is a flight to Leh from Delhi; overland routes are spectacular but long and seasonal." }
+    ]
+  },
+  {
+    "slug": "dharamshala-tour-package-guide",
+    "title": "Dharamshala & McLeod Ganj Guide: Dalai Lama's Hill Town",
+    "metaTitle": "Dharamshala Tour Package — McLeod Ganj Guide (2027)",
+    "metaDescription": "A short Dharamshala and McLeod Ganj guide — the Dalai Lama's temple, Tibetan monasteries, the Triund trek, how to get there and the best time to go.",
+    "keyword": "dharamshala tour package",
+    "cover": "/img/photos/udaipur-lake-800.webp",
+    "excerpt": "Dharamshala and McLeod Ganj are a corner of Tibet in the Himalayas. Here is how to spend two or three days.",
+    "date": "2026-12-12", "updated": "2026-12-12", "readTime": "5 min read",
+    "relatedTours": ["dharamshala-mcleodganj-tour"],
+    "body": [
+      { "h2": "Why visit", "paras": ["McLeod Ganj, above Dharamshala, is the home-in-exile of the Dalai Lama — prayer wheels, monasteries, momos and pine forests, with snow peaks behind. A calm, soulful hill retreat."] },
+      { "h2": "What to see", "paras": ["Small enough to explore on foot and by car."], "list": ["The Dalai Lama's Tsuglagkhang temple complex", "Namgyal Monastery", "Bhagsu waterfall and Dharamkot cafes", "The Triund day hike for Himalayan views"] },
+      { "h2": "Getting there", "paras": ["A short flight to Gaggal (Kangra) or an overnight drive from Delhi. March to June and September to November are best. Tell us your dates for a plan within 24 hours."] }
+    ],
+    "faqs": [
+      { "q": "What is McLeod Ganj known for?", "a": "It is the residence of the Dalai Lama and the centre of Tibetan culture in India." },
+      { "q": "How do I get to Dharamshala?", "a": "A short flight to Gaggal/Kangra, or an overnight drive from Delhi." },
+      { "q": "Can I see the Dalai Lama?", "a": "His public teachings follow a schedule; the temple complex is open to visitors year-round." }
+    ]
+  },
+  {
+    "slug": "kashmir-tour-package-guide",
+    "title": "Kashmir Tour Guide: Srinagar, Gulmarg & Pahalgam",
+    "metaTitle": "Kashmir Tour Package — Srinagar, Gulmarg, Pahalgam (2027)",
+    "metaDescription": "A practical Kashmir guide — a Dal Lake houseboat, the Mughal gardens, Gulmarg and Pahalgam, the best time to go and current safety context.",
+    "keyword": "kashmir tour package",
+    "cover": "/img/photos/udaipur-lake-800.webp",
+    "excerpt": "Kashmir is the green, cool north of India — lakes, gardens and alpine meadows. Here is how to plan five days.",
+    "date": "2026-12-12", "updated": "2026-12-12", "readTime": "6 min read",
+    "relatedTours": ["kashmir-srinagar-tour"],
+    "body": [
+      { "h2": "Why visit Kashmir", "paras": ["A valley of lakes, Mughal gardens, alpine meadows and snow peaks. Srinagar's Dal Lake, with its shikaras and houseboats, is the heart of it."] },
+      { "h2": "A five-day shape", "paras": ["Relaxed and scenic."], "list": ["Days 1-2: Srinagar — houseboat, shikara, Mughal gardens", "Day 3: Gulmarg meadows and the Gondola", "Day 4: Pahalgam river valley", "Day 5: Srinagar and departure"] },
+      { "h2": "Best time and safety", "paras": ["March to October for gardens and meadows; winter for snow in Gulmarg. The main tourist areas are popular and regularly visited; we follow current advisories and plan accordingly. Ask us for an up-to-date picture and a plan within 24 hours."] }
+    ],
+    "faqs": [
+      { "q": "Is Kashmir safe for tourists?", "a": "The main tourist areas — Srinagar, Gulmarg, Pahalgam and Sonamarg — are popular and regularly visited. We follow current advisories and plan the route accordingly." },
+      { "q": "Is a Dal Lake houseboat worth it?", "a": "Yes — a night on a houseboat with a dawn shikara ride is the classic Kashmir experience." },
+      { "q": "When should I visit Kashmir?", "a": "March to October for gardens and meadows; winter for snow in Gulmarg." }
+    ]
+  },
+  {
+    "slug": "buddhist-circuit-tour-guide",
+    "title": "Buddhist Circuit Tour Guide: Bodh Gaya, Sarnath & Nalanda",
+    "metaTitle": "Buddhist Circuit Tour — Bodh Gaya, Sarnath, Nalanda (2027)",
+    "metaDescription": "A guide to the Buddhist circuit in India — Bodh Gaya, Rajgir, Nalanda and Sarnath, a suggested itinerary, how to combine it with Varanasi and when to go.",
+    "keyword": "buddhist circuit tour",
+    "cover": "/img/photos/varanasi-ghats-800.webp",
+    "excerpt": "The Buddhist circuit follows the footsteps of the Buddha across India. Here is how to shape a respectful pilgrimage.",
+    "date": "2026-12-12", "updated": "2026-12-12", "readTime": "6 min read",
+    "relatedTours": ["buddhist-circuit-tour"],
+    "body": [
+      { "h2": "What is the Buddhist circuit", "paras": ["A pilgrimage route linking the key sites of the Buddha's life — Bodh Gaya, where he found enlightenment; Sarnath, where he first taught; and the great ruined university of Nalanda, with Rajgir nearby."] },
+      { "h2": "A suggested route", "paras": ["Calm and respectful, ending in Varanasi."], "list": ["Bodh Gaya — the Mahabodhi Temple and Bodhi tree", "Rajgir and Nalanda", "Sarnath, near Varanasi", "Varanasi — the Ganga aarti and sunrise boat"] },
+      { "h2": "Best time and planning", "paras": ["October to March is comfortable across the plains. Five to seven days covers the circuit with Varanasi. Tell us your dates and we will send a plan within 24 hours, with a licensed guide and a private car."] }
+    ],
+    "faqs": [
+      { "q": "What is the Buddhist circuit in India?", "a": "A pilgrimage route linking the key sites of the Buddha's life — mainly Bodh Gaya, Sarnath, Nalanda and Rajgir, often with Varanasi." },
+      { "q": "Where did the Buddha attain enlightenment?", "a": "At Bodh Gaya, under the Bodhi tree, now the Mahabodhi Temple — the holiest site in Buddhism." },
+      { "q": "How many days does the Buddhist circuit take?", "a": "Five to seven days covers the main Bihar sites and Sarnath, combined with Varanasi." }
+    ]
+  },
+  {
+    "slug": "khajuraho-tour-package-guide",
+    "title": "Khajuraho Tour Guide: Temples, Itinerary & How to Visit",
+    "metaTitle": "Khajuraho Tour Package — Temples & Itinerary Guide (2027)",
+    "metaDescription": "A short Khajuraho guide — the UNESCO temples and their carvings, a one-to-two-day itinerary, the sound-and-light show and how to get there.",
+    "keyword": "khajuraho tour package",
+    "cover": "/img/photos/mughal-detail-800.webp",
+    "excerpt": "Khajuraho's thousand-year-old temples are among India's finest art. Here is how to see them well in a day or two.",
+    "date": "2026-12-12", "updated": "2026-12-12", "readTime": "5 min read",
+    "relatedTours": ["khajuraho-temples-tour"],
+    "body": [
+      { "h2": "Why visit Khajuraho", "paras": ["The temples are a thousand years old, carved head to foot with gods, dancers and daily life, and famous for their sensuous sculpture. The Western Group at sunset is unforgettable, and it is a UNESCO World Heritage Site."] },
+      { "h2": "What to see", "paras": ["Compact and walkable with a guide."], "list": ["Western Group, including Kandariya Mahadev", "Eastern and Southern groups, quieter", "The evening sound-and-light show", "Orchha as a nearby add-on"] },
+      { "h2": "Getting there", "paras": ["Khajuraho has its own airport with flights from Delhi and Varanasi, and connects by road to Orchha and Jhansi. October to March is best. Tell us your dates for a plan within 24 hours."] }
+    ],
+    "faqs": [
+      { "q": "Why are the Khajuraho temples famous?", "a": "For their extraordinary thousand-year-old stone carvings, a UNESCO World Heritage Site, including the well-known sensuous sculptures." },
+      { "q": "How do I get to Khajuraho?", "a": "Khajuraho has its own airport with flights from Delhi and Varanasi, and road links to Orchha and Jhansi." },
+      { "q": "How long do you need in Khajuraho?", "a": "One full day covers the main temple groups and the evening show." }
+    ]
+  },
+  {
+    "slug": "pushkar-tour-package-guide",
+    "title": "Pushkar Tour Guide: Lake, Brahma Temple & Camel Fair",
+    "metaTitle": "Pushkar Tour Package — Lake, Temple & Camel Fair (2027)",
+    "metaDescription": "A short Pushkar guide — the sacred lake and ghats, the rare Brahma temple, the bazaar, the Camel Fair and how to add Pushkar to a Rajasthan trip.",
+    "keyword": "pushkar tour package",
+    "cover": "/img/photos/jaisalmer-city-800.webp",
+    "excerpt": "Pushkar is one of India's oldest holy towns — a sacred lake, a rare Brahma temple and a famous camel fair. Here is how to visit.",
+    "date": "2026-12-12", "updated": "2026-12-12", "readTime": "5 min read",
+    "relatedTours": ["pushkar-tour"],
+    "body": [
+      { "h2": "Why visit Pushkar", "paras": ["A cluster of white temples and bathing ghats around a sacred desert lake, with a colourful bazaar and a laid-back traveller scene. A gentle, atmospheric stop in Rajasthan."] },
+      { "h2": "What to see", "paras": ["Small and easy to explore."], "list": ["The sacred lake and its 52 ghats", "The rare Brahma Temple", "Pushkar bazaar and street food", "A desert sunset — and the Camel Fair if your dates match"] },
+      { "h2": "When to go and how to add it", "paras": ["October to March is cool; the Camel Fair falls in October or November. Pushkar sits between Jaipur and Jodhpur, a short drive from Ajmer. Tell us your dates for a plan within 24 hours."] }
+    ],
+    "faqs": [
+      { "q": "What is Pushkar famous for?", "a": "Its sacred lake and ghats, the rare Brahma temple, a colourful bazaar and the annual Camel Fair." },
+      { "q": "When is the Pushkar Camel Fair?", "a": "Usually October or November, around Kartik Purnima. Dates change yearly, so ask us to confirm for your travel year." },
+      { "q": "How do I add Pushkar to a Rajasthan trip?", "a": "It is a short drive from Ajmer and sits between Jaipur and Jodhpur. We add it with a private car and driver." }
+    ]
+  },
 ];
 
 export const getPost = (slug) => posts.find((p) => p.slug === slug);

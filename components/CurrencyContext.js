@@ -6,7 +6,7 @@ import { site } from "@/data/site";
 const CurrencyContext = createContext(null);
 
 export function CurrencyProvider({ children }) {
-  const [currency, setCurrency] = useState("INR");
+  const [currency, setCurrency] = useState("USD");
 
   useEffect(() => {
     const saved = localStorage.getItem("ott_currency");
@@ -31,7 +31,7 @@ export function CurrencyProvider({ children }) {
 
 export function useCurrency() {
   const ctx = useContext(CurrencyContext);
-  if (!ctx) return { currency: "INR", setCurrency: () => {} };
+  if (!ctx) return { currency: "USD", setCurrency: () => {} };
   return ctx;
 }
 

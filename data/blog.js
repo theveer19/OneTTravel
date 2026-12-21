@@ -4,6 +4,236 @@
 
 export const posts = [
   {
+    "slug": "10-days-in-india-itinerary",
+    "title": "10 Days in India: The Best First-Timer Itinerary",
+    "metaTitle": "10 Days in India: The Perfect First-Timer Itinerary (2027)",
+    "metaDescription": "A realistic 10-day India itinerary for first-time visitors — the Golden Triangle plus Udaipur or Varanasi, with pace, costs and what to skip. Get a plan on WhatsApp.",
+    "keyword": "10 days in india itinerary",
+    "cover": "/img/photos/amber-fort-800.webp",
+    "excerpt": "Ten days is enough to see the best of North India without rushing — if you resist the urge to add one city too many. Here is the route we recommend for a first trip.",
+    "date": "2026-12-21",
+    "updated": "2026-12-21",
+    "readTime": "8 min read",
+    "relatedTours": [
+      "7-days-golden-triangle-tour",
+      "8-days-golden-triangle-tour-with-udaipur",
+      "10-days-golden-triangle-tour-with-jodhpur-and-udaipur"
+    ],
+    "body": [
+      {
+        "h2": "Is 10 days enough for India?",
+        "paras": [
+          "For a first trip, yes — but only to one region. India is the size of a continent, so the mistake almost everyone makes is trying to pair Delhi with Kerala or Goa in ten days and spending half the holiday in airports. Pick the north, do it properly, and leave the south for next time.",
+          "The sweet spot for ten days is the Golden Triangle (Delhi, Agra, Jaipur) plus one contrasting place — either the lake city of Udaipur for romance and palaces, or Varanasi for the Ganges and the oldest living city on earth. That gives you Mughal monuments, a desert-edge pink city and a complete change of scene, all at a pace where you still get an unhurried breakfast."
+        ]
+      },
+      {
+        "h2": "The route we recommend",
+        "paras": [
+          "A private car and driver throughout is the single best decision you can make in North India. Trains and flights between these cities eat time and nerves; a car means door-to-door comfort, stops when you want them, and one guide who already knows you by day three.",
+          "Here is how we shape a relaxed ten days:"
+        ],
+        "list": [
+          "Days 1–2: Delhi — arrive, recover from the flight, then Old and New Delhi by car and rickshaw.",
+          "Day 3: Delhi to Agra, arriving for an evening view of the Taj from Mehtab Bagh across the river.",
+          "Day 4: Taj Mahal at sunrise, Agra Fort, then drive to Jaipur with a stop at Fatehpur Sikri.",
+          "Days 5–6: Jaipur — Amber Fort, the City Palace, Hawa Mahal and the bazaars.",
+          "Day 7: Fly or drive to Udaipur (or take the overnight route to Varanasi).",
+          "Days 8–9: Udaipur — Lake Pichola, the City Palace and a boat at sunset.",
+          "Day 10: Fly home from Udaipur via Delhi."
+        ]
+      },
+      {
+        "h2": "What ten days in India costs",
+        "paras": [
+          "For a private, mid-range trip — comfortable 4-star hotels, a private air-conditioned car and driver, a licensed guide at each city and all monument tickets — budget roughly US$90–150 per person per day, depending on your hotels and the season. Luxury heritage hotels push that higher; clean 3-star stays bring it down.",
+          "That figure is all-in for the ground portion. International flights to Delhi and the one internal flight to or from Udaipur are extra. We quote a single fixed figure in writing before you pay anything, so there are no surprises on the road."
+        ]
+      },
+      {
+        "h2": "When to go",
+        "paras": [
+          "October to March is the season for North India — clear skies, warm days and cool evenings. December and January are coldest and can bring early-morning fog around Agra, which occasionally delays the sunrise view. February and March are close to perfect. From April the plains get very hot, and the July–September monsoon, while atmospheric, is not ideal for a first trip."
+        ]
+      },
+      {
+        "h2": "Mistakes to avoid",
+        "paras": [
+          "A few things we gently talk first-timers out of:"
+        ],
+        "list": [
+          "Adding a fourth or fifth city. Ten days across four cities means you are always packing.",
+          "Booking the Taj Mahal for a Friday — it is closed.",
+          "Relying on domestic trains for tight connections; a delayed train can cost you a whole day.",
+          "Over-shopping on day two before you have seen Jaipur, which is the place to buy."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Is 10 days enough to see India?",
+        "a": "It is enough to see North India's highlights well — the Golden Triangle plus Udaipur or Varanasi. It is not enough to combine the north and south; that needs two to three weeks or a second trip."
+      },
+      {
+        "q": "Should I use trains or a private car?",
+        "a": "For this route we recommend a private car and driver throughout. It is more comfortable, more flexible and avoids the risk of a delayed train derailing a tight itinerary. We use trains only where they genuinely save time, such as the fast Delhi–Agra service."
+      },
+      {
+        "q": "How much should I budget for 10 days in India?",
+        "a": "Around US$90–150 per person per day for a private mid-range trip including hotels, car, guide and monument tickets, plus international and one internal flight. We confirm a fixed price in writing before you book."
+      }
+    ]
+  },
+  {
+    "slug": "rajasthan-itinerary",
+    "title": "Rajasthan Itinerary: How to Plan the Perfect Trip",
+    "metaTitle": "Rajasthan Itinerary 2027: The Perfect 10–13 Day Route",
+    "metaDescription": "How to plan a Rajasthan itinerary — Jaipur, Jodhpur, Udaipur and Jaisalmer, day by day, with heritage hotels, costs and the best time to go. Get a plan on WhatsApp.",
+    "keyword": "rajasthan itinerary",
+    "cover": "/img/photos/mehrangarh-800.webp",
+    "excerpt": "Rajasthan is forts, palaces, desert and colour — and it rewards a slower pace than the Golden Triangle. Here is how we route a 10 to 13 day trip through the best of it.",
+    "date": "2026-12-21",
+    "updated": "2026-12-21",
+    "readTime": "9 min read",
+    "relatedTours": [
+      "13-days-classic-rajasthan-cultural-tour",
+      "10-days-golden-triangle-tour-with-jodhpur-and-udaipur",
+      "8-days-golden-triangle-tour-with-udaipur"
+    ],
+    "body": [
+      {
+        "h2": "How long you need for Rajasthan",
+        "paras": [
+          "Rajasthan is bigger than it looks on a map, and the distances between its great cities are long drives, not hops. Ten days lets you link Jaipur, Jodhpur and Udaipur comfortably; thirteen days adds the golden desert fort of Jaisalmer and a night under the stars. Fewer than eight days and you spend most of it in the car.",
+          "Most travellers arrive via Delhi and the Golden Triangle, so a classic shape is three days seeing Delhi and Agra, then the rest of the trip looping through Rajasthan before flying home from Udaipur or back via Jaipur."
+        ]
+      },
+      {
+        "h2": "The classic Rajasthan route",
+        "paras": [
+          "Our recommended loop, by a private car and driver throughout:"
+        ],
+        "list": [
+          "Jaipur — the Pink City: Amber Fort, the City Palace, Hawa Mahal and Jantar Mantar.",
+          "Pushkar — a small holy town around a lake, good for a gentle day.",
+          "Jodhpur — the Blue City under the vast Mehrangarh Fort.",
+          "Jaisalmer — a living sandstone fort and a night in the Thar desert (on the 13-day version).",
+          "Udaipur — lakes, the City Palace and the most romantic finish in India."
+        ]
+      },
+      {
+        "h2": "A 10-day Rajasthan plan, day by day",
+        "paras": [
+          "If you have ten days for Rajasthan itself:"
+        ],
+        "list": [
+          "Days 1–2: Jaipur.",
+          "Day 3: Jaipur to Jodhpur via Pushkar.",
+          "Days 4–5: Jodhpur and Mehrangarh.",
+          "Day 6: Drive to Udaipur with a stop at the Ranakpur Jain temples.",
+          "Days 7–8: Udaipur.",
+          "Days 9–10: Fly out via Delhi, or add Ranthambore for a tiger safari on the way back."
+        ]
+      },
+      {
+        "h2": "Where to splurge on heritage hotels",
+        "paras": [
+          "Rajasthan is where staying in the history is worth paying for. Former havelis and palace hotels — some still owned by the families that built them — cost a fraction of their European equivalents and turn a good trip into a memorable one. We suggest choosing two or three to splurge on (a lake-view room in Udaipur is the classic) and keeping the rest comfortable mid-range."
+        ]
+      },
+      {
+        "h2": "Best time to go",
+        "paras": [
+          "October to March is the season. November to February is ideal — cool, dry and clear, perfect for forts and desert. Avoid April to June, when Rajasthan is punishingly hot, and the monsoon months of July to September unless you specifically want the green, quiet, low-season version."
+        ]
+      },
+      {
+        "h2": "Getting around",
+        "paras": [
+          "A private car and driver is the only sensible way to see Rajasthan. The drives are long but scenic, the driver handles the chaos, and you keep your luggage and your schedule with you. Internal flights make sense only to save a long final transfer, such as Udaipur back to Delhi for your flight home."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "How many days do you need for Rajasthan?",
+        "a": "Ten days links Jaipur, Jodhpur and Udaipur comfortably. Thirteen days adds Jaisalmer and the Thar desert. With only a week you would choose two or three cities rather than the full loop."
+      },
+      {
+        "q": "What is the best route for a first Rajasthan trip?",
+        "a": "Jaipur to Jodhpur (via Pushkar) to Udaipur is the classic, often reached through Delhi and Agra first. Add Jaisalmer if you have the extra days."
+      },
+      {
+        "q": "When is the best time to visit Rajasthan?",
+        "a": "November to February — cool, dry and clear. April to June is very hot, and July to September is the quiet green monsoon season."
+      }
+    ]
+  },
+  {
+    "slug": "india-honeymoon-guide",
+    "title": "India Honeymoon: The Most Romantic Route",
+    "metaTitle": "India Honeymoon 2027: The Most Romantic Itinerary & Palaces",
+    "metaDescription": "Planning an India honeymoon — lake palaces in Udaipur, the Taj Mahal, Kerala backwaters and the best time to go, with costs and how we plan it. Ask us on WhatsApp.",
+    "keyword": "india honeymoon",
+    "cover": "/img/photos/udaipur-lake-800.webp",
+    "excerpt": "India is one of the great honeymoon countries — lake palaces, the Taj Mahal at sunrise, candlelit dinners on a rooftop. Here is how we plan a romantic trip for two.",
+    "date": "2026-12-21",
+    "updated": "2026-12-21",
+    "readTime": "7 min read",
+    "relatedTours": [
+      "8-days-golden-triangle-tour-with-udaipur",
+      "13-days-classic-rajasthan-cultural-tour",
+      "kerala-backwaters-and-munnar-tour"
+    ],
+    "body": [
+      {
+        "h2": "Why India for a honeymoon",
+        "paras": [
+          "Few places pack this much romance into one trip: the Taj Mahal, built as a monument to love, at sunrise; a palace hotel floating on a lake in Udaipur; a private houseboat drifting through the Kerala backwaters. India does grand gestures beautifully, and a private tour means it is just the two of you, your car and your guide — never a group.",
+          "The trick is to slow the pace. A honeymoon is not a sightseeing sprint; we build in late starts, long lunches and a couple of places where you simply stay put and enjoy the hotel."
+        ]
+      },
+      {
+        "h2": "The most romantic route",
+        "paras": [
+          "For a first India honeymoon of around ten days we love pairing the Golden Triangle with Udaipur: Delhi and the Taj Mahal for the icons, Jaipur for colour, then several unhurried days by the lakes of Udaipur to finish. If you have two weeks and want a complete change, add the Kerala backwaters in the south for beaches, houseboats and tea hills."
+        ]
+      },
+      {
+        "h2": "Lake palaces and heritage stays",
+        "paras": [
+          "The hotels make an India honeymoon. Udaipur's lake-view palace hotels are the signature splurge — a room looking over Lake Pichola at dusk is unforgettable. Elsewhere, former havelis and palace properties give you history, courtyards and candlelit dinners for far less than a comparable hotel in Europe. We usually suggest choosing two standout stays and keeping the others comfortable."
+        ]
+      },
+      {
+        "h2": "Best time for an India honeymoon",
+        "paras": [
+          "October to March is the season for the north and Rajasthan — clear, cool and ideal for lakes and forts. Kerala in the south is lovely from October to March too, and pleasant even into April. For a winter-sun honeymoon, December to February is beautiful, though pack a layer for cool Rajasthan evenings."
+        ]
+      },
+      {
+        "h2": "What it costs, and how we plan it",
+        "paras": [
+          "A private, romantic India honeymoon with good heritage and lake hotels typically runs from around US$130–250 per person per day, depending on how many nights you spend in the showpiece palace hotels. Tell us your dates, the kind of hotels you dream of, and whether you want beaches as well as palaces, and we will send a tailored plan and a fixed quote within 24 hours on WhatsApp."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "How many days do you need for an India honeymoon?",
+        "a": "Ten days is ideal for the Golden Triangle plus Udaipur's lakes. Two weeks lets you add the Kerala backwaters in the south for a beach-and-palace combination."
+      },
+      {
+        "q": "Which is the most romantic place in India?",
+        "a": "Udaipur, the lake city, is the classic honeymoon finish — palace hotels on the water, sunset boat rides and candlelit rooftop dinners. The Taj Mahal at sunrise is the other unmissable moment."
+      },
+      {
+        "q": "When is the best time for an India honeymoon?",
+        "a": "October to March for the north and Rajasthan. Kerala in the south is good from October into April. December to February gives beautiful winter sun, with cool evenings in Rajasthan."
+      }
+    ]
+  },
+  {
     "slug": "two-weeks-in-india-itinerary",
     "title": "Two Weeks in India: The Perfect 14-Day Itinerary",
     "metaTitle": "Two Weeks in India: The Perfect 14-Day Itinerary (2027)",
@@ -326,7 +556,7 @@ export const posts = [
     "readTime": "5 min read",
     "relatedTours": [
       "7-days-golden-triangle-tour",
-      "best-time-to-visit-rajasthan",
+      "7-days-golden-triangle-tour",
       "5-days-golden-triangle-discovery-tour"
     ],
     "body": [
@@ -374,7 +604,7 @@ export const posts = [
     "readTime": "6 min read",
     "relatedTours": [
       "7-days-golden-triangle-tour",
-      "common-tourist-scams-india",
+      "3-days-golden-triangle-private-tour",
       "5-days-golden-triangle-discovery-tour"
     ],
     "body": [
@@ -573,7 +803,7 @@ export const posts = [
     "readTime": "5 min read",
     "relatedTours": [
       "7-days-golden-triangle-tour",
-      "best-time-to-visit-rajasthan",
+      "13-days-classic-rajasthan-cultural-tour",
       "5-days-golden-triangle-discovery-tour"
     ],
     "body": [
@@ -1737,12 +1967,12 @@ export const posts = [
 
   {
     slug: "private-vs-group-india-tours",
-    title: "Private vs Group Tours in India: Which Is Right for You?",
-    metaTitle: "Private vs Group Tours in India: Which Is Right for You?",
+    title: "Group Tours in India vs Private Tours: Which Is Right for You?",
+    metaTitle: "Group Tours in India vs Private Tours (2027): Which Is Right?",
     metaDescription:
-      "Private or group tour in India? Compare cost, flexibility, pace, comfort and safety to decide which suits your trip — with an honest look at the trade-offs.",
+      "Group tours or a private tour in India? Compare cost, flexibility, pace, comfort and safety — plus what to know about small-group and fixed-group departures.",
     keyword: "private vs group india tours",
-    keywords: ["private vs group tour india", "private india tour", "india group tour", "best way to tour india"],
+    keywords: ["group tours in india", "small group tours india", "group travel india", "private vs group tour india", "private india tour", "india group tour", "best way to tour india"],
     cover: "/img/photos/amber-fort-800.webp",
     excerpt:
       "Group tours are cheaper; private tours are yours. Here's an honest comparison of cost, pace, comfort and safety to help you choose.",
@@ -1755,6 +1985,13 @@ export const posts = [
         h2: "The honest trade-off",
         paras: [
           "A group tour is usually cheaper, because the cost of the coach and guide is shared. A private tour costs more, but you get your own car, driver and guide, and you set the pace. For many travellers to India, that control is exactly what turns a good trip into a relaxing one.",
+        ],
+      },
+      {
+        h2: "Group, small-group or private — what each means",
+        paras: [
+          "When people search for group tours in India they usually mean one of two things. A large group or coach tour runs on fixed dates with 15 to 40 travellers, a shared bus and one guide — the cheapest way to travel, and good for people who like built-in company and don't mind a set schedule. A small-group tour keeps numbers low, often 6 to 12, for a more personal feel at a price between a coach tour and a private trip.",
+          "A private tour is just your own party — a couple, a family or friends — with a dedicated car, driver and guide, travelling on your own dates at your own pace. One Trust Travel runs private tours, and for most visitors to India the comfort and flexibility are worth the difference. If you specifically want fixed small-group departures, tell us and we will point you in the right direction honestly.",
         ],
       },
       {
@@ -2106,247 +2343,17 @@ export const posts = [
       { "q": "What is the best time to visit Kerala?", "a": "September to March for warm, dry days. The June to August monsoon is lush but wet, and popular for Ayurveda." }
     ]
   },
-  {
-    "slug": "goa-travel-guide",
-    "title": "Goa Travel Guide: Beaches, Old Goa & When to Go",
-    "metaTitle": "Goa Tour Package & Travel Guide — Beaches & Old Goa (2027)",
-    "metaDescription": "A simple Goa guide for first-time visitors — North vs South Goa beaches, the churches of Old Goa, the best time to go and a relaxed private Goa itinerary.",
-    "keyword": "goa tour package",
-    "cover": "/img/photos/kerala-houseboat-800.webp",
-    "excerpt": "Goa is where India slows down. Here is how to choose between North and South, what to see beyond the beach, and when to go.",
-    "date": "2026-12-12",
-    "updated": "2026-12-12",
-    "readTime": "6 min read",
-    "relatedTours": ["goa-beaches-and-old-goa-tour"],
-    "body": [
-      { "h2": "North Goa or South Goa?", "paras": ["North Goa is lively — busy beaches, shacks, markets and nightlife around Baga, Calangute and Anjuna. South Goa is calmer, with quieter, palm-backed sands at Palolem and Agonda. Many travellers split their stay between the two."] },
-      { "h2": "Beyond the beach", "paras": ["Goa has history too."], "list": ["Old Goa's UNESCO baroque churches, including Bom Jesus", "Panjim's colourful Portuguese Latin Quarter", "Spice plantations inland", "A sunset cruise on the Mandovi river"] },
-      { "h2": "Best time to visit Goa", "paras": ["November to February is peak season — warm, dry and perfect for the beach. March to May is hotter and quieter; the June to September monsoon is green but wet."] },
-      { "h2": "How to plan", "paras": ["Tell us your dates and whether you prefer lively or quiet beaches, and we will send a private Goa plan within 24 hours, with hotels and a car and driver for sightseeing."] }
-    ],
-    "faqs": [
-      { "q": "Is North or South Goa better?", "a": "North Goa is lively with nightlife and markets; South Goa is calm and palm-backed. Split your time if you can." },
-      { "q": "What is there to do in Goa besides beaches?", "a": "Old Goa's churches, Panjim's Portuguese quarter, spice farms, river cruises and fresh seafood." },
-      { "q": "When should I visit Goa?", "a": "November to February for the best beach weather; avoid the June to September monsoon if the beach is your focus." }
-    ]
-  },
-  {
-    "slug": "hampi-travel-guide",
-    "title": "Hampi Travel Guide: Ruins, Itinerary & How to Visit",
-    "metaTitle": "Hampi Tour & Travel Guide — Ruins, Itinerary, Best Time (2027)",
-    "metaDescription": "A practical Hampi guide — the Vijayanagara ruins, a two-day itinerary, how to get there, the best time to visit and why a guide is worth it.",
-    "keyword": "hampi tour package",
-    "cover": "/img/photos/amber-fort-800.webp",
-    "excerpt": "Hampi is one of India's most surreal landscapes — ruined temples among giant boulders. Here is how to see it well in two days.",
-    "date": "2026-12-12",
-    "updated": "2026-12-12",
-    "readTime": "6 min read",
-    "relatedTours": ["hampi-heritage-tour"],
-    "body": [
-      { "h2": "What is Hampi?", "paras": ["Hampi is the ruined capital of the Vijayanagara empire, once one of the richest cities on earth, set in a dreamlike landscape of giant granite boulders beside the Tungabhadra river. It is a UNESCO World Heritage Site."] },
-      { "h2": "A two-day itinerary", "paras": ["Two days is enough to see the highlights without rushing in the heat."], "list": ["Day 1: Hampi bazaar, Virupaksha temple, Vittala temple and the stone chariot", "Day 2: the royal enclosure, elephant stables, and sunset from Matanga or Hemakuta hill"] },
-      { "h2": "How to get there", "paras": ["Hampi is reached via Hospet, with trains and flights from Bangalore and Goa. It pairs naturally with a Goa beach break or a wider Karnataka trip."] },
-      { "h2": "Best time and planning", "paras": ["October to February is cool and comfortable for the open-air ruins. Tell us your dates and we will send a Hampi plan within 24 hours, with a licensed guide and a private car."] }
-    ],
-    "faqs": [
-      { "q": "How many days do you need in Hampi?", "a": "Two full days covers the sacred centre, the royal enclosure and a sunset viewpoint." },
-      { "q": "How do I get to Hampi?", "a": "Via Hospet, by train or flight from Bangalore or Goa. It is often combined with a Goa beach break." },
-      { "q": "Is a guide worth it in Hampi?", "a": "Yes — the ruins are spread out and a licensed guide brings the Vijayanagara history to life." }
-    ]
-  },
-  {
-    "slug": "pondicherry-travel-guide",
-    "title": "Pondicherry Travel Guide: French Quarter & Auroville",
-    "metaTitle": "Pondicherry Tour & Travel Guide — French Quarter, Auroville (2027)",
-    "metaDescription": "A short Pondicherry guide — the French Quarter, the seaside promenade, the Sri Aurobindo Ashram, Auroville, and how to add it to a Tamil Nadu trip.",
-    "keyword": "pondicherry tour package",
-    "cover": "/img/photos/haveli-800.webp",
-    "excerpt": "Pondicherry is India with a French accent — colonial villas, sea breeze and great cafes. Here is how to spend a day or two.",
-    "date": "2026-12-12",
-    "updated": "2026-12-12",
-    "readTime": "5 min read",
-    "relatedTours": ["pondicherry-and-auroville-tour"],
-    "body": [
-      { "h2": "Why visit Pondicherry", "paras": ["Pondicherry is a calm, charming seaside town with a French colonial heart — mustard-yellow villas, bougainvillea lanes, a breezy promenade and some of the best cafes in the south. It is a lovely contrast to the temple towns nearby."] },
-      { "h2": "What to see", "paras": ["The town is small and easy to explore."], "list": ["The French Quarter and its cafes", "Promenade Beach at sunrise", "The Sri Aurobindo Ashram", "Auroville and the golden Matrimandir"] },
-      { "h2": "How to add it to your trip", "paras": ["Pondicherry is about a 3-hour drive from Chennai and slots neatly into a Tamil Nadu temple trail. Tell us your dates and we will send a plan within 24 hours, with a private car and driver."] }
-    ],
-    "faqs": [
-      { "q": "Is Pondicherry worth visiting?", "a": "Yes — the French Quarter, the promenade and the cafe culture make it one of the most relaxed towns in South India." },
-      { "q": "How do I reach Pondicherry?", "a": "About a 3-hour drive from Chennai, easily added to a Tamil Nadu temple trail." },
-      { "q": "What is Auroville?", "a": "An experimental international township outside Pondicherry, built around the golden Matrimandir." }
-    ]
-  },
-  {
-    "slug": "mysore-travel-guide",
-    "title": "Mysore Travel Guide: Palace, Chamundi Hill & Itinerary",
-    "metaTitle": "Mysore Tour & Travel Guide — Palace, Chamundi Hill (2027)",
-    "metaDescription": "A short Mysore guide — the grand palace, Chamundi Hill, the Devaraja market, Srirangapatna, the best time to go and how to combine it with Bangalore or Hampi.",
-    "keyword": "mysore tour package",
-    "cover": "/img/photos/amber-fort-800.webp",
-    "excerpt": "Mysore is the royal, elegant heart of Karnataka. Here is how to see the palace, the hill temple and the markets in a day or two.",
-    "date": "2026-12-12",
-    "updated": "2026-12-12",
-    "readTime": "5 min read",
-    "relatedTours": ["mysore-city-tour"],
-    "body": [
-      { "h2": "Why visit Mysore", "paras": ["Mysore is an elegant old royal city built around one of India's grandest palaces, framed by sandalwood markets and a temple-topped hill. It is a calm, rewarding stop in the south."] },
-      { "h2": "What to see", "paras": ["The highlights are close together."], "list": ["Mysore Palace, dazzling when lit at night", "Chamundi Hill temple and city views", "The Devaraja flower and sandalwood market", "Srirangapatna, Tipu Sultan's island fort"] },
-      { "h2": "Best time and how to plan", "paras": ["October to March is pleasant; the Dasara festival in autumn is spectacular. Mysore is about 3 hours from Bangalore and pairs well with Hampi. Tell us your dates and we will send a plan within 24 hours."] }
-    ],
-    "faqs": [
-      { "q": "Is Mysore Palace worth visiting?", "a": "Yes — it is one of the grandest palaces in India, especially on Sunday and festival nights when it is lit by thousands of bulbs." },
-      { "q": "How far is Mysore from Bangalore?", "a": "About 150 km, roughly a 3-hour drive." },
-      { "q": "How many days do you need in Mysore?", "a": "One full day covers the palace, Chamundi Hill and the market; a second day adds Srirangapatna." }
-    ]
-  },
-  {
-    "slug": "rishikesh-tour-package-guide",
-    "title": "Rishikesh Tour Guide: Yoga, Ganga Aarti & Rafting",
-    "metaTitle": "Rishikesh Tour Package — Yoga, Ganga Aarti & Rafting (2027)",
-    "metaDescription": "A practical Rishikesh guide for foreign travellers — yoga, the evening Ganga aarti, rafting, how to get there from Delhi and the best time to visit.",
-    "keyword": "rishikesh tour package",
-    "cover": "/img/photos/varanasi-ghats-800.webp",
-    "excerpt": "Rishikesh is the yoga capital of the world, on the Ganges in the Himalayan foothills. Here is how to spend two or three days.",
-    "date": "2026-12-12", "updated": "2026-12-12", "readTime": "6 min read",
-    "relatedTours": ["rishikesh-yoga-and-rafting-tour"],
-    "body": [
-      { "h2": "Why visit Rishikesh", "paras": ["Rishikesh is where the Ganges leaves the mountains — ashrams, yoga schools, swaying footbridges and the nightly Ganga aarti, framed by green foothills. It is the spiritual and adventure heart of North India."] },
-      { "h2": "What to do", "paras": ["Mix the calm and the thrill."], "list": ["Sunrise yoga and a riverside ashram", "The evening Ganga aarti at Triveni or Parmarth", "Laxman Jhula and the Beatles Ashram", "White-water rafting on the Ganges"] },
-      { "h2": "Getting there and best time", "paras": ["Rishikesh is about a 5-6 hour drive from Delhi, or a short flight to Dehradun, and slots easily after the Golden Triangle. September to November and February to May are best. Tell us your dates and we will send a plan within 24 hours."] }
-    ],
-    "faqs": [
-      { "q": "What is Rishikesh famous for?", "a": "Yoga, the Ganges, the evening Ganga aarti, the Laxman Jhula bridge and white-water rafting." },
-      { "q": "How do I get to Rishikesh?", "a": "About 5-6 hours by road from Delhi, or a short flight to Dehradun. Easily added after the Golden Triangle." },
-      { "q": "Is Rishikesh good for beginners in yoga?", "a": "Yes — there are drop-in classes and short retreats for every level." }
-    ]
-  },
-  {
-    "slug": "ladakh-tour-package-guide",
-    "title": "Leh-Ladakh Tour Guide: Itinerary, Best Time & Altitude",
-    "metaTitle": "Ladakh Tour Package — Itinerary, Best Time & Tips (2027)",
-    "metaDescription": "A practical Leh-Ladakh guide — a 7-day itinerary with Nubra and Pangong, when to go, how to acclimatise to the altitude and how to get there.",
-    "keyword": "ladakh tour package",
-    "cover": "/img/photos/udaipur-lake-800.webp",
-    "excerpt": "Ladakh is India at the roof of the world. Here is how to see Leh, Nubra and Pangong safely, and when to go.",
-    "date": "2026-12-12", "updated": "2026-12-12", "readTime": "7 min read",
-    "relatedTours": ["leh-ladakh-tour"],
-    "body": [
-      { "h2": "What to expect", "paras": ["Ladakh is a high-altitude desert of ochre mountains, Buddhist monasteries, prayer-flag passes and blue lakes. It is the most spectacular region in India, and the most demanding — altitude is real and acclimatisation matters."] },
-      { "h2": "A 7-day itinerary", "paras": ["Paced to adjust to the altitude."], "list": ["Days 1-2: arrive Leh, rest and nearby monasteries", "Days 3-4: Nubra Valley over Khardung La", "Days 5-6: Pangong Lake and back", "Day 7: Leh and departure"] },
-      { "h2": "Best time and altitude", "paras": ["June to September, when the passes are open. Leh sits at about 3,500 m, so we build in rest days. Fly into Leh from Delhi for the easiest start. Send your dates and we will send a plan within 24 hours."] }
-    ],
-    "faqs": [
-      { "q": "When is the best time to visit Ladakh?", "a": "June to September, when the high passes are open and the weather is clear." },
-      { "q": "Do I need to acclimatise?", "a": "Yes — Leh is at around 3,500 m, so we build in rest days before going higher to Nubra or Pangong." },
-      { "q": "How do I reach Ladakh?", "a": "The easiest way is a flight to Leh from Delhi; overland routes are spectacular but long and seasonal." }
-    ]
-  },
-  {
-    "slug": "dharamshala-tour-package-guide",
-    "title": "Dharamshala & McLeod Ganj Guide: Dalai Lama's Hill Town",
-    "metaTitle": "Dharamshala Tour Package — McLeod Ganj Guide (2027)",
-    "metaDescription": "A short Dharamshala and McLeod Ganj guide — the Dalai Lama's temple, Tibetan monasteries, the Triund trek, how to get there and the best time to go.",
-    "keyword": "dharamshala tour package",
-    "cover": "/img/photos/udaipur-lake-800.webp",
-    "excerpt": "Dharamshala and McLeod Ganj are a corner of Tibet in the Himalayas. Here is how to spend two or three days.",
-    "date": "2026-12-12", "updated": "2026-12-12", "readTime": "5 min read",
-    "relatedTours": ["dharamshala-mcleodganj-tour"],
-    "body": [
-      { "h2": "Why visit", "paras": ["McLeod Ganj, above Dharamshala, is the home-in-exile of the Dalai Lama — prayer wheels, monasteries, momos and pine forests, with snow peaks behind. A calm, soulful hill retreat."] },
-      { "h2": "What to see", "paras": ["Small enough to explore on foot and by car."], "list": ["The Dalai Lama's Tsuglagkhang temple complex", "Namgyal Monastery", "Bhagsu waterfall and Dharamkot cafes", "The Triund day hike for Himalayan views"] },
-      { "h2": "Getting there", "paras": ["A short flight to Gaggal (Kangra) or an overnight drive from Delhi. March to June and September to November are best. Tell us your dates for a plan within 24 hours."] }
-    ],
-    "faqs": [
-      { "q": "What is McLeod Ganj known for?", "a": "It is the residence of the Dalai Lama and the centre of Tibetan culture in India." },
-      { "q": "How do I get to Dharamshala?", "a": "A short flight to Gaggal/Kangra, or an overnight drive from Delhi." },
-      { "q": "Can I see the Dalai Lama?", "a": "His public teachings follow a schedule; the temple complex is open to visitors year-round." }
-    ]
-  },
-  {
-    "slug": "kashmir-tour-package-guide",
-    "title": "Kashmir Tour Guide: Srinagar, Gulmarg & Pahalgam",
-    "metaTitle": "Kashmir Tour Package — Srinagar, Gulmarg, Pahalgam (2027)",
-    "metaDescription": "A practical Kashmir guide — a Dal Lake houseboat, the Mughal gardens, Gulmarg and Pahalgam, the best time to go and current safety context.",
-    "keyword": "kashmir tour package",
-    "cover": "/img/photos/udaipur-lake-800.webp",
-    "excerpt": "Kashmir is the green, cool north of India — lakes, gardens and alpine meadows. Here is how to plan five days.",
-    "date": "2026-12-12", "updated": "2026-12-12", "readTime": "6 min read",
-    "relatedTours": ["kashmir-srinagar-tour"],
-    "body": [
-      { "h2": "Why visit Kashmir", "paras": ["A valley of lakes, Mughal gardens, alpine meadows and snow peaks. Srinagar's Dal Lake, with its shikaras and houseboats, is the heart of it."] },
-      { "h2": "A five-day shape", "paras": ["Relaxed and scenic."], "list": ["Days 1-2: Srinagar — houseboat, shikara, Mughal gardens", "Day 3: Gulmarg meadows and the Gondola", "Day 4: Pahalgam river valley", "Day 5: Srinagar and departure"] },
-      { "h2": "Best time and safety", "paras": ["March to October for gardens and meadows; winter for snow in Gulmarg. The main tourist areas are popular and regularly visited; we follow current advisories and plan accordingly. Ask us for an up-to-date picture and a plan within 24 hours."] }
-    ],
-    "faqs": [
-      { "q": "Is Kashmir safe for tourists?", "a": "The main tourist areas — Srinagar, Gulmarg, Pahalgam and Sonamarg — are popular and regularly visited. We follow current advisories and plan the route accordingly." },
-      { "q": "Is a Dal Lake houseboat worth it?", "a": "Yes — a night on a houseboat with a dawn shikara ride is the classic Kashmir experience." },
-      { "q": "When should I visit Kashmir?", "a": "March to October for gardens and meadows; winter for snow in Gulmarg." }
-    ]
-  },
-  {
-    "slug": "buddhist-circuit-tour-guide",
-    "title": "Buddhist Circuit Tour Guide: Bodh Gaya, Sarnath & Nalanda",
-    "metaTitle": "Buddhist Circuit Tour — Bodh Gaya, Sarnath, Nalanda (2027)",
-    "metaDescription": "A guide to the Buddhist circuit in India — Bodh Gaya, Rajgir, Nalanda and Sarnath, a suggested itinerary, how to combine it with Varanasi and when to go.",
-    "keyword": "buddhist circuit tour",
-    "cover": "/img/photos/varanasi-ghats-800.webp",
-    "excerpt": "The Buddhist circuit follows the footsteps of the Buddha across India. Here is how to shape a respectful pilgrimage.",
-    "date": "2026-12-12", "updated": "2026-12-12", "readTime": "6 min read",
-    "relatedTours": ["buddhist-circuit-tour"],
-    "body": [
-      { "h2": "What is the Buddhist circuit", "paras": ["A pilgrimage route linking the key sites of the Buddha's life — Bodh Gaya, where he found enlightenment; Sarnath, where he first taught; and the great ruined university of Nalanda, with Rajgir nearby."] },
-      { "h2": "A suggested route", "paras": ["Calm and respectful, ending in Varanasi."], "list": ["Bodh Gaya — the Mahabodhi Temple and Bodhi tree", "Rajgir and Nalanda", "Sarnath, near Varanasi", "Varanasi — the Ganga aarti and sunrise boat"] },
-      { "h2": "Best time and planning", "paras": ["October to March is comfortable across the plains. Five to seven days covers the circuit with Varanasi. Tell us your dates and we will send a plan within 24 hours, with a licensed guide and a private car."] }
-    ],
-    "faqs": [
-      { "q": "What is the Buddhist circuit in India?", "a": "A pilgrimage route linking the key sites of the Buddha's life — mainly Bodh Gaya, Sarnath, Nalanda and Rajgir, often with Varanasi." },
-      { "q": "Where did the Buddha attain enlightenment?", "a": "At Bodh Gaya, under the Bodhi tree, now the Mahabodhi Temple — the holiest site in Buddhism." },
-      { "q": "How many days does the Buddhist circuit take?", "a": "Five to seven days covers the main Bihar sites and Sarnath, combined with Varanasi." }
-    ]
-  },
-  {
-    "slug": "khajuraho-tour-package-guide",
-    "title": "Khajuraho Tour Guide: Temples, Itinerary & How to Visit",
-    "metaTitle": "Khajuraho Tour Package — Temples & Itinerary Guide (2027)",
-    "metaDescription": "A short Khajuraho guide — the UNESCO temples and their carvings, a one-to-two-day itinerary, the sound-and-light show and how to get there.",
-    "keyword": "khajuraho tour package",
-    "cover": "/img/photos/mughal-detail-800.webp",
-    "excerpt": "Khajuraho's thousand-year-old temples are among India's finest art. Here is how to see them well in a day or two.",
-    "date": "2026-12-12", "updated": "2026-12-12", "readTime": "5 min read",
-    "relatedTours": ["khajuraho-temples-tour"],
-    "body": [
-      { "h2": "Why visit Khajuraho", "paras": ["The temples are a thousand years old, carved head to foot with gods, dancers and daily life, and famous for their sensuous sculpture. The Western Group at sunset is unforgettable, and it is a UNESCO World Heritage Site."] },
-      { "h2": "What to see", "paras": ["Compact and walkable with a guide."], "list": ["Western Group, including Kandariya Mahadev", "Eastern and Southern groups, quieter", "The evening sound-and-light show", "Orchha as a nearby add-on"] },
-      { "h2": "Getting there", "paras": ["Khajuraho has its own airport with flights from Delhi and Varanasi, and connects by road to Orchha and Jhansi. October to March is best. Tell us your dates for a plan within 24 hours."] }
-    ],
-    "faqs": [
-      { "q": "Why are the Khajuraho temples famous?", "a": "For their extraordinary thousand-year-old stone carvings, a UNESCO World Heritage Site, including the well-known sensuous sculptures." },
-      { "q": "How do I get to Khajuraho?", "a": "Khajuraho has its own airport with flights from Delhi and Varanasi, and road links to Orchha and Jhansi." },
-      { "q": "How long do you need in Khajuraho?", "a": "One full day covers the main temple groups and the evening show." }
-    ]
-  },
-  {
-    "slug": "pushkar-tour-package-guide",
-    "title": "Pushkar Tour Guide: Lake, Brahma Temple & Camel Fair",
-    "metaTitle": "Pushkar Tour Package — Lake, Temple & Camel Fair (2027)",
-    "metaDescription": "A short Pushkar guide — the sacred lake and ghats, the rare Brahma temple, the bazaar, the Camel Fair and how to add Pushkar to a Rajasthan trip.",
-    "keyword": "pushkar tour package",
-    "cover": "/img/photos/jaisalmer-city-800.webp",
-    "excerpt": "Pushkar is one of India's oldest holy towns — a sacred lake, a rare Brahma temple and a famous camel fair. Here is how to visit.",
-    "date": "2026-12-12", "updated": "2026-12-12", "readTime": "5 min read",
-    "relatedTours": ["pushkar-tour"],
-    "body": [
-      { "h2": "Why visit Pushkar", "paras": ["A cluster of white temples and bathing ghats around a sacred desert lake, with a colourful bazaar and a laid-back traveller scene. A gentle, atmospheric stop in Rajasthan."] },
-      { "h2": "What to see", "paras": ["Small and easy to explore."], "list": ["The sacred lake and its 52 ghats", "The rare Brahma Temple", "Pushkar bazaar and street food", "A desert sunset — and the Camel Fair if your dates match"] },
-      { "h2": "When to go and how to add it", "paras": ["October to March is cool; the Camel Fair falls in October or November. Pushkar sits between Jaipur and Jodhpur, a short drive from Ajmer. Tell us your dates for a plan within 24 hours."] }
-    ],
-    "faqs": [
-      { "q": "What is Pushkar famous for?", "a": "Its sacred lake and ghats, the rare Brahma temple, a colourful bazaar and the annual Camel Fair." },
-      { "q": "When is the Pushkar Camel Fair?", "a": "Usually October or November, around Kartik Purnima. Dates change yearly, so ask us to confirm for your travel year." },
-      { "q": "How do I add Pushkar to a Rajasthan trip?", "a": "It is a short drive from Ajmer and sits between Jaipur and Jodhpur. We add it with a private car and driver." }
-    ]
-  },
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 ];
 
 export const getPost = (slug) => posts.find((p) => p.slug === slug);

@@ -8,6 +8,7 @@ import Footer from "@/components/Footer";
 import WhatsAppButton from "@/components/WhatsAppButton";
 import TripPlanner from "@/components/TripPlanner";
 import Analytics from "@/components/Analytics";
+import Clarity from "@/components/Clarity";
 import StructuredData from "@/components/StructuredData";
 import { Analytics as VercelAnalytics } from "@vercel/analytics/react";
 
@@ -116,6 +117,7 @@ export default function RootLayout({ children }) {
       <body className="min-h-screen bg-mist font-body text-graphite antialiased">
         <StructuredData data={org} />
         <Analytics />
+        <Clarity />
         <CurrencyProvider>
           <SmoothScroll>
             <ScrollProgress />

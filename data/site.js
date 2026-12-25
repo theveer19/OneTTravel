@@ -25,7 +25,7 @@ export const site = {
   phoneDisplay: "+91 70004 18227",
   phoneIntl: "917000418227",
   whatsapp: "917000418227",
-  email: "veergurjar2002@gmail.com",
+  email: "onetrusttravel@zohomail.in",
   // Paste your Google Analytics 4 Measurement ID here (e.g. "G-XXXXXXXXXX")
   // to see who visits, from where, and how they found you. Leave empty to disable.
   gaId: "G-12ZSKFP2KL",

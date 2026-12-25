@@ -28,7 +28,7 @@ export const site = {
   email: "veergurjar2002@gmail.com",
   // Paste your Google Analytics 4 Measurement ID here (e.g. "G-XXXXXXXXXX")
   // to see who visits, from where, and how they found you. Leave empty to disable.
-  gaId: "",
+  gaId: "G-12ZSKFP2KL",
   // Formspree form ID — create a free form at formspree.io, copy the ID from
   // the endpoint https://formspree.io/f/XXXXXXXX and paste just the "XXXXXXXX"
   // here. Enquiries from the contact form will then land in your Formspree

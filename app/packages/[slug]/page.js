@@ -54,6 +54,9 @@ export default function PackageDetail({ params }) {
 
   const itinerary = getItinerary(pkg.slug);
 
+  const usd = Math.round(pkg.priceINR * (site.currencyRates.USD?.rate || 0.012));
+  const routeLabel = pkg.destinations.join(" – ");
+
   const offer = site.offer;
   const bookText =
     `Hi One Trust Travel, I'm interested in the "${pkg.title}" (${pkg.durationLabel}). Please share details.` +
@@ -108,23 +111,50 @@ export default function PackageDetail({ params }) {
       a: "Yes. Every One Trust Travel tour is fully private — your own air-conditioned car, driver and licensed local guides. No shared coaches or fixed group departures.",
     },
     {
-      q: "Are monument tickets and hotels included?",
-      a: `This ${pkg.durationLabel.toLowerCase()} tour includes ${pkg.inclusions.join(", ").toLowerCase()}. Monument entrance fees are advised separately and we handle buying and timing them for you.`,
+      q: "What is included in this tour?",
+      a: `This ${pkg.durationLabel.toLowerCase()} tour includes ${pkg.inclusions.join(", ").toLowerCase()}. We also handle buying and timing your monument entry tickets.`,
     },
     {
-      q: "Can the itinerary be customised?",
-      a: "Absolutely. Tell us your dates, pace and hotel preference and we'll tailor the route — add nights, upgrade hotels, or combine destinations.",
+      q: "What is not included?",
+      a: "International flights, your India e-visa, lunches and dinners, personal expenses and tips are not included. Monument entrance fees are advised separately. Everything that is included is confirmed in your written quote.",
+    },
+    {
+      q: "How much deposit do I pay, and when is the balance due?",
+      a: "Only 25% is needed to confirm your booking. You pay the balance in person after you arrive in India and meet your driver — so there is very little risk to you.",
+    },
+    {
+      q: "What kind of car will we travel in?",
+      a: "A private, air-conditioned car sized to your group — typically a Toyota Innova Crysta or similar for couples and small groups, with room for luggage.",
+    },
+    {
+      q: "Is a female guide available?",
+      a: "Yes, a female travel guide or assistant can be arranged on request — just ask when you enquire. Many first-time and solo female travellers choose this.",
+    },
+    {
+      q: "Is airport pickup included?",
+      a: "Yes — your tour is door-to-door. Multi-day tours include arrival and departure airport transfers; day tours are picked up from your Delhi hotel.",
     },
     {
       q: "How do I book or get a quote?",
-      a: "Message us on WhatsApp or request a quote through the contact form. You'll get a clear, all-inclusive quotation, usually within a few hours.",
+      a: "Message us on WhatsApp or request a quote through the contact form. You'll get a clear, all-inclusive quotation in US dollars, usually within a few hours.",
     },
   ];
+
+  const faqLd = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faqs.map((f) => ({
+      "@type": "Question",
+      name: f.q,
+      acceptedAnswer: { "@type": "Answer", text: f.a },
+    })),
+  };
 
   return (
     <>
       <StructuredData data={trip} />
       <StructuredData data={breadcrumbLd} />
+      <StructuredData data={faqLd} />
 
       <PageHeader
         image={pkg.cover}
@@ -158,6 +188,26 @@ export default function PackageDetail({ params }) {
         <div className="container-x grid gap-12 lg:grid-cols-[minmax(0,1fr)_360px] lg:gap-16">
           {/* Main */}
           <div>
+            {/* Direct-answer summary (AEO) + quick facts */}
+            <div className="mb-12 rounded-2xl border border-graphite/[0.08] bg-paper p-6">
+              <p className="leading-relaxed text-graphite">
+                The <strong>{pkg.title}</strong> is a {pkg.durationLabel.toLowerCase()} private tour of {routeLabel} with One Trust Travel. You travel in your own air-conditioned car with a driver and licensed local guides, at your own pace, from <strong>${usd} per person</strong>. A 25% deposit confirms your booking and the balance is paid after you arrive in India. A female guide is available on request.
+              </p>
+              <div className="mt-5 flex flex-wrap items-center gap-x-6 gap-y-2 border-t border-graphite/[0.06] pt-5 text-sm text-slate">
+                <span><strong className="text-graphite">Duration:</strong> {pkg.durationLabel}</span>
+                <span><strong className="text-graphite">Route:</strong> {routeLabel}</span>
+                <span><strong className="text-graphite">From:</strong> ${usd} per person</span>
+              </div>
+              <a
+                href={whatsappLink(bookText)}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn-gold mt-5 inline-flex"
+              >
+                Enquire on WhatsApp
+              </a>
+            </div>
+
             <Reveal>
               <h2 className="font-display text-2xl leading-8 text-graphite">Tour overview</h2>
               <p className="mt-4 text-lg leading-relaxed text-slate">{pkg.description}</p>
@@ -241,6 +291,67 @@ export default function PackageDetail({ params }) {
                     {inc}
                   </li>
                 ))}
+              </ul>
+            </Reveal>
+
+            {/* Pricing table */}
+            <Reveal className="mt-16">
+              <h3 className="font-display text-2xl leading-8 text-graphite">Pricing</h3>
+              <div className="mt-5 overflow-hidden rounded-2xl border border-graphite/[0.08]">
+                <table className="w-full text-left text-sm">
+                  <thead className="bg-fog text-graphite">
+                    <tr>
+                      <th className="px-5 py-3 font-medium">Option</th>
+                      <th className="px-5 py-3 font-medium">Price per person</th>
+                    </tr>
+                  </thead>
+                  <tbody className="divide-y divide-graphite/[0.06] text-slate">
+                    <tr>
+                      <td className="px-5 py-3">2 travellers, standard hotels</td>
+                      <td className="px-5 py-3 text-graphite">
+                        From ${usd}{" "}
+                        <span className="text-muted">(₹{pkg.priceINR.toLocaleString("en-IN")})</span>
+                      </td>
+                    </tr>
+                    {/* TODO (data needed): real per-person prices for solo travellers, larger groups,
+                        and luxury-hotel tiers. Do not guess — replace "On request" with real figures. */}
+                    <tr>
+                      <td className="px-5 py-3">Solo traveller, larger groups or luxury hotels</td>
+                      <td className="px-5 py-3">On request</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <p className="mt-3 text-sm leading-relaxed text-muted">
+                Prices are per person, shown in US dollars (converted from Indian rupees). Your exact,
+                all-inclusive quote is confirmed in writing.
+              </p>
+            </Reveal>
+
+            {/* Plan your trip — internal links to guides */}
+            <Reveal className="mt-16">
+              <h3 className="font-display text-2xl leading-8 text-graphite">Plan your trip</h3>
+              <ul className="mt-5 space-y-2 text-[15px]">
+                <li>
+                  <Link href="/blog/golden-triangle-tour-cost" className="text-saffron-deep hover:underline">
+                    How much a Golden Triangle tour costs
+                  </Link>
+                </li>
+                <li>
+                  <Link href="/blog/how-many-days-for-the-golden-triangle" className="text-saffron-deep hover:underline">
+                    How many days you need for the Golden Triangle
+                  </Link>
+                </li>
+                <li>
+                  <Link href="/blog/india-for-solo-female-travellers" className="text-saffron-deep hover:underline">
+                    India for solo female travellers: a safety guide
+                  </Link>
+                </li>
+                <li>
+                  <Link href="/blog/best-time-to-visit-india" className="text-saffron-deep hover:underline">
+                    The best time to visit India
+                  </Link>
+                </li>
               </ul>
             </Reveal>
 

@@ -65,10 +65,23 @@ export default function BlogPost({ params }) {
     ],
   };
 
+  const faqLd = post.faqs?.length
+    ? {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        mainEntity: post.faqs.map((f) => ({
+          "@type": "Question",
+          name: f.q,
+          acceptedAnswer: { "@type": "Answer", text: f.a },
+        })),
+      }
+    : null;
+
   return (
     <>
       <StructuredData data={articleLd} />
       <StructuredData data={breadcrumbLd} />
+      {faqLd && <StructuredData data={faqLd} />}
 
       <PageHeader
         image={post.cover}

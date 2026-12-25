@@ -49,6 +49,7 @@ export const metadata = {
   robots: { index: true, follow: true },
   icons: {
     icon: [
+      { url: "/img/icons/favicon.svg", type: "image/svg+xml" },
       { url: "/img/icons/favicon-32.png", sizes: "32x32", type: "image/png" },
       { url: "/img/icons/icon-192.png", sizes: "192x192", type: "image/png" },
     ],

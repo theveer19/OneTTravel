@@ -19,6 +19,7 @@ export default function Footer() {
           <Link href="/why-choose-us" className="transition-colors duration-150 hover:text-graphite">Why us</Link>
           <Link href="/about" className="transition-colors duration-150 hover:text-graphite">About</Link>
           <Link href="/contact" className="transition-colors duration-150 hover:text-graphite">Contact</Link>
+          <Link href="/privacy" className="transition-colors duration-150 hover:text-graphite">Privacy</Link>
           <a href={`tel:+${site.phoneIntl}`} className="transition-colors duration-150 hover:text-graphite">
             {site.phoneDisplay}
           </a>

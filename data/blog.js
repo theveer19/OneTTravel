@@ -5,8 +5,8 @@
 export const posts = [
   {
     "slug": "10-days-in-india-itinerary",
-    "title": "10 Days in India: The Best First-Timer Itinerary",
-    "metaTitle": "10 Days in India: The Perfect First-Timer Itinerary (2027)",
+    "title": "10-Day India Itinerary: The Best Trip Plan for First-Timers",
+    "metaTitle": "10-Day India Itinerary (2027): Perfect First-Timer Trip Plan",
     "metaDescription": "A realistic 10-day India itinerary for first-time visitors — the Golden Triangle plus Udaipur or Varanasi, with pace, costs and what to skip. Get a plan on WhatsApp.",
     "keyword": "10 days in india itinerary",
     "cover": "/img/photos/amber-fort-800.webp",
@@ -342,10 +342,10 @@ export const posts = [
   },
   {
     "slug": "india-trip-cost",
-    "title": "How Much Does a Trip to India Cost? (Per Person, 2027)",
-    "metaTitle": "How Much Does a Trip to India Cost? Per Person 2027",
-    "metaDescription": "What a private India tour really costs per person in 2027 - budget, mid-range and luxury - and what should be included in a fair quote.",
-    "keyword": "how much does a trip to india cost",
+    "title": "India Tour Cost: How Much Does a Trip to India Cost? (2027)",
+    "metaTitle": "India Tour Cost 2027: Full Price Breakdown Per Person",
+    "metaDescription": "India tour cost for 2027 explained - what a private trip to India really costs per person, from budget to luxury, and what a fair quote should include.",
+    "keyword": "india tour cost",
     "cover": "/img/photos/haveli-800.webp",
     "excerpt": "A clear breakdown of what a guided India trip costs per person in 2027, from budget to luxury, and where the money actually goes.",
     "date": "2026-12-05",
@@ -545,8 +545,8 @@ export const posts = [
   },
   {
     "slug": "what-to-wear-in-india",
-    "title": "What to Wear in India: A Dress Guide for Tourists",
-    "metaTitle": "What to Wear in India: A Dress Guide for Tourists",
+    "title": "What to Wear in India as a Tourist: Dress Code for Women & Men",
+    "metaTitle": "What to Wear in India as a Tourist: Dress Code (2027)",
     "metaDescription": "What to wear in India as a tourist - temples, cities, climate and comfort - for men and women, season by season. Practical, respectful and simple.",
     "keyword": "what to wear in india",
     "cover": "/img/photos/crafts-shop-800.webp",
@@ -835,10 +835,10 @@ export const posts = [
   },
   {
     "slug": "red-fort-delhi-guide",
-    "title": "Red Fort, Delhi: Tickets, Timings & What to See",
-    "metaTitle": "Red Fort Delhi: Tickets, Timings & What to See (2027)",
-    "metaDescription": "A visitor's guide to the Red Fort in Delhi - tickets, timings, how to get there, what to see inside, and the evening light show. Plan it into your Delhi day.",
-    "keyword": "red fort india",
+    "title": "Red Fort Delhi: Ticket Price, Timings & Opening Hours (2027)",
+    "metaTitle": "Red Fort Delhi Timings & Ticket Price 2027 (Opening Hours)",
+    "metaDescription": "Red Fort Delhi timings, ticket price and opening hours for 2027 - when it opens and closes, entry fees for Indians and foreigners, the sound and light show, and how to visit.",
+    "keyword": "red fort delhi timings",
     "cover": "/img/photos/agra-fort-palace-800.webp",
     "excerpt": "The Red Fort is the symbol of Mughal Delhi and a highlight of any first day in the capital. Here is how to visit.",
     "date": "2026-11-30",
@@ -857,14 +857,18 @@ export const posts = [
         ]
       },
       {
-        "h2": "Tickets and timings",
+        "h2": "Red Fort Delhi timings and ticket price",
         "paras": [
-          "The fort is open from morning to evening and closed on Mondays. Foreign and Indian visitors pay different rates, children under 15 are usually free, and booking online saves time at the counter."
+          "Here are the facts most visitors search for before going. The Red Fort is open Tuesday to Sunday and closed on Mondays. Indians and foreign visitors pay different entry fees, children under 15 are usually free, and booking online saves time at the counter. Prices and timings can change, so check the official ASI website before your visit."
         ],
         "list": [
-          "Open roughly sunrise to sunset, closed Mondays",
-          "Separate ticket rates for Indians and foreigners",
-          "Book online to skip the ticket queue"
+          "Opening time: around 9:30 AM",
+          "Closing time: around 4:30 PM (last entry about 30 minutes earlier)",
+          "Closed on Mondays",
+          "Entry fee: roughly 35 rupees for Indians and 500 to 600 rupees for foreign visitors",
+          "Children under 15: usually free",
+          "Evening sound and light show: a separate ticket",
+          "Book tickets online to skip the queue"
         ]
       },
       {
@@ -1857,8 +1861,8 @@ export const posts = [
 
   {
     slug: "india-packing-list",
-    title: "India Packing List: What to Bring (and Leave Behind)",
-    metaTitle: "India Packing List: What to Bring for Your Trip",
+    title: "India Packing List: What to Pack for India (Women & Men Checklist)",
+    metaTitle: "India Packing List 2027: What to Pack (Women & Men)",
     metaDescription:
       "A practical India packing list — clothing for temples and heat, health and hygiene essentials, electronics, and what to leave at home. Pack light, travel easy.",
     keyword: "india packing list",

@@ -53,6 +53,16 @@ export default function TripPlanner() {
     };
   }, []);
 
+  // Close on Escape key.
+  useEffect(() => {
+    if (!open) return;
+    const onKey = (e) => {
+      if (e.key === "Escape") setOpen(false);
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [open]);
+
   const reset = () => {
     setStep(1);
     setDays(null);
@@ -112,6 +122,16 @@ export default function TripPlanner() {
         )}
       </AnimatePresence>
 
+      {/* Tap-outside backdrop — guarantees the planner can always be dismissed */}
+      {open && (
+        <button
+          type="button"
+          aria-label="Close trip planner"
+          onClick={() => setOpen(false)}
+          className="fixed inset-0 z-[64] cursor-default bg-graphite/10"
+        />
+      )}
+
       {/* Planner panel */}
       <AnimatePresence>
         {open && (
@@ -125,11 +145,12 @@ export default function TripPlanner() {
             {/* Header */}
             <div className="relative bg-[#1a1612] px-5 py-4">
               <button
+                type="button"
                 onClick={() => setOpen(false)}
                 aria-label="Close"
-                className="absolute right-3 top-3 flex h-8 w-8 items-center justify-center rounded-lg text-cream/70 transition-colors duration-150 hover:bg-cream/10 hover:text-cream"
+                className="absolute right-2 top-2 z-10 flex h-10 w-10 items-center justify-center rounded-lg text-cream/70 transition-colors duration-150 hover:bg-cream/10 hover:text-cream"
               >
-                <svg viewBox="0 0 24 24" aria-hidden className="h-4 w-4" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round"><path d="M6 6l12 12M18 6 6 18" /></svg>
+                <svg viewBox="0 0 24 24" aria-hidden className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round"><path d="M6 6l12 12M18 6 6 18" /></svg>
               </button>
               <p className="text-[13px] leading-5 text-cream/60">
                 Step {step} of 3

@@ -3,6 +3,7 @@ import { posts } from "@/data/blog";
 import { trips } from "@/data/trips";
 import { destinations } from "@/data/destinations";
 import { site } from "@/data/site";
+import { landingSlugs } from "@/data/landing";
 
 export default function sitemap() {
   const now = new Date();
@@ -50,8 +51,16 @@ export default function sitemap() {
     priority: 0.8,
   }));
 
+  const landingRoutes = landingSlugs.map((slug) => ({
+    url: `${site.url}/${slug}`,
+    lastModified: now,
+    changeFrequency: "monthly",
+    priority: 0.9,
+  }));
+
   return [
     ...staticRoutes,
+    ...landingRoutes,
     ...tourRoutes,
     ...destinationRoutes,
     ...blogRoutes,

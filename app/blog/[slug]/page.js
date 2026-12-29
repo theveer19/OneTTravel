@@ -146,6 +146,32 @@ export default function BlogPost({ params }) {
               <FaqList items={post.faqs} />
             </div>
           )}
+
+          {/* Author bio — builds E-E-A-T (experience & trust) */}
+          <aside className="mt-16 flex flex-col gap-5 rounded-2xl border border-graphite/[0.08] bg-fog p-6 sm:flex-row sm:items-start sm:gap-6">
+            <img
+              src="/img/founder.webp"
+              alt="Brajesh Gurjar, founder of One Trust Travel"
+              className="h-16 w-16 shrink-0 rounded-full object-cover"
+            />
+            <div>
+              <p className="font-display text-lg leading-6 text-graphite">Brajesh Gurjar</p>
+              <p className="mt-0.5 text-sm text-muted">
+                Founder, One Trust Travel · {site.address.city}, {site.address.state}
+              </p>
+              <p className="mt-3 text-sm leading-relaxed text-slate">
+                Brajesh runs One Trust Travel, an owner-operated India tour company based in {site.address.city}. He and his small team plan private, guided trips across North India by hand — the same routes, drivers and guides these guides are written from. Planning your own trip? Message the team directly.
+              </p>
+              <a
+                href={whatsappLink()}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-4 inline-flex text-sm font-medium text-saffron-deep transition-colors duration-150 hover:underline"
+              >
+                Ask Brajesh on WhatsApp →
+              </a>
+            </div>
+          </aside>
         </div>
       </article>
 

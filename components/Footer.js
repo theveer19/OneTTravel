@@ -30,6 +30,14 @@ export default function Footer() {
           {site.address.city}, {site.address.state}.
         </p>
 
+        <p className="mx-auto mt-5 flex max-w-md flex-wrap items-center justify-center gap-x-2 gap-y-1 text-[12px] leading-5 text-muted">
+          <span>Owner-run</span>
+          <span aria-hidden className="text-graphite/30">·</span>
+          <span>Registered MSME (Udyam), India</span>
+          <span aria-hidden className="text-graphite/30">·</span>
+          <span>Private cars &amp; licensed guides</span>
+        </p>
+
         <p className="mt-6 text-[13px] leading-5 text-muted">
           © {year} {site.name}. All rights reserved.
         </p>

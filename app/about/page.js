@@ -79,6 +79,31 @@ export default function AboutPage() {
         </div>
       </section>
 
+      {/* Credentials — E-E-A-T trust strip */}
+      <section className="border-t border-graphite/[0.06] py-12">
+        <div className="container-x">
+          <Reveal className="max-w-2xl">
+            <span className="eyebrow">Registered &amp; accountable</span>
+            <h2 className="mt-3 font-display text-2xl leading-8 text-graphite md:text-3xl md:leading-10">
+              A real, registered business you can check
+            </h2>
+          </Reveal>
+          <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+            {[
+              ["Registered business", "One Trust Travel is a registered Indian MSME — Udyam Reg. UDYAM-MP-20-0097410."],
+              ["Based in India", `Our office is in ${site.address.city}, ${site.address.state} — not a faceless overseas booking site.`],
+              ["Owner-run", "Your trip is planned by the founder and a small team, never passed down a call-centre chain."],
+              ["Licensed on the ground", "Licensed local guides and private, permit-carrying vehicles on every route we run."],
+            ].map(([t, d], i) => (
+              <Reveal key={t} delay={i * 0.05} className="border-t border-graphite/10 pt-4">
+                <h3 className="font-display text-base leading-6 text-graphite">{t}</h3>
+                <p className="mt-2 text-sm leading-relaxed text-slate">{d}</p>
+              </Reveal>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* How we work */}
       <section className="border-y border-graphite/[0.06] bg-fog py-24">
         <div className="container-x">

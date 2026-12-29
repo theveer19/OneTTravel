@@ -129,7 +129,7 @@ export default function TripPlanner() {
           aria-label="Close trip planner"
           onClick={() => setOpen(false)}
           onPointerUp={() => setOpen(false)}
-          className="fixed inset-0 z-[64] cursor-default bg-graphite/10"
+          className="fixed inset-0 z-[90] cursor-default bg-graphite/20"
         />
       )}
 
@@ -141,7 +141,7 @@ export default function TripPlanner() {
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: 12 }}
             transition={{ duration: 0.3, ease: [0.22, 1, 0.36, 1] }}
-            className="fixed bottom-5 left-4 right-4 z-[66] overflow-hidden rounded-2xl border border-graphite/[0.08] bg-paper shadow-card sm:left-5 sm:right-auto sm:w-[370px]"
+            className="fixed bottom-5 left-4 right-4 z-[92] overflow-hidden rounded-2xl border border-graphite/[0.08] bg-paper shadow-card sm:left-5 sm:right-auto sm:w-[370px]"
           >
             {/* Header */}
             <div className="relative bg-[#1a1612] px-5 py-4">

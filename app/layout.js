@@ -9,6 +9,7 @@ import WhatsAppButton from "@/components/WhatsAppButton";
 import TripPlanner from "@/components/TripPlanner";
 import Analytics from "@/components/Analytics";
 import Clarity from "@/components/Clarity";
+import GoogleTagManager from "@/components/GoogleTagManager";
 import StructuredData from "@/components/StructuredData";
 import { Analytics as VercelAnalytics } from "@vercel/analytics/react";
 
@@ -118,6 +119,7 @@ export default function RootLayout({ children }) {
         <StructuredData data={org} />
         <Analytics />
         <Clarity />
+        <GoogleTagManager />
         <CurrencyProvider>
           <SmoothScroll>
             <ScrollProgress />

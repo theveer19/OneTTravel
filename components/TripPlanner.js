@@ -128,6 +128,7 @@ export default function TripPlanner() {
           type="button"
           aria-label="Close trip planner"
           onClick={() => setOpen(false)}
+          onPointerUp={() => setOpen(false)}
           className="fixed inset-0 z-[64] cursor-default bg-graphite/10"
         />
       )}
@@ -147,8 +148,9 @@ export default function TripPlanner() {
               <button
                 type="button"
                 onClick={() => setOpen(false)}
+                onPointerUp={() => setOpen(false)}
                 aria-label="Close"
-                className="absolute right-2 top-2 z-10 flex h-10 w-10 items-center justify-center rounded-lg text-cream/70 transition-colors duration-150 hover:bg-cream/10 hover:text-cream"
+                className="absolute right-2 top-2 z-10 flex h-11 w-11 items-center justify-center rounded-lg text-cream/70 transition-colors duration-150 hover:bg-cream/10 hover:text-cream"
               >
                 <svg viewBox="0 0 24 24" aria-hidden className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round"><path d="M6 6l12 12M18 6 6 18" /></svg>
               </button>

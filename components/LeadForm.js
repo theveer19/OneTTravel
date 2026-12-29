@@ -67,6 +67,14 @@ export default function LeadForm({ page = "landing", tourOfInterest = "" }) {
       if (data.success) {
         setStatus("success");
         track("generate_lead", { form: "landing_quote" });
+        try {
+          // Google Ads conversion: "Submit lead form"
+          if (typeof window.gtag === "function") {
+            window.gtag("event", "conversion", { send_to: "AW-18663700231/C_IMCPqku9cdEIfuxcNF" });
+          }
+        } catch {
+          /* ignore */
+        }
       } else {
         setStatus("error");
       }

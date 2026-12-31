@@ -54,7 +54,7 @@ export const site = {
     line1: "Kailash Vihar, 225, City Centre",
     city: "Gwalior",
     state: "Madhya Pradesh",
-    pin: "474011",
+    pin: "474002",
     country: "India",
   },
   // Paste full profile URLs (e.g. "https://instagram.com/yourhandle").

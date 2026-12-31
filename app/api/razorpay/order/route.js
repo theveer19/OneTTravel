@@ -11,6 +11,11 @@ export const dynamic = "force-dynamic";
 // Optional floor for open "choose your own deposit" payments (anti-abuse).
 const MIN_DEPOSIT = 500;
 
+// The deposit advertised on every tour page: "A 25% deposit confirms your
+// booking and the balance is paid after you arrive in India."
+// Keep this in sync with DEPOSIT_RATE in components/RazorpayCheckout.js.
+const DEPOSIT_RATE = 0.25;
+
 export async function POST(req) {
   const keyId = process.env.RAZORPAY_KEY_ID;
   const keySecret = process.env.RAZORPAY_KEY_SECRET;
@@ -41,7 +46,10 @@ export async function POST(req) {
     }
     tourTitle = pkg.title;
     tourTotal = pkg.priceINR;
-    rupees = Math.min(pkg.priceINR, max); // deposit = full price capped at the limit
+    // Charge the advertised 25% deposit. `max` is only Razorpay's
+    // per-transaction ceiling, never the amount we ask for.
+    const deposit = Math.max(1, Math.round(pkg.priceINR * DEPOSIT_RATE));
+    rupees = Math.min(deposit, max);
   } else {
     // Open deposit (customer chooses) — clamped to a safe range.
     rupees = Math.round(Number(body.amount) || 0);

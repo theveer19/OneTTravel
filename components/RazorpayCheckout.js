@@ -29,10 +29,14 @@ export default function RazorpayCheckout({ tour = null }) {
   if (!site.razorpayEnabled) return null;
 
   const MAX = site.razorpayMaxPerTxn || 40000;
+  const DEPOSIT_RATE = 0.25; // the 25% deposit promised on every tour page
   const isTour = !!tour; // price is server-enforced for a specific tour
   const amt = Math.max(0, Number(amount) || 0);
   const total = isTour ? Math.max(0, Number(tour.priceINR) || 0) : amt;
-  const payNow = Math.min(total, MAX); // what we actually charge now
+  // For a tour we charge the advertised 25% deposit, never the whole price.
+  // MAX is only a ceiling (Razorpay's per-transaction limit), not the amount.
+  const deposit = isTour && total > 0 ? Math.max(1, Math.round(total * DEPOSIT_RATE)) : total;
+  const payNow = Math.min(deposit, MAX); // what we actually charge now
   const balance = Math.max(0, total - payNow); // paid on arrival
   const fmt = (n) => "₹" + Number(n).toLocaleString("en-IN");
 
@@ -202,7 +206,7 @@ export default function RazorpayCheckout({ tour = null }) {
       {balance > 0 && (
         <div className="mt-3 rounded-xl border border-graphite/[0.08] bg-mist p-4 text-sm">
           <p className="font-medium tabular-nums text-graphite">
-            Pay only {fmt(payNow)} now to confirm your booking.
+            Pay only {fmt(payNow)} now to confirm your booking{isTour && payNow < MAX ? " — the 25% deposit" : ""}.
           </p>
           <p className="mt-1 text-slate">
             The balance of <span className="font-medium tabular-nums text-graphite">{fmt(balance)}</span> is

@@ -101,24 +101,41 @@ export async function POST(req) {
     status: payment.status,
   };
 
-  // 4) Notify you by email (via Formspree) so you have a record of who paid
-  if (captured && site.formspreeId) {
+  // 4) Notify you by email so you have a record of who paid.
+  // Uses Web3Forms (site.web3formsKey) — the same service the enquiry forms
+  // use — and falls back to Formspree if that is the one configured.
+  // Without this, a traveller can pay a deposit and you would never be told.
+  if (captured) {
+    const subject = `Payment received — Rs ${payer.amount} (${payer.name || payer.email || payer.contact})`;
+    const details = {
+      name: payer.name,
+      email: payer.email,
+      phone: payer.contact,
+      amount_inr: payer.amount,
+      payment_id: payer.paymentId,
+      order_id: razorpay_order_id,
+      method: payer.method,
+      note: "Online deposit paid via Razorpay",
+    };
     try {
-      await fetch(`https://formspree.io/f/${site.formspreeId}`, {
-        method: "POST",
-        headers: { "Content-Type": "application/json", Accept: "application/json" },
-        body: JSON.stringify({
-          _subject: `Payment received — Rs ${payer.amount} (${payer.name || payer.email || payer.contact})`,
-          name: payer.name,
-          email: payer.email,
-          phone: payer.contact,
-          amount_inr: payer.amount,
-          payment_id: payer.paymentId,
-          order_id: razorpay_order_id,
-          method: payer.method,
-          note: "Online deposit paid via Razorpay",
-        }),
-      });
+      if (site.web3formsKey) {
+        await fetch("https://api.web3forms.com/submit", {
+          method: "POST",
+          headers: { "Content-Type": "application/json", Accept: "application/json" },
+          body: JSON.stringify({
+            access_key: site.web3formsKey,
+            subject,
+            from_name: "One Trust Travel payments",
+            ...details,
+          }),
+        });
+      } else if (site.formspreeId) {
+        await fetch(`https://formspree.io/f/${site.formspreeId}`, {
+          method: "POST",
+          headers: { "Content-Type": "application/json", Accept: "application/json" },
+          body: JSON.stringify({ _subject: subject, ...details }),
+        });
+      }
     } catch (e) {
       /* don't fail the response if the email notification fails */
     }

@@ -1,4 +1,5 @@
 import Link from "next/link";
+import FaqList from "@/components/FaqList";
 import Hero from "@/components/home/Hero";
 import OfferBand from "@/components/OfferBand";
 import WelcomePromise from "@/components/WelcomePromise";
@@ -10,7 +11,7 @@ import CtaPanel from "@/components/CtaPanel";
 import Icon from "@/components/Icon";
 import StructuredData from "@/components/StructuredData";
 import { featuredPackages, packages } from "@/data/packages";
-import { whyChooseUs, experiences } from "@/data/content";
+import { whyChooseUs, experiences, generalFaqs } from "@/data/content";
 import { destinations as destPages } from "@/data/destinations";
 import { site, whatsappLink } from "@/data/site";
 
@@ -33,6 +34,16 @@ export const metadata = {
 };
 
 export default function HomePage() {
+  const generalFaqLd = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: generalFaqs.map((f) => ({
+      "@type": "Question",
+      name: f.q,
+      acceptedAnswer: { "@type": "Answer", text: f.a },
+    })),
+  };
+
   const itemList = {
     "@context": "https://schema.org",
     "@type": "ItemList",
@@ -236,6 +247,15 @@ export default function HomePage() {
               </Reveal>
             ))}
           </div>
+        </div>
+      </section>
+
+      <StructuredData data={generalFaqLd} />
+
+      {/* FAQ */}
+      <section className="border-t border-graphite/[0.06] py-24">
+        <div className="container-x max-w-3xl">
+          <FaqList items={generalFaqs} />
         </div>
       </section>
 

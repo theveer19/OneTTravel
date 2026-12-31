@@ -1,4 +1,7 @@
 import ContactForm from "@/components/ContactForm";
+import { generalFaqs } from "@/data/content";
+import StructuredData from "@/components/StructuredData";
+import FaqList from "@/components/FaqList";
 import RazorpayButton from "@/components/RazorpayButton";
 import RazorpayCheckout from "@/components/RazorpayCheckout";
 import Reveal from "@/components/Reveal";
@@ -14,6 +17,16 @@ export const metadata = {
 };
 
 export default function ContactPage() {
+  const generalFaqLd = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: generalFaqs.map((f) => ({
+      "@type": "Question",
+      name: f.q,
+      acceptedAnswer: { "@type": "Answer", text: f.a },
+    })),
+  };
+
   const cards = [
     { icon: "phone", label: "Call us", value: site.phoneDisplay, href: `tel:+${site.phoneIntl}` },
     { icon: "chat", label: "WhatsApp", value: site.phoneDisplay, href: whatsappLink() },
@@ -34,6 +47,15 @@ export default function ContactPage() {
         title="Plan your India trip"
         intro="Tell us your dates and ideas. We'll reply with a private itinerary and a clear, all-inclusive quote."
       />
+
+      <StructuredData data={generalFaqLd} />
+
+      {/* FAQ */}
+      <section className="border-t border-graphite/[0.06] py-24">
+        <div className="container-x max-w-3xl">
+          <FaqList items={generalFaqs} />
+        </div>
+      </section>
 
       <section className="py-16 md:py-24">
         <div className="container-x grid gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.1fr)] lg:gap-12">

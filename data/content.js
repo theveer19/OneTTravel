@@ -71,3 +71,32 @@ export const destinations = [
   { name: "Varanasi", img: "/img/photos/varanasi-ghats-800.webp" },
   { name: "Jaisalmer", img: "/img/photos/jaisalmer-800.webp" },
 ];
+
+// General trust questions, shown on the homepage, packages and contact pages.
+// Every answer below is drawn from facts already published on this site.
+export const generalFaqs = [
+  {
+    q: "Are your tours private, or do I share with a group?",
+    a: "Every One Trust Travel tour is fully private \u2014 your own air-conditioned car, your driver and licensed local guides. There are no shared coaches and no fixed group departures, so you travel at your own pace.",
+  },
+  {
+    q: "How do I pay, and when?",
+    a: "A 25% deposit confirms your booking and the balance is paid after you arrive in India. You can pay the deposit securely online from our contact page, or arrange it over WhatsApp.",
+  },
+  {
+    q: "Is the price I see the final price?",
+    a: "Yes. You get a clear quote in writing setting out what is included and what is not, and there are no forced shopping stops where a guide quietly earns a cut. Prices are shown per person, and you can switch currency at the top of any page.",
+  },
+  {
+    q: "Can I change the itinerary?",
+    a: "Yes. Every tour is private and can be tailored. Tell us what you want more of, what you would rather skip and how long you have, and we will reshape the route around it.",
+  },
+  {
+    q: "Is a female guide available?",
+    a: "Yes, a female guide is available on request. Mention it when you enquire and we will arrange it for the days you need.",
+  },
+  {
+    q: "How quickly will someone reply?",
+    a: "You get one WhatsApp number for the whole trip and a real person answers it. Our office is open seven days a week, 9am to 9pm IST.",
+  },
+];

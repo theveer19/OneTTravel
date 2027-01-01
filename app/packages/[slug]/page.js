@@ -7,6 +7,7 @@ import PackageCard from "@/components/PackageCard";
 import Price from "@/components/Price";
 import Icon from "@/components/Icon";
 import FaqList from "@/components/FaqList";
+import LeadForm from "@/components/LeadForm";
 import RazorpayCheckout from "@/components/RazorpayCheckout";
 import StructuredData from "@/components/StructuredData";
 import { packages, getPackage } from "@/data/packages";
@@ -413,7 +414,13 @@ export default function PackageDetail({ params }) {
                 </a>
               </p>
             </div>
-            {/* 2) Pay now — secure deposit, price fixed server-side (shows only when Razorpay is on) */}
+            {/* 2) Ask a question / get a quote — the low-commitment step.
+                   Sits before the payment block on purpose: most visitors want to
+                   ask something before they will send money to an operator abroad. */}
+            <div className="mt-4" id="enquire">
+              <LeadForm page={`package:${pkg.slug}`} tourOfInterest={pkg.title} />
+            </div>
+            {/* 3) Pay now — secure deposit, price fixed server-side (shows only when Razorpay is on) */}
             <div className="mt-4">
               <RazorpayCheckout
               tour={{ slug: pkg.slug, title: pkg.title, priceINR: pkg.priceINR }}

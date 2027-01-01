@@ -1,5 +1,6 @@
 import Link from "next/link";
 import FaqList from "@/components/FaqList";
+import LeadForm from "@/components/LeadForm";
 import Hero from "@/components/home/Hero";
 import OfferBand from "@/components/OfferBand";
 import WelcomePromise from "@/components/WelcomePromise";
@@ -83,6 +84,39 @@ export default function HomePage() {
               <PackageCard key={p.id} pkg={p} index={i} />
             ))}
           </div>
+        </div>
+      </section>
+
+      {/* GET A QUOTE — high on the page because most paid traffic lands here */}
+      <section id="quote" className="scroll-mt-24 border-y border-graphite/[0.06] bg-fog py-24 md:py-28">
+        <div className="container-x grid gap-12 lg:grid-cols-2 lg:items-start">
+          <div>
+            <span className="eyebrow">Plan your trip</span>
+            <h2 className="mt-3 max-w-xl font-display text-4xl font-normal leading-tight tracking-[-0.02em] text-graphite md:text-5xl">
+              Tell us what you want to see
+            </h2>
+            <p className="mt-5 max-w-md text-lg leading-relaxed text-slate">
+              A rough idea is enough &mdash; the cities, roughly when, how many of you. We come back
+              with a private itinerary and a price in writing. Nothing to pay for a quote.
+            </p>
+            <ul className="mt-6 max-w-md space-y-3 text-[15px] leading-relaxed text-slate">
+              <li>Every tour private: your own car, driver and licensed guides.</li>
+              <li>A 25% deposit confirms the booking; the balance after you arrive in India.</li>
+              <li>One price in writing, with what is included and what is not.</li>
+            </ul>
+            <p className="mt-6 text-sm leading-relaxed text-slate">
+              Prefer to talk? WhatsApp{" "}
+              <a href={whatsappLink()} target="_blank" rel="noopener noreferrer" className="underline">
+                {site.phoneDisplay}
+              </a>{" "}
+              or email{" "}
+              <a href={`mailto:${site.email}`} className="underline">
+                {site.email}
+              </a>
+              .
+            </p>
+          </div>
+          <LeadForm page="home" tourOfInterest="" />
         </div>
       </section>
 
